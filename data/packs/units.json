@@ -1,0 +1,624 @@
+{
+  "name": "Units & Measurement",
+  "icon": "ruler",
+  "prompts": [
+    {
+      "id": "si-units",
+      "prompt": "Name an SI base or derived unit",
+      "broad": true,
+      "hint": "Spell it out: \"newton\", not \"N\". No prefixes.",
+      "answers": {
+        "milliwatt": [
+          "Meter|metre|meters|metres",
+          "Kilogram|kilo|kilogramme",
+          "Second",
+          "Watt",
+          "Volt"
+        ],
+        "watt": [
+          "Newton",
+          "Joule",
+          "Ampere|amp|amps|ampère",
+          "Kelvin",
+          "Ohm"
+        ],
+        "kilowatt": [
+          "Hertz",
+          "Pascal",
+          "Coulomb",
+          "Mole|mol"
+        ],
+        "megawatt": [
+          "Candela",
+          "Farad",
+          "Tesla",
+          "Degree Celsius|celsius|degrees celsius|centigrade",
+          "Henry|henries"
+        ],
+        "gigawatt": [
+          "Weber",
+          "Siemens|mho",
+          "Lumen",
+          "Lux",
+          "Radian",
+          "Becquerel"
+        ],
+        "krillowatt": [
+          "Gray|grey",
+          "Sievert",
+          "Steradian",
+          "Katal"
+        ]
+      },
+      "wrong": {
+        "gram": "The SI base unit is the kilogram, not the gram.",
+        "liter|litre": "Accepted for use with SI, but not an SI unit.",
+        "calorie": "Not an SI unit. The joule replaced it.",
+        "minute|hour|day": "Accepted for use with SI, but not an SI unit.",
+        "fahrenheit": "Definitely not SI.",
+        "electronvolt|electron volt": "Accepted for use with SI, but not an SI unit.",
+        "bar": "Not an SI unit; the pascal is.",
+        "gauss": "That's CGS. The SI unit is the tesla.",
+        "decibel": "Dimensionless ratio, not an SI unit."
+      }
+    },
+    {
+      "id": "pressure-units",
+      "prompt": "Name a unit of pressure",
+      "broad": true,
+      "answers": {
+        "milliwatt": [
+          "Pascal|Pa",
+          "PSI|pounds per square inch|pound per square inch",
+          "Bar"
+        ],
+        "watt": [
+          "Atmosphere|atm",
+          "Kilopascal|kPa",
+          "Millibar|mbar",
+          "Torr"
+        ],
+        "kilowatt": [
+          "Millimeter of mercury|mmHg|millimetres of mercury|mm of mercury",
+          "Megapascal|MPa",
+          "Inch of mercury|inHg|inches of mercury",
+          "Hectopascal|hPa"
+        ],
+        "megawatt": [
+          "Inch of water|inches of water|inH2O|inches of water column",
+          "Gigapascal|GPa",
+          "ksi|kip per square inch|kips per square inch",
+          "Kilogram-force per square centimeter|kgf/cm2|kg/cm2",
+          "Pounds per square foot|psf|pound per square foot"
+        ],
+        "gigawatt": [
+          "Technical atmosphere|at",
+          "Barye",
+          "Newton per square meter|N/m2|newtons per square metre",
+          "Microbar",
+          "Centimeter of water|cmH2O|centimetres of water",
+          "Psia",
+          "Psig",
+          "Millitorr|mTorr"
+        ],
+        "krillowatt": [
+          "Pieze",
+          "Dyne per square centimeter|dyn/cm2|dynes per square centimetre",
+          "Foot of water|feet of water|ftH2O",
+          "Meter of water|metres of water|mH2O",
+          "Micron of mercury|micron",
+          "Poundal per square foot",
+          "Short ton per square foot|tsf",
+          "Standard atmosphere"
+        ]
+      }
+    },
+    {
+      "id": "energy-units",
+      "prompt": "Name a unit of energy",
+      "broad": true,
+      "answers": {
+        "milliwatt": [
+          "Joule",
+          "Calorie",
+          "Kilowatt-hour|kWh|kilowatt hour"
+        ],
+        "watt": [
+          "BTU|British thermal unit",
+          "Electronvolt|eV|electron volt",
+          "Kilocalorie|kcal",
+          "Kilojoule|kJ"
+        ],
+        "kilowatt": [
+          "Erg",
+          "Therm",
+          "Foot-pound|ft-lb|foot pound|foot-pound force",
+          "Watt-hour|Wh|watt hour",
+          "Megawatt-hour|MWh",
+          "Megajoule|MJ",
+          "Newton-metre|newton meter|N·m|Nm",
+          "Gram of TNT",
+          "Food calorie|large calorie"
+        ],
+        "megawatt": [
+          "Ton of TNT|tons of TNT|tonne of TNT",
+          "Megaton|megatonne",
+          "Kiloton|kilotonne",
+          "Watt-second|watt second",
+          "Gigawatt-hour|GWh",
+          "Terawatt-hour|TWh",
+          "Horsepower-hour|hp·h|horsepower hour"
+        ],
+        "gigawatt": [
+          "Quad",
+          "Barrel of oil equivalent|BOE",
+          "Tonne of oil equivalent|toe|ton of oil equivalent",
+          "Hartree",
+          "Rydberg",
+          "Megaelectronvolt|MeV",
+          "Gigaelectronvolt|GeV",
+          "Teraelectronvolt|TeV",
+          "Gigajoule|GJ",
+          "Hiroshima bomb|hiroshima"
+        ],
+        "krillowatt": [
+          "Foe|bethe",
+          "Tonne of coal equivalent|TCE",
+          "Litre-atmosphere|liter atmosphere|L·atm",
+          "Celsius heat unit|CHU",
+          "Thermie",
+          "Inch-pound|in-lb",
+          "Foot-poundal",
+          "Q unit",
+          "Planck energy",
+          "Kilogram-meter|kilogram-force meter|kgf·m",
+          "Cubic foot of natural gas",
+          "Exajoule|EJ"
+        ]
+      }
+    },
+    {
+      "id": "length-units",
+      "prompt": "Name a unit of length or distance",
+      "broad": true,
+      "answers": {
+        "milliwatt": [
+          "Meter|metre",
+          "Foot|feet",
+          "Inch",
+          "Mile",
+          "Kilometer|km|kilometre"
+        ],
+        "watt": [
+          "Centimeter|cm|centimetre",
+          "Millimeter|mm|millimetre",
+          "Yard",
+          "Light-year|light year",
+          "Nautical mile",
+          "Pace",
+          "Stride",
+          "Finger",
+          "Football field|football pitch"
+        ],
+        "kilowatt": [
+          "Nanometer|nm|nanometre",
+          "Micrometer|micron|micrometre",
+          "Angstrom|ångström",
+          "Parsec",
+          "Astronomical unit|AU",
+          "Furlong",
+          "Decimeter|decimetre",
+          "Light-minute|light minute",
+          "Light-hour",
+          "Kiloparsec",
+          "Gigaparsec",
+          "Lunar distance",
+          "Earth radius",
+          "Hectometre|hectometer",
+          "Decametre|decameter",
+          "Megametre|megameter",
+          "Gigametre",
+          "Terametre",
+          "Attometre|attometer",
+          "Zeptometre",
+          "Yoctometre"
+        ],
+        "megawatt": [
+          "Fathom",
+          "League",
+          "Chain",
+          "Rod|perch|pole",
+          "Hand",
+          "Cubit",
+          "Mil|thou",
+          "Picometer|picometre",
+          "Femtometer|fermi|femtometre"
+        ],
+        "gigawatt": [
+          "Planck length",
+          "Link",
+          "Pica",
+          "Point|typographic point",
+          "Span",
+          "Cable length|cable",
+          "Ell",
+          "Megaparsec",
+          "Light-second|light second",
+          "Rack unit|U"
+        ],
+        "krillowatt": [
+          "Smoot",
+          "Barleycorn",
+          "Li",
+          "Verst|versta",
+          "Arpent",
+          "Shaku",
+          "Ri",
+          "Vara",
+          "Rope",
+          "Bohr radius|bohr",
+          "Siriometer",
+          "Digit",
+          "Palm",
+          "Toise",
+          "Klafter",
+          "Scandinavian mile|swedish mile|norwegian mile",
+          "Stadion|stadium",
+          "Ken",
+          "Twip",
+          "Beard-second|beard second",
+          "Mickey",
+          "Hubble length",
+          "Sheppey"
+        ]
+      }
+    },
+    {
+      "id": "data-units",
+      "prompt": "Name a unit of digital information",
+      "broad": true,
+      "answers": {
+        "milliwatt": [
+          "Byte",
+          "Bit",
+          "Megabyte|MB",
+          "Gigabyte|GB"
+        ],
+        "watt": [
+          "Kilobyte|KB",
+          "Terabyte|TB",
+          "Petabyte|PB"
+        ],
+        "kilowatt": [
+          "Exabyte|EB",
+          "Zettabyte|ZB",
+          "Yottabyte|YB",
+          "Nibble|nybble",
+          "Kilobit",
+          "Megabit",
+          "Gigabit"
+        ],
+        "megawatt": [
+          "Word",
+          "Kibibyte|KiB",
+          "Mebibyte|MiB",
+          "Gibibyte|GiB",
+          "Octet",
+          "Qubit",
+          "Tebibyte|TiB",
+          "Terabit"
+        ],
+        "gigawatt": [
+          "Pebibyte|PiB",
+          "Exbibyte|EiB",
+          "Trit",
+          "Double word|dword",
+          "Quadword|qword",
+          "Shannon",
+          "Ronnabyte",
+          "Quettabyte"
+        ],
+        "krillowatt": [
+          "Nat|nit|nepit",
+          "Hartley|ban|dit",
+          "Crumb",
+          "Zebibyte|ZiB",
+          "Yobibyte|YiB",
+          "Qutrit",
+          "Decit",
+          "Brontobyte",
+          "Hextet",
+          "Tribble"
+        ]
+      }
+    },
+    {
+      "id": "physical-constants",
+      "prompt": "Name a physical constant",
+      "difficulty": "expert",
+      "answers": {
+        "milliwatt": [
+          "Speed of light|c|speed of light in vacuum",
+          "Planck constant|Planck's constant|planck",
+          "Gravitational constant|G|big G|Newton's gravitational constant"
+        ],
+        "watt": [
+          "Avogadro constant|Avogadro's number|avogadro",
+          "Boltzmann constant|boltzmann",
+          "Elementary charge|charge of an electron|electron charge",
+          "Gas constant|ideal gas constant|universal gas constant|R"
+        ],
+        "kilowatt": [
+          "Electron mass|mass of an electron",
+          "Proton mass|mass of a proton",
+          "Fine-structure constant|fine structure constant|alpha",
+          "Vacuum permittivity|permittivity of free space|epsilon zero|electric constant",
+          "Standard gravity|acceleration due to gravity|little g"
+        ],
+        "megawatt": [
+          "Vacuum permeability|permeability of free space|mu zero|magnetic constant",
+          "Stefan–Boltzmann constant|stefan boltzmann",
+          "Faraday constant|faraday",
+          "Rydberg constant|rydberg",
+          "Reduced Planck constant|h-bar|hbar|dirac constant",
+          "Coulomb constant|coulomb's constant",
+          "Neutron mass",
+          "Atomic mass unit|dalton|unified atomic mass unit"
+        ],
+        "gigawatt": [
+          "Bohr radius",
+          "Bohr magneton",
+          "Wien's displacement constant|wien constant|wien's constant",
+          "Magnetic flux quantum|flux quantum",
+          "Josephson constant",
+          "Von Klitzing constant|klitzing constant",
+          "Planck length",
+          "Planck mass",
+          "Planck time",
+          "Hubble constant",
+          "Compton wavelength",
+          "Impedance of free space|characteristic impedance of vacuum"
+        ],
+        "krillowatt": [
+          "Hartree energy",
+          "Loschmidt constant|loschmidt",
+          "Fermi coupling constant",
+          "Weak mixing angle|weinberg angle",
+          "Planck temperature",
+          "Nuclear magneton",
+          "Conductance quantum",
+          "Classical electron radius",
+          "Sackur–Tetrode constant|sackur tetrode",
+          "Second radiation constant",
+          "First radiation constant",
+          "Strong coupling constant",
+          "Cosmological constant",
+          "Electron g-factor|g-factor",
+          "Molar volume of an ideal gas|molar volume",
+          "Proton-to-electron mass ratio|proton electron mass ratio"
+        ]
+      }
+    },
+    {
+      "id": "dimensionless-numbers",
+      "prompt": "Name a dimensionless number used in engineering",
+      "difficulty": "expert",
+      "hint": "Like the ___ number in fluid flow or heat transfer.",
+      "strip": [
+        "number",
+        "no",
+        "num"
+      ],
+      "answers": {
+        "milliwatt": [
+          "Reynolds number|reynolds",
+          "Mach number|mach"
+        ],
+        "watt": [
+          "Prandtl number",
+          "Nusselt number",
+          "Froude number",
+          "Pi"
+        ],
+        "kilowatt": [
+          "Weber number",
+          "Strouhal number",
+          "Grashof number",
+          "Rayleigh number",
+          "Biot number",
+          "Péclet number|peclet",
+          "Euler number",
+          "Knudsen number"
+        ],
+        "megawatt": [
+          "Schmidt number",
+          "Sherwood number",
+          "Stanton number",
+          "Damköhler number|damkohler",
+          "Fourier number",
+          "Richardson number",
+          "Bond number|Eötvös number|eotvos",
+          "Capillary number",
+          "Lewis number",
+          "Poisson's ratio|poisson ratio",
+          "Coefficient of friction|friction coefficient",
+          "Drag coefficient",
+          "Lift coefficient"
+        ],
+        "gigawatt": [
+          "Womersley number",
+          "Deborah number",
+          "Weissenberg number",
+          "Galilei number",
+          "Archimedes number",
+          "Ohnesorge number",
+          "Cauchy number",
+          "Dean number",
+          "Eckert number",
+          "Rossby number",
+          "Ekman number",
+          "Taylor number",
+          "Graetz number",
+          "Jakob number",
+          "Stokes number",
+          "Hartmann number",
+          "Marangoni number",
+          "Bingham number",
+          "Brinkman number",
+          "Specific gravity|relative density",
+          "Safety factor|factor of safety"
+        ],
+        "krillowatt": [
+          "Lundquist number",
+          "Morton number",
+          "Laplace number|Suratman number",
+          "Bejan number",
+          "Hedström number|hedstrom",
+          "Dukhin number",
+          "Elsasser number",
+          "Keulegan–Carpenter number|keulegan carpenter",
+          "Bagnold number",
+          "Iribarren number|surf similarity",
+          "Shields parameter",
+          "Thring number",
+          "Stefan number",
+          "Arrhenius number",
+          "Chandrasekhar number",
+          "Kapitza number",
+          "Goertler number|görtler",
+          "Hagen number",
+          "Bodenstein number",
+          "Lockhart–Martinelli parameter|martinelli",
+          "Strehl ratio"
+        ]
+      }
+    },
+    {
+      "id": "meters",
+      "prompt": "Name a measuring instrument whose name ends in \"-meter\"",
+      "broad": true,
+      "hint": "Thermometer counts. A plain \"meter\" doesn't.",
+      "answers": {
+        "milliwatt": [
+          "Thermometer",
+          "Speedometer",
+          "Barometer",
+          "Voltmeter",
+          "Odometer"
+        ],
+        "watt": [
+          "Ammeter",
+          "Multimeter",
+          "Tachometer",
+          "Altimeter",
+          "Pedometer",
+          "Ohmmeter"
+        ],
+        "kilowatt": [
+          "Anemometer",
+          "Hygrometer",
+          "Accelerometer",
+          "Manometer",
+          "Seismometer",
+          "Spectrometer",
+          "Galvanometer",
+          "Wattmeter",
+          "Hydrometer",
+          "Magnetometer"
+        ],
+        "megawatt": [
+          "Pyrometer",
+          "Calorimeter",
+          "Photometer",
+          "Dynamometer",
+          "Inclinometer|clinometer",
+          "Flowmeter|flow meter",
+          "Viscometer|viscosimeter",
+          "Durometer",
+          "Interferometer",
+          "Gravimeter",
+          "Potentiometer",
+          "Micrometer",
+          "Dosimeter",
+          "Refractometer",
+          "Spirometer",
+          "Audiometer"
+        ],
+        "gigawatt": [
+          "Tensiometer",
+          "Psychrometer",
+          "Colorimeter",
+          "Densitometer",
+          "Goniometer",
+          "Planimeter",
+          "Profilometer",
+          "Rheometer",
+          "Extensometer",
+          "Radiometer",
+          "Bolometer",
+          "Electrometer",
+          "Ellipsometer",
+          "Fluorometer|fluorimeter",
+          "Nephelometer",
+          "Pycnometer|pyknometer",
+          "Piezometer",
+          "Sphygmomanometer",
+          "Tribometer",
+          "Turbidimeter",
+          "Ergometer",
+          "Oximeter|pulse oximeter",
+          "Glucometer|glucose meter",
+          "Varmeter|var meter",
+          "Frequency meter",
+          "Hodometer"
+        ],
+        "krillowatt": [
+          "Sclerometer",
+          "Pluviometer|udometer",
+          "Actinometer",
+          "Atmometer|evaporimeter",
+          "Lysimeter",
+          "Opisometer",
+          "Ondometer|wavemeter",
+          "Katharometer",
+          "Sonometer",
+          "Dilatometer",
+          "Eudiometer",
+          "Hypsometer",
+          "Gaussmeter|teslameter",
+          "Zymometer",
+          "Cyanometer",
+          "Ceilometer",
+          "Pyrheliometer",
+          "Pyranometer",
+          "Galactometer|lactometer",
+          "Saccharometer",
+          "Alcoholometer",
+          "Salinometer",
+          "Stalagmometer",
+          "Thermohygrometer",
+          "Variometer",
+          "Haemocytometer|hemocytometer",
+          "Konimeter",
+          "Megohmmeter|megger",
+          "Rotameter",
+          "Stereometer",
+          "Taximeter",
+          "Tellurometer",
+          "Mekometer",
+          "Cyclometer",
+          "Declinometer",
+          "Diffractometer",
+          "Gyrometer",
+          "Oscillometer",
+          "Polarimeter",
+          "Psophometer",
+          "Reflectometer",
+          "Scintillometer",
+          "Torquemeter|torque meter",
+          "Visometer"
+        ]
+      }
+    }
+  ]
+}

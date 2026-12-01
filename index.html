@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Krillowatt</title>
+    <meta name="description" content="A rare-answer engineering trivia game. Name the obscure answers to power the city." />
+    <meta name="theme-color" content="#0e1022" />
+    <meta property="og:title" content="Krillowatt" />
+    <meta property="og:description" content="Engineering trivia where the rarest correct answers score the most power." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <canvas id="city-bg" aria-hidden="true"></canvas>
+    <a class="skip" href="#app">Skip to game</a>
+    <header class="topbar">
+      <button id="brand" class="brand" type="button" aria-label="Krillowatt home">
+        <span id="brand-bolt" class="brand-bolt"></span><span class="brand-name">KRILLOWATT</span>
+      </button>
+      <nav class="tools" aria-label="Game menu">
+        <button id="btn-help" class="icon-btn" type="button" aria-label="How to play" title="How to play"></button>
+        <button id="btn-stats" class="icon-btn" type="button" aria-label="Statistics" title="Statistics"></button>
+        <button id="btn-sound" class="icon-btn" type="button" aria-label="Mute sound" title="Sound"></button>
+        <button id="btn-settings" class="icon-btn" type="button" aria-label="Settings" title="Settings"></button>
+      </nav>
+    </header>
+
+    <main id="app" tabindex="-1">
+      <div class="boot">
+        <p class="boot-msg">WARMING UP THE GENERATOR<span class="dots">...</span></p>
+        <p class="boot-help" hidden>
+          Krillowatt couldn't start. If you opened <code>index.html</code> straight from your disk, serve the folder
+          over HTTP instead (run <code>node tools/serve.mjs</code>), or play it on GitHub Pages.
+        </p>
+      </div>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <dialog id="modal" class="modal" aria-labelledby="modal-title">
+      <div class="modal-inner">
+        <div class="modal-head">
+          <h2 id="modal-title"></h2>
+          <button id="modal-close" class="icon-btn" type="button" aria-label="Close">
+            <svg class="px icon" viewBox="0 0 7 7" width="21" height="21" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 0h2v1H0zM5 0h2v1H5zM0 1h3v1H0zM4 1h3v1H4zM1 2h5v1H1zM2 3h3v1H2zM1 4h5v1H1zM0 5h3v1H0zM4 5h3v1H4zM0 6h2v1H0zM5 6h2v1H5z"/></svg>
+          </button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+      </div>
+    </dialog>
+
+    <script>
+      // Shown only if the module script never starts (e.g. opened via file://).
+      setTimeout(function () {
+        if (!window.__krillowattBooted) {
+          var el = document.querySelector('.boot-help');
+          if (el) el.hidden = false;
+        }
+      }, 3500);
+    </script>
+  </body>
+</html>
