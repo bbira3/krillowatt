@@ -30,6 +30,15 @@
     "materials-world.json",
     "radiation.json",
     "measures.json",
-    "world.json"
+    "world.json",
+    "inside-things.json",
+    "trivia.json",
+    "extremes.json",
+    "stuff.json",
+    "big-builds.json",
+    "everyday-tech.json",
+    "ways-and-means.json",
+    "chem-and-nuke.json",
+    "science-and-fun.json"
   ]
 }

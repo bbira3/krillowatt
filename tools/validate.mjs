@@ -55,6 +55,7 @@ for (const file of index.packs || []) {
     if (!p.prompt) err(`${label}: missing "prompt" text`);
     if (p.difficulty !== undefined && p.difficulty !== 'expert') err(`${label}: "difficulty" must be "expert" or left out`);
     if (p.broad !== undefined && typeof p.broad !== 'boolean') err(`${label}: "broad" must be true or false`);
+    if (p.added !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(p.added)) err(`${label}: "added" must be a date like 2026-12-18`);
 
     const m = buildMatcher(p);
     for (const problem of m.problems) err(`${label}: ${problem}`);

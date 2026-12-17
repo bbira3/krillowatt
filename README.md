@@ -86,6 +86,7 @@ data/
 | `hint` | no | A short clarification shown under the prompt. |
 | `broad` | no | `true` for prompts any engineer could answer (units, materials, famous engineers…). Each shift deals 5 broad prompts and 2 others, so specialists still get to flex. |
 | `difficulty` | no | Set to `"expert"` for deep-niche prompts. Expert prompts never appear in the Daily Shift, and appear in Overtime only when the player turns on **Expert prompts** in Settings. |
+| `added` | no | The date (`"2026-12-18"`) a new prompt joins the Daily Shift. Set it to tomorrow or later when you add prompts, so shifts that have already been dealt never change. |
 | `strip` | no | Filler words ignored when matching, so "suspension bridge" matches "Suspension" if `strip` is `["bridge"]`. |
 | `wrong` | no | Common wrong answers, each with a short explanation shown in the reveal. |
 
@@ -93,7 +94,7 @@ data/
 Matching ignores case, accents, punctuation, spaces, a leading "the", possessive "'s" and plurals.
 Guesses within one typo of an answer (5+ letters) or two typos (9+ letters) trigger a "Did you mean…?" prompt that the player confirms. `C`, `C++` and `C#` stay distinct.
 
-**Pack icons:** `ruler`, `bolt`, `chip`, `gear`, `wrench`, `bridge`, `tower`, `code`, `ingot`, `rocket`, `hardhat`, `scroll`.
+**Pack icons:** `ruler`, `bolt`, `chip`, `gear`, `wrench`, `bridge`, `tower`, `code`, `ingot`, `rocket`, `hardhat`, `scroll`, `flask`, `atom`, `flame`.
 
 **A new pack:** add the file to `data/packs/` and its filename to `data/packs.json`.
 
@@ -109,10 +110,10 @@ If a pack file has a syntax error, the game skips that pack, shows a warning on 
 
 ### How the Daily Shift is chosen
 
-Broad and specialist prompts each have their own "deck": ids are sorted, then shuffled using a seed based on the date. Each day deals the next 5 broad and 2 specialist prompts (then shuffles their order), so no prompt repeats until its deck runs out.
-Everyone with the same data files gets the same shift on the same date.
-Adding prompts reshuffles future shifts, which is harmless. A shift that's already in progress or finished keeps its saved prompts.
-Shift #1 is set by `EPOCH` in `js/config.js`.
+Each day deals 5 broad and 2 specialist prompts, then shuffles their order. The game replays every day since `EPOCH` (in `js/config.js`), remembering when each prompt was last dealt, and each day picks at random from the least recently played third of each pool. So a prompt can't come back until roughly two thirds of its pool has been played (about 3 to 4 weeks with the current pools), and there are no repeats at cycle boundaries.
+Everyone with the same data files gets the same shift on the same date. Overtime holds back today's Daily (until you've played it) and the next three, so practice never spoils them.
+Give new prompts an `added` date of tomorrow or later: they join from that day and past shifts stay exactly as they were. A shift that's already in progress or finished always keeps its saved prompts.
+Shifts before `SPACED_FROM` (in `js/dates.js`) use the original deck deal.
 
 ## Project layout
 

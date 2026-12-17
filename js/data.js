@@ -64,6 +64,7 @@ export async function loadPrompts() {
         hint: p.hint || '',
         expert: p.difficulty === 'expert',
         broad: p.broad === true,
+        added: typeof p.added === 'string' ? p.added : '',
         category,
         icon,
         matcher,

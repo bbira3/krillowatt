@@ -2,7 +2,7 @@
 import { ROUND_SIZE, PROMPT_SECONDS, REVEAL_SECONDS, MAX_SCORE, TIERS, CHARGE_STEP_MS } from './config.js';
 import { loadPrompts } from './data.js';
 import { Round } from './game.js';
-import { localDateKey, shiftNumber, dailyMixIds, BROAD_PER_SHIFT, msUntilNextLocalMidnight, formatCountdown } from './dates.js';
+import { localDateKey, shiftNumber, dailyShiftIds, addDays, BROAD_PER_SHIFT, msUntilNextLocalMidnight, formatCountdown } from './dates.js';
 import { shuffle } from './rng.js';
 import * as store from './storage.js';
 import { City } from './city.js';
@@ -99,7 +99,7 @@ function promptsForIds(ids) {
 // specialist ones. Expert prompts never appear in the Daily.
 function dailyIdsFor(key) {
   const pool = DATA.prompts.filter((p) => !p.expert);
-  return dailyMixIds(pool.filter((p) => p.broad).map((p) => p.id), pool.filter((p) => !p.broad).map((p) => p.id), key);
+  return dailyShiftIds(pool.filter((p) => p.broad), pool.filter((p) => !p.broad), key);
 }
 
 // ---- home ------------------------------------------------------------------
@@ -147,7 +147,9 @@ function startOvertime() {
   const key = todayKey();
   const state = store.get();
   const recent = new Set(state.overtime.recent);
-  const heldBack = store.dailyResult(key) ? new Set() : new Set(dailyIdsFor(key));
+  // Keep today's Daily (until it's played) and the next few out of Overtime, so practice never spoils them.
+  const heldBack = new Set(store.dailyResult(key) ? [] : dailyIdsFor(key));
+  for (let d = 1; d <= 3; d++) for (const id of dailyIdsFor(addDays(key, d))) heldBack.add(id);
   const all = state.settings.expert ? DATA.prompts : DATA.prompts.filter((p) => !p.expert);
   // Same mix as the Daily: mostly broad prompts, the rest specialist (or expert, if on).
   const fresh = all.filter((p) => !recent.has(p.id) && !heldBack.has(p.id));

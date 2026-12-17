@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { normalize, buildMatcher, editDistance, sampleRarer } from '../js/matcher.js';
-import { dailyPromptIds, dailyMixIds, shiftNumber, addDays, daysBetween, formatCountdown } from '../js/dates.js';
+import { dailyPromptIds, dailyMixIds, dailyShiftIds, SPACED_FROM, shiftNumber, addDays, daysBetween, formatCountdown } from '../js/dates.js';
 import { seededRandom, shuffle } from '../js/rng.js';
 import { judge, Round } from '../js/game.js';
 import { ROUND_SIZE } from '../js/config.js';
@@ -150,6 +150,35 @@ test('daily mix: 5 broad + 2 specialist, deterministic', () => {
   assert.equal(a.filter((id) => broad.includes(id)).length, 5);
   assert.equal(a.filter((id) => spec.includes(id)).length, 2);
   assert.equal(new Set(a).size, ROUND_SIZE);
+});
+const broadPool = ids.slice(0, 40).map((id) => ({ id }));
+const specPool = ids.slice(40).map((id) => ({ id }));
+test('spaced daily: past days keep the original deck deal', () => {
+  const before = addDays(SPACED_FROM, -1);
+  assert.deepEqual(dailyShiftIds(broadPool, specPool, before), dailyMixIds(ids.slice(0, 40), ids.slice(40), before));
+});
+test('spaced daily: no prompt comes back within 60% of its pool', () => {
+  const lastSeen = new Map();
+  for (let d = 0; d < 120; d++) {
+    const key = addDays(SPACED_FROM, d);
+    const day = dailyShiftIds(broadPool, specPool, key);
+    assert.equal(new Set(day).size, ROUND_SIZE);
+    assert.equal(day.filter((id) => ids.slice(0, 40).includes(id)).length, 5);
+    for (const id of day) {
+      const gap = lastSeen.has(id) ? d - lastSeen.get(id) : Infinity;
+      const pool = ids.slice(0, 40).includes(id) ? 40 / 5 : 20 / 2;
+      assert.ok(gap >= Math.floor(pool * 0.6), `${id} came back after ${gap} days`);
+      lastSeen.set(id, d);
+    }
+  }
+});
+test('spaced daily: adding prompts with a future date leaves earlier days alone', () => {
+  const later = addDays(SPACED_FROM, 30);
+  const extra = [...broadPool, { id: 'new1', added: later }, { id: 'new2', added: later }];
+  for (let d = 0; d < 30; d += 7) {
+    const key = addDays(SPACED_FROM, d);
+    assert.deepEqual(dailyShiftIds(extra, specPool, key), dailyShiftIds(broadPool, specPool, key));
+  }
 });
 test('different days differ', () => {
   assert.notDeepEqual(dailyPromptIds(ids, '2027-01-15'), dailyPromptIds(ids, '2027-01-16'));

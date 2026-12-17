@@ -77,3 +77,52 @@ export function dailyMixIds(broadIds, specialistIds, dateKey, size = ROUND_SIZE)
   const picked = [...dailyPromptIds(broadIds, dateKey, nb, 'broad'), ...dailyPromptIds(specialistIds, dateKey, size - nb, 'specialist')];
   return shuffle(picked, seededRandom(`krillowatt:order:${dateKey}`));
 }
+
+// From this date on, Daily Shifts use spaced dealing (below). Earlier days keep
+// the deck deal they were played with, so past shifts never change.
+export const SPACED_FROM = '2026-12-18';
+// Each day picks at random from this share of each pool: the prompts that have
+// gone longest without being played. Nothing repeats until most of the pool has.
+const LEAST_RECENT_SHARE = 0.35;
+
+// A prompt with an "added" date only joins the Daily from that date, so adding
+// prompts never reshuffles shifts that have already been dealt.
+const liveOn = (pool, key) => pool.filter((p) => !p.added || p.added <= key).map((p) => p.id);
+
+function pickSpaced(ids, lastPlayed, count, seed) {
+  const order = [...new Set(ids)].sort();
+  order.sort((a, b) => (lastPlayed.get(a) ?? -1) - (lastPlayed.get(b) ?? -1));
+  const window = Math.max(count, Math.ceil(order.length * LEAST_RECENT_SHARE));
+  return shuffle(order.slice(0, window), seededRandom(seed)).slice(0, count);
+}
+
+/**
+ * The Daily Shift for a date. Pools are lists of { id, added }.
+ *
+ * Plays every day forward from EPOCH, remembering when each prompt was last
+ * dealt, and each day deals from the least recently played prompts. So a
+ * prompt can't come back until roughly two thirds of its pool has been played,
+ * with no repeats at cycle boundaries. Days before SPACED_FROM use the original
+ * deck deal (over the prompts that existed then).
+ */
+export function dailyShiftIds(broadPool, specialistPool, dateKey, size = ROUND_SIZE) {
+  const last = new Map();
+  const total = Math.max(0, dayIndex(dateKey));
+  let ids = [];
+  for (let d = 0; d <= total; d++) {
+    const key = addDays(EPOCH, d);
+    const broad = liveOn(broadPool, key);
+    const spec = liveOn(specialistPool, key);
+    if (key < SPACED_FROM) {
+      ids = dailyMixIds(broad, spec, key, size);
+    } else {
+      const nb = spec.length ? Math.min(BROAD_PER_SHIFT, size, broad.length) : size;
+      ids = shuffle(
+        [...pickSpaced(broad, last, nb, `krillowatt:spaced:broad:${key}`), ...pickSpaced(spec, last, size - nb, `krillowatt:spaced:specialist:${key}`)],
+        seededRandom(`krillowatt:order:${key}`)
+      );
+    }
+    for (const id of ids) last.set(id, d);
+  }
+  return ids;
+}
