@@ -6,7 +6,7 @@ name an obscure one to light up the whole city.
 
 **Play it:** https://bbira3.github.io/krillowatt/
 
-- **7 prompts per shift**, 20 seconds each. Guesses that aren't on the list cost nothing but time. Your first correct answer locks in.
+- **7 prompts per shift**, 25 seconds each. Guesses that aren't on the list cost nothing but time. Your first correct answer locks in.
 - **Typo help:** if a guess is one or two letters off a real answer, the game asks "Did you mean…?" and you press Enter again (or tap it) to accept. It never corrects silently.
 - **Six rarity tiers:** Milliwatt 10 · Watt 25 · Kilowatt 40 · Megawatt 60 · Gigawatt 80 · Krillowatt 100.
 - **Daily Shift:** the same 7 prompts for everyone on a given (local) date. You can play it once per day, and it tracks your streak.

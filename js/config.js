@@ -1,7 +1,7 @@
 // Game rules and tunables. Content lives in /data; this file is the rulebook.
 
 export const ROUND_SIZE = 7; // prompts per shift
-export const PROMPT_SECONDS = 20; // timer per prompt
+export const PROMPT_SECONDS = 25; // timer per prompt
 export const REVEAL_SECONDS = 6; // auto-advance delay after a reveal
 
 // Daily Shift #1 falls on this local date. Shift numbers count up from here.
