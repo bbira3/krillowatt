@@ -278,7 +278,8 @@
           "Tillite",
           "Greywacke|graywacke",
           "Arkose",
-          "Turbidite"
+          "Turbidite",
+          "Tiger's eye"
         ],
         "gigawatt": [
           "Hutchinsonite",
@@ -356,7 +357,23 @@
           "Mercury (liquid native)|native mercury",
           "Carbonado|black diamond",
           "Trinitite",
-          "Fordite|Detroit agate"
+          "Fordite|Detroit agate",
+          "Skutterudite",
+          "Erythrite",
+          "Nickeline",
+          "Epidote",
+          "Wavellite",
+          "Vivianite",
+          "Anorthosite",
+          "Pallasite",
+          "Natrolite",
+          "Analcime",
+          "Thulite",
+          "Danburite",
+          "Howlite",
+          "Oolite",
+          "Septarian nodule",
+          "Greenockite"
         ]
       },
       "wrong": {
@@ -421,7 +438,7 @@
           "Ramie",
           "Sisal",
           "Coir|coconut fiber",
-          "Abaca|Manila hemp",
+          "Abaca|Manila hemp|Manila",
           "Kapok",
           "Kenaf",
           "Nettle",
@@ -483,12 +500,13 @@
           "Palm",
           "Willow",
           "Rattan",
-          "Wicker"
+          "Wicker",
+          "Plastic"
         ],
         "megawatt": [
           "Lotus fiber|lotus silk",
           "Mulberry silk",
-          "Tussah silk|tussar|wild silk",
+          "Tussah silk|tussar|wild silk|tussah",
           "Eri silk",
           "Muga silk",
           "Anaphe silk",
@@ -503,7 +521,7 @@
           "Mink",
           "Sable",
           "Beaver",
-          "Dog hair|chiengora",
+          "Dog hair|chiengora|dog",
           "Ostrich feather",
           "Eider down",
           "Lambswool",
@@ -560,7 +578,10 @@
           "Amosite|brown asbestos",
           "Chrysotile|white asbestos",
           "Tremolite",
-          "Actinolite"
+          "Actinolite",
+          "Muscle",
+          "Camel",
+          "Dietary"
         ],
         "gigawatt": [
           "Golden orb weaver silk|golden spider silk",
@@ -580,11 +601,48 @@
           "Cocos nucifera",
           "Ceiba|Ceiba pentandra",
           "Asclepias",
-          "Typha|cattail|bulrush"
+          "Typha|cattail|bulrush",
+          "Tungsten",
+          "Metallic|Lurex",
+          "Possum",
+          "Bagasse",
+          "Bison"
         ],
         "krillowatt": [
           "Tibetan antelope|chiru",
-          "Beaver felt|beaver hat felt"
+          "Beaver felt|beaver hat felt",
+          "Sunn hemp",
+          "Lastol",
+          "Vinylon",
+          "Vinal",
+          "M5",
+          "Eri",
+          "Muga",
+          "Mulberry",
+          "Orlon",
+          "Dacron",
+          "Terylene",
+          "Elastin",
+          "Actin",
+          "Fibrin",
+          "Keratin",
+          "Fique",
+          "Palmyra",
+          "Oil palm",
+          "Sorghum",
+          "Resilin",
+          "Nerve",
+          "Shoddy",
+          "Polynosic",
+          "Nextel",
+          "PEEK",
+          "Zirconia",
+          "Lanital",
+          "Kynol",
+          "Nano",
+          "Sansevieria",
+          "Curauá",
+          "Eucalyptus"
         ]
       },
       "wrong": {
@@ -762,7 +820,7 @@
           "Thuya burl|thuya",
           "Macassar ebony",
           "Gaboon ebony",
-          "African blackwood|mpingo",
+          "African blackwood|mpingo|grenadilla",
           "Black palm",
           "Coconut palm|cocowood",
           "Bloodwood|satine",
@@ -827,11 +885,15 @@
           "Katsura",
           "Sen",
           "Mizunara|Japanese oak",
-          "Shedua",
+          "Shedua|Ovangkol",
           "Bilinga",
           "Opepe",
           "Dibetou",
-          "Limba|korina"
+          "Limba|korina",
+          "Christmas tree",
+          "Pallet",
+          "Palm",
+          "Pecan"
         ],
         "gigawatt": [
           "Bristlecone pine",
@@ -859,14 +921,44 @@
           "Tindalo",
           "Agoho",
           "Apitong",
-          "Dao"
+          "Dao",
+          "Butternut",
+          "Hackberry",
+          "Tupelo",
+          "Kiri",
+          "Shiplap",
+          "Sleeper",
+          "Tongue and groove"
         ],
         "krillowatt": [
           "Fossil wood|petrified wood",
           "Kauri (ancient swamp)|ancient kauri|swamp kauri",
           "Sinker cypress|sinker wood",
           "Holy wood|palo santo",
-          "Bog yew"
+          "Bog yew",
+          "Madrone",
+          "Imbuia",
+          "Garapa",
+          "Massaranduba",
+          "Wawa",
+          "Primavera",
+          "Amaranth",
+          "Gmelina",
+          "Laburnum",
+          "Rowan",
+          "Whitebeam",
+          "Hawthorn",
+          "Buckeye",
+          "Sumac",
+          "Cottonwood",
+          "Marblewood",
+          "Santos mahogany",
+          "Granadillo",
+          "Moabi",
+          "Pyinkado",
+          "Neem",
+          "Sheesham",
+          "Deodar"
         ]
       },
       "wrong": {
@@ -1017,7 +1109,20 @@
           "Chloride attack|rebar corrosion",
           "Scour",
           "Settlement|subsidence",
-          "Liquefaction"
+          "Liquefaction",
+          "Break",
+          "Burn",
+          "Dent",
+          "Rot",
+          "Tear",
+          "Explode",
+          "Fire",
+          "Water damage",
+          "Chipping",
+          "Stretching",
+          "Peeling",
+          "Bad weld",
+          "Loose bolt"
         ],
         "megawatt": [
           "Stage II crack growth|Paris law",
@@ -1087,7 +1192,20 @@
           "Stable crack growth|R-curve",
           "Unstable fracture",
           "Fast fracture",
-          "Leak-before-break|LBB"
+          "Leak-before-break|LBB",
+          "Impact",
+          "Warping",
+          "Splitting",
+          "Overstress",
+          "Scratch",
+          "Puncture",
+          "Aging",
+          "Clogging",
+          "Freezing",
+          "Manufacturing defect",
+          "Contamination",
+          "Dry rot",
+          "Fraying"
         ],
         "gigawatt": [
           "Adiabatic shear",
@@ -1116,14 +1234,39 @@
           "Fluid-elastic instability",
           "Water hammer",
           "Oil whip",
-          "Rotor rub"
+          "Rotor rub",
+          "Stress relaxation",
+          "Punching shear",
+          "Radiation embrittlement",
+          "Termites",
+          "Rupture",
+          "Shrinkage",
+          "Block shear"
         ],
         "krillowatt": [
           "Tin pest",
           "Bronze disease",
           "Glass disease|crizzling",
           "Vinegar syndrome",
-          "Pest (intermetallic)|pest"
+          "Pest (intermetallic)|pest",
+          "Creep cavitation",
+          "Ponding",
+          "Electrical fluting",
+          "Hydride blistering",
+          "Web crippling",
+          "Oil whirl",
+          "Subsurface fatigue",
+          "Skidding",
+          "White etching cracks",
+          "Freckling",
+          "Exfoliation",
+          "Shear lag",
+          "Prying",
+          "Popcorning",
+          "Water treeing",
+          "Zipper effect",
+          "Plasticizer loss",
+          "Fiber buckling"
         ]
       },
       "wrong": {
@@ -1157,7 +1300,7 @@
           "Precipitation hardening|age hardening|aging|ageing",
           "Solution treatment|solution annealing|solutionizing",
           "Austenitizing",
-          "Cryogenic treatment|cryo|deep cryogenic treatment|sub-zero treatment",
+          "Cryogenic treatment|cryo|deep cryogenic treatment|sub-zero treatment|Freezing",
           "Work hardening|strain hardening|cold working",
           "Spheroidizing|spheroidising|spheroidize",
           "Recrystallization annealing|recrystallisation",
@@ -1179,7 +1322,7 @@
           "Liquid carburizing|salt bath carburizing",
           "Plasma nitriding|ion nitriding",
           "Gas nitriding",
-          "Salt bath nitriding|Tufftride|Melonite|QPQ",
+          "Salt bath nitriding|Tufftride|Melonite|QPQ|Tenifer",
           "Chromizing",
           "Aluminizing",
           "Siliconizing",
@@ -1229,7 +1372,12 @@
           "Sintering",
           "Controlled rolling|thermomechanical processing|TMCP",
           "Patenting",
-          "Ausforming"
+          "Ausforming",
+          "Forging",
+          "Oil quench",
+          "Water quench",
+          "Heating",
+          "Cooling"
         ],
         "megawatt": [
           "Q&T|quench and temper|quenched and tempered",
@@ -1268,7 +1416,11 @@
           "Spring temper",
           "Full hard",
           "Half hard",
-          "Quarter hard"
+          "Quarter hard",
+          "Surface hardening",
+          "Air cooling",
+          "Furnace cooling",
+          "Vacuum heat treating"
         ],
         "gigawatt": [
           "Ausaging",
@@ -1286,12 +1438,33 @@
           "Rapid thermal annealing|RTA|rapid thermal processing",
           "Laser annealing",
           "Spike annealing",
-          "Forming gas anneal|forming gas"
+          "Forming gas anneal|forming gas",
+          "Cyaniding",
+          "Brine quench",
+          "Polymer quench"
         ],
         "krillowatt": [
           "Wootz|wootz steel",
           "Japanese differential hardening|hamon",
-          "Case hardening with bone char|bone char"
+          "Case hardening with bone char|bone char",
+          "Yaki-ire",
+          "Vanadizing",
+          "Salt bath",
+          "Lead bath",
+          "Beta annealing",
+          "Strand annealing",
+          "T73",
+          "H900",
+          "Stabilizing",
+          "Interrupted quench",
+          "Spray quench",
+          "Black oxide",
+          "Snap temper",
+          "Blackheart",
+          "Whiteheart",
+          "Dual-phase",
+          "Step quench",
+          "Dehydrogenation"
         ]
       },
       "wrong": {
@@ -1320,10 +1493,10 @@
           "Erosion corrosion",
           "Oxidation",
           "Tarnish|tarnishing",
-          "Patina|verdigris",
+          "Patina|verdigris|Green copper",
           "Microbial|MIC|microbiologically influenced",
           "Fretting",
-          "Atmospheric",
+          "Atmospheric|Air",
           "Marine|seawater|saltwater corrosion",
           "Concentration cell|differential aeration|oxygen concentration cell",
           "Hydrogen embrittlement",
@@ -1394,7 +1567,16 @@
           "Mill scale corrosion",
           "Wet storage stain",
           "Lead corrosion|white lead",
-          "Silver tarnish|silver sulfide"
+          "Silver tarnish|silver sulfide",
+          "Salt",
+          "Water",
+          "Electrical",
+          "Battery",
+          "Surface",
+          "Bacterial",
+          "Chemical",
+          "Road salt",
+          "Battery terminal"
         ],
         "megawatt": [
           "Intergranular SCC|IGSCC",
@@ -1425,10 +1607,17 @@
           "Hydrogen overpressure",
           "Caustic gouging",
           "Phosphate hideout",
-          "Chelant corrosion"
+          "Chelant corrosion",
+          "Stress",
+          "Dry",
+          "Wet",
+          "Concrete rebar",
+          "Aluminum",
+          "Localized",
+          "Sulfide"
         ],
         "gigawatt": [
-          "Grooving corrosion|preferential weld corrosion",
+          "Grooving corrosion|preferential weld corrosion|groove",
           "Ringworm corrosion",
           "End grain attack",
           "Mesa corrosion",
@@ -1448,13 +1637,39 @@
           "Type 1 hot corrosion|high temperature hot corrosion|HTHC",
           "Type 2 hot corrosion|low temperature hot corrosion|LTHC",
           "Selective oxidation",
-          "Spallation"
+          "Spallation",
+          "Splash zone",
+          "Chloride",
+          "Red plague",
+          "Poultice",
+          "Top of line",
+          "Ammonia",
+          "Rouging",
+          "Environmental cracking"
         ],
         "krillowatt": [
           "Microgalvanic corrosion",
           "Tribocorrosion",
           "Radiolytic corrosion|radiolysis",
-          "Glass corrosion|glass weathering|crizzling"
+          "Glass corrosion|glass weathering|crizzling",
+          "Nodular",
+          "Shadow",
+          "Purple plague",
+          "Creep corrosion",
+          "Pack rust",
+          "Accelerated low water|ALWC",
+          "Vapor phase",
+          "Biogenic sulfuric acid",
+          "Cathodic",
+          "Glass weeping|glass disease",
+          "Black plague",
+          "Ammonium bisulfide",
+          "Worm track",
+          "Occluded cell",
+          "Osmotic blistering",
+          "Chloride stress",
+          "Pin-hole",
+          "Fingerprint"
         ]
       },
       "wrong": {
@@ -1481,7 +1696,7 @@
           "Lightweight",
           "High-strength|HSC",
           "Shotcrete|sprayed concrete|gunite",
-          "Grout",
+          "Grout|Micropile grout",
           "Stucco|render",
           "Asphalt concrete|tarmac|blacktop",
           "Roman concrete",
@@ -1489,7 +1704,7 @@
           "Fibre-reinforced|fiber-reinforced|FRC|fibrecrete",
           "Pervious|porous|permeable concrete",
           "Self-compacting|self-consolidating|SCC",
-          "Rapid-hardening|rapid setting|quick-set|quikrete",
+          "Rapid-hardening|rapid setting|quick-set|quikrete|fast-setting",
           "Mass concrete",
           "Plain concrete|PCC|unreinforced",
           "Lime mortar|lime",
@@ -1499,7 +1714,7 @@
           "Cob",
           "Geopolymer",
           "Polymer concrete",
-          "Glass-reinforced concrete|GRC|GFRC"
+          "Glass-reinforced concrete|GRC|GFRC|Glass fiber reinforced"
         ],
         "kilowatt": [
           "Post-tensioned|post-tensioning",
@@ -1523,9 +1738,9 @@
           "Calcium sulfoaluminate|CSA",
           "Magnesium phosphate cement",
           "Magnesia cement|Sorel cement|magnesium oxychloride",
-          "Expansive cement|shrinkage-compensating",
-          "Oil well cement",
-          "Refractory concrete|castable|refractory castable",
+          "Expansive cement|shrinkage-compensating|Type K",
+          "Oil well cement|Class G",
+          "Refractory concrete|castable|refractory castable|gunning",
           "Aerated concrete|AAC|autoclaved aerated concrete|Hebel|Siporex|Ytong",
           "Foamed concrete|foam concrete|cellular concrete",
           "No-fines concrete",
@@ -1590,7 +1805,7 @@
           "Basalt fibre concrete|basalt fiber concrete",
           "Steel fibre reinforced|SFRC",
           "Polypropylene fibre|synthetic fibre",
-          "Slurry infiltrated fiber concrete|SIFCON",
+          "Slurry infiltrated fiber concrete|SIFCON|Slurry-infiltrated",
           "Reactive powder concrete|RPC",
           "Densified with small particles|DSP",
           "Macro-defect-free|MDF cement",
@@ -1608,7 +1823,12 @@
           "Spun concrete|centrifugally cast",
           "Prestressed concrete cylinder pipe|PCCP",
           "Lunarcrete|lunar concrete",
-          "Marscrete|martian concrete"
+          "Marscrete|martian concrete",
+          "Stained",
+          "Recycled",
+          "Driveway",
+          "Bagged",
+          "Wet"
         ],
         "gigawatt": [
           "Hydraulic lime NHL|NHL 3.5|natural hydraulic lime",
@@ -1626,14 +1846,29 @@
           "Sticky rice mortar|sticky rice",
           "Bitumen mortar|bitumen (Mesopotamian)",
           "Tabby",
-          "Maritime Roman concrete|Roman marine concrete"
+          "Maritime Roman concrete|Roman marine concrete",
+          "Glow-in-the-dark",
+          "Limecrete",
+          "Vacuum",
+          "Pumped"
         ],
         "krillowatt": [
           "Coignet béton aggloméré|béton aggloméré",
           "Monier system|Monier",
           "Hennebique system|Hennebique",
           "Ransome bar|Ransome",
-          "Lambot's boat|Lambot"
+          "Lambot's boat|Lambot",
+          "Bacterial",
+          "Thinset",
+          "Vermiculite",
+          "Perlite",
+          "Rubberized",
+          "Phosphate",
+          "Gypsum",
+          "Snowcrete",
+          "Lightweight aggregate|LECA",
+          "Smart",
+          "Magnesium oxide"
         ]
       },
       "wrong": {
@@ -1680,7 +1915,7 @@
         "kilowatt": [
           "Friction pile",
           "End-bearing pile|end bearing",
-          "CFA pile|continuous flight auger",
+          "CFA pile|continuous flight auger|CFA",
           "Mini pile|micropile",
           "Sheet pile|sheet piling",
           "Secant pile|secant wall",
@@ -1701,7 +1936,7 @@
           "Stone columns|vibro replacement",
           "Vibro compaction",
           "Dynamic compaction",
-          "Rammed aggregate piers|Geopier",
+          "Rammed aggregate piers|Geopier|Rammed aggregate",
           "Soil nailing|soil nails",
           "Ground anchors|tieback|tiebacks",
           "Underpinning",
@@ -1717,7 +1952,7 @@
           "Cofferdam",
           "Frost-protected shallow foundation|FPSF",
           "Insulated slab|Swedish slab",
-          "Waffle slab|waffle raft",
+          "Waffle slab|waffle raft|Waffle",
           "Post-tensioned slab|PT slab",
           "Pier and beam|post and beam",
           "Pole foundation",
@@ -1731,7 +1966,11 @@
           "Eccentric footing",
           "Sloped footing|stepped footing",
           "Inverted arch",
-          "Grillage|steel grillage"
+          "Grillage|steel grillage",
+          "Concrete",
+          "Brick",
+          "Wood",
+          "Cinder block"
         ],
         "megawatt": [
           "Benoto pile",
@@ -1776,7 +2015,15 @@
           "Conical shell",
           "Skirted foundation",
           "Spudcan",
-          "Mudmat"
+          "Mudmat",
+          "T-shaped",
+          "Frost-protected",
+          "Monolithic",
+          "Post",
+          "Skirt",
+          "Bored",
+          "Gravel pad",
+          "Block and beam"
         ],
         "gigawatt": [
           "Corduroy|corduroy road",
@@ -1799,7 +2046,13 @@
           "Gabion|gabions",
           "Crib wall|cribbing",
           "Earthbag|superadobe",
-          "Tire foundation|Earthship"
+          "Tire foundation|Earthship",
+          "Wood permanent",
+          "Franki",
+          "Jet grouted",
+          "Under-reamed|belled",
+          "Insulated concrete form|ICF",
+          "Vibro"
         ],
         "krillowatt": [
           "Well curb|well sinking",
@@ -1807,7 +2060,26 @@
           "Gow caisson|Gow",
           "Compressol pile",
           "Simplex pile",
-          "Raymond pile|Raymond step taper"
+          "Raymond pile|Raymond step taper",
+          "Superslab",
+          "Tripod",
+          "Machine",
+          "Pier and grade beam",
+          "Pin",
+          "Rock socket",
+          "Sand compaction",
+          "Soil-cement column|deep soil mixing",
+          "Rigid inclusion",
+          "Hyperbolic paraboloid",
+          "Precast",
+          "Raymond",
+          "Under-slab void|void form",
+          "Anchored",
+          "Tension leg",
+          "Bucket",
+          "Cribwork",
+          "Bamboo",
+          "Permafrost thermosyphon|thermosyphon"
         ]
       },
       "wrong": {
@@ -1841,7 +2113,7 @@
           "Plate",
           "Round bar|rod|round",
           "Square bar|square",
-          "Wide flange|W-shape",
+          "Wide flange|W-shape|Guard rail",
           "RHS|rectangular hollow section",
           "SHS|square hollow section",
           "HSS|hollow structural section|hollow section",
@@ -1863,7 +2135,7 @@
           "Equal angle",
           "Bulb flat|bulb plate|Holland profile",
           "Bulb tee",
-          "Rail",
+          "Rail|Railroad track",
           "Sheet pile|Larssen|AZ|U-pile",
           "Purlin|C-purlin|Z-purlin",
           "Sigma section",
@@ -1896,10 +2168,14 @@
           "Threaded rod|all-thread",
           "Anchor bolt",
           "Shear stud|stud",
-          "Embed plate|embed"
+          "Embed plate|embed",
+          "Sheet",
+          "U",
+          "Wire",
+          "Coil"
         ],
         "megawatt": [
-          "Slimdek|asymmetric beam|ASB",
+          "Slimdek|asymmetric beam|ASB|slimflor",
           "Slimfloor",
           "Delta beam|Deltabeam",
           "Composite beam",
@@ -1925,7 +2201,14 @@
           "Curved beam|cambered|camber",
           "Monorail beam|crane rail|crane beam",
           "Runway beam",
-          "Lattice tower angle"
+          "Lattice tower angle",
+          "Strip",
+          "Bar",
+          "Rectangular",
+          "Decking",
+          "Billet",
+          "Slab",
+          "Ingot"
         ],
         "gigawatt": [
           "Bethlehem beam|Grey beam|Grey mill",
@@ -1940,13 +2223,39 @@
           "Buckle plate",
           "Corrugated iron|galvanised corrugated iron",
           "Pressed steel",
-          "Flitch beam|flitch plate|flitched beam"
+          "Flitch beam|flitch plate|flitched beam",
+          "MC",
+          "IPE",
+          "HEA",
+          "HEB",
+          "UPN",
+          "Bloom",
+          "Slotted angle",
+          "Elliptical",
+          "Octagonal"
         ],
         "krillowatt": [
           "Fairbairn tubular|Fairbairn",
           "Bogardus cast iron|cast iron front",
           "Hodgkinson beam",
-          "Box girder (Britannia Bridge)|tubular girder"
+          "Box girder (Britannia Bridge)|tubular girder",
+          "HEM",
+          "IPN",
+          "T-slot",
+          "J",
+          "UPE",
+          "RSJ",
+          "Pipe pile",
+          "Triangular",
+          "Fluted",
+          "Rolled hollow",
+          "Star angle",
+          "Corrugated web",
+          "Combi wall|king pile",
+          "Quarter round",
+          "Diamond",
+          "EHS",
+          "Mine arch|arch"
         ]
       },
       "wrong": {
@@ -1966,7 +2275,7 @@
           "Dislocation|dislocations"
         ],
         "watt": [
-          "Vacancy|vacancies",
+          "Vacancy|vacancies|Hole",
           "Interstitial|interstitials",
           "Grain boundary|grain boundaries",
           "Edge dislocation",
@@ -2126,7 +2435,15 @@
           "Spinodal",
           "Coherent precipitate",
           "Dislocation forest",
-          "Taylor lattice"
+          "Taylor lattice",
+          "Salt",
+          "Quartz",
+          "Ice",
+          "Cube",
+          "Hexagon",
+          "Impurity",
+          "Snowflake",
+          "Defect"
         ],
         "gigawatt": [
           "Kagome lattice|kagome",
@@ -2144,14 +2461,34 @@
           "Wigner crystal",
           "Time crystal",
           "Skyrmion lattice|skyrmion",
-          "Vortex lattice|Abrikosov lattice"
+          "Vortex lattice|Abrikosov lattice",
+          "Frenkel",
+          "Schottky"
         ],
         "krillowatt": [
           "Weaire-Phelan structure|Weaire-Phelan",
           "Kelvin structure|Kelvin foam",
           "Wigner-Seitz cell|Wigner-Seitz",
           "Voronoi|Voronoi cell",
-          "Dirichlet domain"
+          "Dirichlet domain",
+          "Gyroid",
+          "Calcite",
+          "Brucite",
+          "Zeolite",
+          "Chalcopyrite",
+          "Max phase",
+          "Dumbbell",
+          "Frank loop",
+          "Triangular",
+          "NV center",
+          "Polytype",
+          "Incommensurate",
+          "Sodalite",
+          "Double perovskite",
+          "K2NiF4",
+          "Suzuki atmosphere",
+          "Whisker",
+          "Colloidal"
         ]
       },
       "wrong": {

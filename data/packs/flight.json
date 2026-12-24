@@ -162,13 +162,36 @@
           "Armadillo Aerospace",
           "Starchaser",
           "Copenhagen Suborbitals",
-          "Interorbital Systems"
+          "Interorbital Systems",
+          "Interstellar Technologies",
+          "Astroscale",
+          "HyImpulse",
+          "Iceye",
+          "Hawkeye 360",
+          "Spire",
+          "AST SpaceMobile",
+          "Muon Space",
+          "Redwire",
+          "AstroForge",
+          "ABL Space Systems"
         ],
         "krillowatt": [
           "OTRAG",
           "GIRD|Group for the Study of Reactive Motion",
           "Raketenflugplatz|Raketenflugplatz Berlin",
-          "Peenemünde Army Research Center|Heeresversuchsanstalt"
+          "Peenemünde Army Research Center|Heeresversuchsanstalt",
+          "Perigee Aerospace",
+          "Innospace",
+          "SENER",
+          "GISTDA",
+          "TÜBİTAK Uzay|Turkish Space Agency",
+          "EgSA",
+          "SANSA",
+          "LAPAN",
+          "ANGKASA",
+          "SpinLaunch",
+          "TransAstra",
+          "Starfish Space"
         ]
       }
     },
@@ -370,7 +393,8 @@
           "Joe Walker",
           "Michael Adams",
           "Mike Melvill|Melvill",
-          "Brian Binnie"
+          "Brian Binnie",
+          "Shubhanshu Shukla"
         ],
         "gigawatt": [
           "Toyohiro Akiyama",
@@ -394,7 +418,8 @@
           "Valentin Bondarenko",
           "Grigori Nelyubov",
           "Vladimir Vasyutin",
-          "Gennady Strekalov"
+          "Gennady Strekalov",
+          "Sarah Gillis"
         ],
         "krillowatt": [
           "Ham the chimp|Ham",
@@ -402,7 +427,10 @@
           "Belka and Strelka|Belka|Strelka",
           "Félicette",
           "Enos",
-          "Albert II"
+          "Albert II",
+          "Sławosz Uznański",
+          "Yi So-yeon",
+          "Ellen Baker"
         ]
       },
       "wrong": {
@@ -556,7 +584,10 @@
           "Mean motion",
           "Osculating orbit|osculating elements",
           "Ephemeris",
-          "SGP4"
+          "SGP4",
+          "Lunar",
+          "Eclipse",
+          "Orbital debris"
         ],
         "gigawatt": [
           "Herrick-Gibbs",
@@ -576,12 +607,21 @@
           "Statite",
           "Polar sitter",
           "Pole-sitter",
-          "Clarke orbit|Clarke belt"
+          "Clarke orbit|Clarke belt",
+          "Beta angle",
+          "Node",
+          "Phasing maneuver"
         ],
         "krillowatt": [
           "Tisserand graph",
           "Lunar transfer via WSB|Belbruno",
-          "Interplanetary superhighway"
+          "Interplanetary superhighway",
+          "Tadpole",
+          "Clohessy-Wiltshire equations",
+          "Analemma",
+          "Semi-latus rectum",
+          "R-bar",
+          "V-bar"
         ]
       },
       "wrong": {
@@ -676,7 +716,7 @@
           "Scavenge pump",
           "Breather",
           "Chip detector",
-          "Borescope port",
+          "Borescope port|Boroscope port",
           "Swirler",
           "Flame holder",
           "Spray bar",
@@ -732,13 +772,28 @@
           "Pre-swirl nozzle|preswirl",
           "Cooling air|secondary air system",
           "Rim seal",
-          "Windage|windage shield"
+          "Windage|windage shield",
+          "Outlet guide vane",
+          "Containment ring"
         ],
         "krillowatt": [
           "Pre-cooler",
           "Rotating detonation combustor|RDE",
           "Pulse detonation combustor|PDE",
-          "Third stream|adaptive cycle|variable cycle"
+          "Third stream|adaptive cycle|variable cycle",
+          "Fir tree root",
+          "Oil scavenge pump",
+          "Turbine exhaust case",
+          "Tip clearance control",
+          "Tower shaft",
+          "Abradable liner",
+          "Kevlar wrap",
+          "Tail plug",
+          "Inner barrel",
+          "Dome",
+          "Air turbine starter",
+          "Integrated drive generator",
+          "Interstage seal"
         ]
       },
       "wrong": {

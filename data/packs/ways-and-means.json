@@ -12,7 +12,7 @@
       ],
       "answers": {
         "milliwatt": [
-          "Oil|lubricant|lubrication",
+          "Oil|lubricant|lubrication|lube",
           "Grease",
           "Ball bearings|bearings",
           "Wheels|wheel",
@@ -32,11 +32,20 @@
           "Magnetic levitation|maglev",
           "Silicone spray|silicone lubricant",
           "Vaseline|petroleum jelly",
-          "Lighter load|less weight|reduce weight",
+          "Lighter load|less weight|reduce weight|reduce normal force",
           "Cooking oil|butter",
           "Synovial fluid|cartilage|joints",
           "Saliva|mucus",
-          "Snow|sledge|sled"
+          "Snow|sledge|sled",
+          "Marbles",
+          "Banana peel|banana skin",
+          "Motor oil|engine oil",
+          "Olive oil",
+          "Dish soap|washing-up liquid",
+          "Ice skates",
+          "Skis",
+          "Casters|castors",
+          "Rolling instead of sliding|rolling"
         ],
         "kilowatt": [
           "Bushings|bronze bushing|oil-impregnated bushing|sintered bronze",
@@ -71,23 +80,59 @@
           "Air lubrication|air lubrication system|ship bubbles|micro-bubbles",
           "Ball transfer units|ball transfer|ball casters",
           "Air skates|air casters|air film|load moving system",
-          "Rail (vs road)|train on rails|steel wheel on steel rail"
+          "Rail (vs road)|train on rails|steel wheel on steel rail",
+          "Roller bearing",
+          "Needle bearing|needle roller bearing",
+          "Thrust bearing",
+          "Ceramic bearings",
+          "Chain lube|chain oil",
+          "Baby oil",
+          "Mud",
+          "Furniture sliders|felt pads",
+          "Streamlining",
+          "Penetrating oil",
+          "Gear oil",
+          "Candle wax|paraffin wax"
         ],
         "megawatt": [
           "Elastohydrodynamic lubrication|EHL|EHD",
           "Boundary lubrication",
           "Mixed lubrication",
-          "Run-in|running-in|break-in"
+          "Run-in|running-in|break-in",
+          "Tapered roller bearing",
+          "Algae|slime",
+          "Aquaplaning|hydroplaning",
+          "Animal fat|lard|tallow",
+          "Vacuum",
+          "Furniture polish",
+          "Coconut oil",
+          "Conveyor rollers"
         ],
         "gigawatt": [
           "Vacuum-compatible lubricant|Fomblin|PFPE|perfluoropolyether",
           "Gold film lubricant|soft metal film|silver plating (lubricant)",
-          "Babbitt|white metal|babbitt metal"
+          "Babbitt|white metal|babbitt metal",
+          "Foil bearing|gas foil bearing",
+          "Ball screw|recirculating balls",
+          "Whale oil|sperm oil",
+          "Castor oil",
+          "Cable pulling lubricant|wire pulling lube",
+          "Electropolishing",
+          "Ultrasonic vibration|ultrasonic lubrication",
+          "Snail slime",
+          "Drilling mud"
         ],
         "krillowatt": [
           "Egyptian water on sand|wetting the sand|sledge on wet sand",
           "Leonardo's friction experiments|Leonardo da Vinci",
-          "Amontons' laws|Amontons"
+          "Amontons' laws|Amontons",
+          "Lignum vitae",
+          "Knife-edge pivot|knife edge",
+          "Flexure pivot|flexures",
+          "Bentonite slurry|bentonite",
+          "Slickwater",
+          "Ferrofluid bearing",
+          "Nanodiamonds"
         ]
       },
       "wrong": {
@@ -114,7 +159,7 @@
           "Fairing|fairings",
           "Nose cone",
           "Kammback|Kamm tail",
-          "Wheel covers|aero wheels|wheel spats|spats",
+          "Wheel covers|aero wheels|wheel spats|spats|fender skirts",
           "Underbody panels|flat floor|undertray",
           "Side skirts|trailer skirts",
           "Boat tail|trailer tail",
@@ -135,7 +180,13 @@
           "Winglets|wingtips|sharklets",
           "Retractable landing gear|landing gear up",
           "Flush rivets",
-          "Laminar flow wing|laminar flow"
+          "Laminar flow wing|laminar flow",
+          "Tight clothes|lycra|spandex",
+          "Swim cap",
+          "Lie flat|prone position|lie down",
+          "Narrow tires|narrow tyres|skinny tires",
+          "Roof up|close the convertible roof",
+          "Close the sunroof|sunroof shut"
         ],
         "kilowatt": [
           "Vortex generators",
@@ -164,22 +215,61 @@
           "Disc wheel|disc wheels",
           "Deep-section rims|deep rims",
           "Speed suit|speed skating suit",
-          "Ski tuck|downhill tuck"
+          "Ski tuck|downhill tuck",
+          "Tonneau cover|truck bed cover",
+          "Fastback|sloping rear",
+          "Sloped windshield|raked windscreen",
+          "Flush door handles|pop-out door handles",
+          "Remove wing mirrors|delete the mirrors",
+          "Fly higher|higher altitude|thinner air",
+          "Vacuum tube|hyperloop|evacuated tube",
+          "Internal cable routing|hidden cables",
+          "Retract flaps|flaps up",
+          "Longer wings|high aspect ratio|higher aspect ratio",
+          "Clean the hull|hull cleaning|scrape off barnacles",
+          "Sharp nose|pointed nose",
+          "Thin airfoil|thinner wing",
+          "Longer hull|slender hull"
         ],
         "megawatt": [
           "Ski jump V-style|V-style",
           "Compliant coating|dolphin skin|compliant wall",
-          "Plasma actuator|plasma flow control|DBD actuator"
+          "Plasma actuator|plasma flow control|DBD actuator",
+          "Recumbent position|recumbent bike",
+          "Engine cowling|NACA cowling",
+          "Elliptical wing",
+          "Raked wingtips",
+          "Wing root fairing|wing fillet",
+          "Internal weapons bay|internal bomb bay",
+          "Feathering propeller|feather the propeller",
+          "Monoplane|fewer wings",
+          "Catamaran|narrow hulls",
+          "Less wetted area|smaller wetted surface"
         ],
         "gigawatt": [
           "Synthetic jets|synthetic jet",
           "Sweeping jets",
-          "Base bleed|base bleed projectile"
+          "Base bleed|base bleed projectile",
+          "Superhydrophobic coating",
+          "Fish slime|fish mucus",
+          "Tubercles|humpback whale fins",
+          "Turbulators|zigzag tape|trip strip",
+          "Ground effect|fly close to the ground",
+          "Swim underwater|dolphin kick",
+          "Cantilever wing|remove struts and wires",
+          "Trim tabs",
+          "Gap seals|flap gap seals"
         ],
         "krillowatt": [
           "Boat-tail bullet",
           "Spike (aerospike nose)|aerospike nose spike|Trident missile spike",
-          "Gray's paradox|dolphin paradox"
+          "Gray's paradox|dolphin paradox",
+          "Sears-Haack body",
+          "Busemann biplane",
+          "Townend ring",
+          "Stern flap",
+          "Meredith effect",
+          "Penguin bubbles|penguins"
         ]
       },
       "wrong": {
@@ -198,9 +288,9 @@
       "answers": {
         "milliwatt": [
           "Paint|painting",
-          "Galvanizing|galvanize|galvanised|zinc coating",
+          "Galvanizing|galvanize|galvanised|zinc coating|hot-dip galvanizing",
           "Stainless steel",
-          "Oil|oiling|grease",
+          "Oil|oiling|grease|gun oil",
           "Keep it dry|dry|keep dry"
         ],
         "watt": [
@@ -220,10 +310,13 @@
           "VCI|vapor corrosion inhibitor|VCI paper|VCI bags",
           "Corrosion inhibitor|inhibitors",
           "WD-40",
-          "Clean salt off|wash off salt|rinse",
+          "Clean salt off|wash off salt|rinse|washing|car wash",
           "Sealing|sealant",
           "Epoxy coating|epoxy|fusion bonded epoxy|FBE",
-          "Weathering steel|Cor-ten"
+          "Weathering steel|Cor-ten",
+          "Keep it indoors|store indoors|garage",
+          "Cover it|car cover|tarp",
+          "Varnish|lacquer|clear coat"
         ],
         "kilowatt": [
           "Electrogalvanizing|zinc electroplating",
@@ -265,7 +358,20 @@
           "Duplex stainless|super duplex",
           "Copper-nickel|cupronickel",
           "Aluminium bronze",
-          "Polymer coatings|PVDF|fluoropolymer coating"
+          "Polymer coatings|PVDF|fluoropolymer coating",
+          "Titanium|use titanium",
+          "Gold plating|gold",
+          "Brass|bronze|use brass",
+          "Carbon fiber|carbon fibre",
+          "Enamel|vitreous enamel|porcelain enamel",
+          "Rubber coating|Plasti Dip",
+          "Cast iron seasoning|seasoning",
+          "Vaseline|petroleum jelly",
+          "Vacuum packing|vacuum seal|shrink wrap",
+          "Touch-up paint|fix scratches|avoid scratches",
+          "Regular inspection|regular maintenance",
+          "Avoid sea air|move away from the coast",
+          "Copper plating"
         ],
         "megawatt": [
           "Shot peening (SCC)|shot peening",
@@ -274,17 +380,44 @@
           "Annealing (sensitization)|solution annealing",
           "Low-carbon grades|316L|304L|L grades",
           "Stabilized grades|321|347|stabilized stainless",
-          "Self-healing coating|microcapsule coating"
+          "Self-healing coating|microcapsule coating",
+          "Rust converter|tannic acid",
+          "Oxygen absorber",
+          "Air conditioning",
+          "Nail polish",
+          "Coolant|antifreeze|coolant additives",
+          "Galvalume|Zincalume",
+          "Red lead|red lead paint",
+          "Zinc chromate",
+          "Bedliner|polyurea|truck bed liner",
+          "Electropolishing",
+          "Cement mortar lining|cement lining",
+          "Conformal coating",
+          "Dielectric grease"
         ],
         "gigawatt": [
           "Sol-gel coating",
           "Volatile amines|filming amines|neutralizing amines",
-          "Iron Pillar of Delhi|Delhi iron pillar"
+          "Iron Pillar of Delhi|Delhi iron pillar",
+          "Chalk in the toolbox|chalk",
+          "Camphor",
+          "Aluminized steel|aluminizing|thermal spray aluminum",
+          "Nitriding|Tenifer",
+          "Anodic protection",
+          "Phosphate dosing|orthophosphate",
+          "Micaceous iron oxide",
+          "Titanium nitride coating|titanium nitride",
+          "Rhodium plating",
+          "Stray current drainage|drainage bond"
         ],
         "krillowatt": [
           "Gun barrels (browning)|browning",
           "Forth Bridge painting|painting the Forth Bridge",
-          "Eiffel Tower paint|Eiffel Tower repainting"
+          "Eiffel Tower paint|Eiffel Tower repainting",
+          "Calcium nitrite",
+          "Terne|terne plate",
+          "Chloride extraction",
+          "Graphene coating|graphene"
         ]
       },
       "wrong": {
@@ -310,14 +443,14 @@
         "watt": [
           "Fuel injection|direct injection",
           "Cold air intake|air intake",
-          "Exhaust|performance exhaust|headers|exhaust manifold",
-          "ECU tune|remap|chip tuning|tuning",
+          "Exhaust|performance exhaust|headers|exhaust manifold|sports exhaust",
+          "ECU tune|remap|chip tuning|tuning|dyno tuning",
           "Higher compression|compression ratio",
           "Higher RPM|rev higher|rev limit",
           "Intercooler",
           "Better fuel|race fuel|higher octane|E85",
           "Bigger valves|valves",
-          "Camshaft|performance cam|cam",
+          "Camshaft|performance cam|cam|high-lift cam",
           "Twin turbo",
           "Weight reduction|lighter|lightweight",
           "Throttle body|bigger throttle body",
@@ -325,7 +458,12 @@
           "Free-flowing air filter|K&N filter|air filter",
           "Ignition timing|advance timing",
           "Water injection|water-methanol injection|meth injection",
-          "Hybrid|electric motor|hybrid assist|KERS"
+          "Hybrid|electric motor|hybrid assist|KERS",
+          "Engine swap|V8 swap",
+          "Straight pipe|muffler delete",
+          "Tune-up|service|regular maintenance",
+          "Spark plugs|better spark plugs",
+          "Bigger carburetor|carburetor|carburettor"
         ],
         "kilowatt": [
           "Variable valve timing|VVT|VANOS|VTEC",
@@ -351,7 +489,14 @@
           "Pre-chamber ignition|turbulent jet ignition|TJI",
           "Rotary engine|Wankel",
           "Two-stroke|2-stroke",
-          "Reduce friction|low friction oil"
+          "Reduce friction|low friction oil",
+          "High-flow catalytic converter|cat delete|decat",
+          "Bigger injectors|larger injectors",
+          "Bigger fuel pump|fuel pump",
+          "Dual exhaust|twin exhaust",
+          "Cold weather|dense air|cooler air",
+          "More fuel|richer mixture",
+          "Octane booster|fuel additive"
         ],
         "megawatt": [
           "Charge cooling|chargecooler|water-to-air intercooler",
@@ -360,17 +505,50 @@
           "Variable compression ratio|VC-Turbo|Nissan VC",
           "Opposed piston",
           "Turbocompounding|turbo-compound",
-          "Waste heat recovery|MGU-H|ERS"
+          "Waste heat recovery|MGU-H|ERS",
+          "Roots blower",
+          "Centrifugal supercharger",
+          "Twin-screw supercharger|screw supercharger",
+          "Quad turbo",
+          "Hemi|hemispherical head|hemispherical combustion chamber",
+          "Titanium connecting rods|lightweight internals",
+          "Standalone ECU",
+          "Carbon cleaning|decarbonizing|walnut blasting",
+          "Lower altitude|sea level",
+          "Wastegate adjustment|wastegate",
+          "Afterburner|reheat"
         ],
         "gigawatt": [
           "Pneumatic valve springs|pneumatic valves|F1 valves",
           "Desmodromic valves|desmodromic|Ducati",
-          "Wright R-3350 turbo-compound|Wright Turbo-Compound"
+          "Wright R-3350 turbo-compound|Wright Turbo-Compound",
+          "Underdrive pulleys",
+          "Electric water pump",
+          "Ceramic coating|thermal barrier coating",
+          "Exhaust wrap|heat wrap",
+          "Roller rockers",
+          "Stiffer valve springs|valve springs",
+          "Lightened crankshaft|knife-edged crankshaft",
+          "Flat-plane crank",
+          "Crossflow head|crossflow cylinder head",
+          "Oversquare engine|bigger bore shorter stroke",
+          "Equal-length headers",
+          "Blueprinting",
+          "Balancing",
+          "Sleeve valves",
+          "Propane injection",
+          "Superheater|superheated steam",
+          "Higher boiler pressure"
         ],
         "krillowatt": [
           "Rolls-Royce Merlin two-stage supercharger|two-stage supercharger",
           "GM-1 nitrous|GM-1 boost",
-          "MW-50|water-methanol MW-50"
+          "MW-50|water-methanol MW-50",
+          "Windage tray",
+          "Crankcase vacuum pump",
+          "Squish band|quench area",
+          "Film cooling|turbine blade cooling",
+          "Liquid oxygen injection|oxygen injection"
         ]
       },
       "wrong": {
@@ -392,7 +570,7 @@
           "Loss of power|power failure|station blackout|loss of offsite power",
           "Overheating|high temperature",
           "High pressure|overpressure",
-          "Low coolant|loss of coolant|LOCA"
+          "Low coolant|loss of coolant|LOCA|coolant leak|pipe break"
         ],
         "watt": [
           "High neutron flux|high power|overpower",
@@ -411,7 +589,12 @@
           "Instrument failure|sensor failure|faulty sensor",
           "Main steam isolation valve closure|MSIV closure",
           "High radiation|radiation alarm",
-          "Grid disturbance|grid failure|frequency drop"
+          "Grid disturbance|grid failure|frequency drop",
+          "Lightning|lightning strike",
+          "Explosion",
+          "Stuck valve|valve failure",
+          "Short circuit|electrical fault",
+          "Pump failure"
         ],
         "kilowatt": [
           "Rapid power increase|high startup rate|short period|positive period",
@@ -434,24 +617,58 @@
           "Heat wave|river too warm|cooling water too warm",
           "Drought|low river level",
           "Maintenance error|human error|technician error",
-          "Test signal|spurious signal|spurious trip|false signal"
+          "Test signal|spurious signal|spurious trip|false signal",
+          "Control rod malfunction|rod control failure",
+          "Software fault|computer failure",
+          "Turbine vibration|high vibration",
+          "Substation fault|switchyard fault",
+          "Relay failure|bad relay",
+          "Blown fuse|fuse failure",
+          "Loss of circulating water|circulating water pump trip",
+          "Steam generator level low",
+          "Fuel failure|cladding failure"
         ],
         "megawatt": [
           "Loss of heat sink",
           "Loss of instrument air|instrument air failure",
           "Loss of DC power|DC bus failure",
           "Loss of vital AC bus|vital bus",
-          "Turbine overspeed"
+          "Turbine overspeed",
+          "Low steam pressure|low steam line pressure",
+          "Uncontrolled rod withdrawal|rod withdrawal accident",
+          "Feedwater control malfunction|feedwater regulating valve failure",
+          "High pressurizer level",
+          "Wiring error|loose wire"
         ],
         "gigawatt": [
           "Main transformer fault|transformer fire",
           "Geomagnetic storm|solar storm|GIC",
-          "Tornado|hurricane|extreme weather"
+          "Tornado|hurricane|extreme weather",
+          "Rod ejection",
+          "Boron dilution",
+          "Axial power imbalance|axial offset",
+          "Loss of component cooling water",
+          "Loss of service water",
+          "Loss of feedwater heating|feedwater heater loss",
+          "Generator ground fault",
+          "Loss of stator cooling",
+          "Low lube oil pressure",
+          "Turbine stop valve closure",
+          "Turbine control valve fast closure",
+          "Inverter failure",
+          "Fish in the intake|fish",
+          "Frazil ice|ice blockage|ice in the intake",
+          "Squirrel|raccoon"
         ],
         "krillowatt": [
           "Scram origin (Safety Control Rod Axe Man)|SCRAM backronym|safety control rod axe man",
           "Chicago Pile ZIP rod|ZIP|zip rod",
-          "Norman Hilberry|Hilberry"
+          "Norman Hilberry|Hilberry",
+          "Mode switch to shutdown",
+          "Steam and feedwater flow mismatch|feedwater flow mismatch",
+          "Negative flux rate",
+          "Moisture ingress",
+          "Containment isolation"
         ]
       },
       "wrong": {
@@ -484,7 +701,12 @@
           "Floating power plant|Akademik Lomonosov|floating nuclear plant",
           "Research reactor",
           "Desalination plant|nuclear desalination",
-          "District heating (nuclear)|nuclear heating"
+          "District heating (nuclear)|nuclear heating",
+          "The Sun|stars",
+          "Nuclear bomb|atomic bomb|atom bomb|nuke",
+          "Electric grid|power grid",
+          "Homes|houses",
+          "Space rover|rover"
         ],
         "kilowatt": [
           "Ulysses",
@@ -510,7 +732,17 @@
           "Microreactor|eVinci|Project Pele",
           "Antarctic base (McMurdo reactor)|McMurdo|PM-3A|Nukey Poo",
           "Army reactors|SM-1|Camp Century|PM-2A",
-          "Weather stations|Arctic weather station"
+          "Weather stations|Arctic weather station",
+          "Hydrogen bomb|thermonuclear bomb|H-bomb",
+          "Galileo|Galileo probe",
+          "Chernobyl",
+          "Fukushima|Fukushima Daiichi",
+          "Three Mile Island",
+          "Pressurized water reactor|PWR",
+          "Boiling water reactor|BWR",
+          "Fusion reactor|tokamak",
+          "Data center|data centre",
+          "Tritium exit sign|exit sign"
         ],
         "megawatt": [
           "Kilopower|KRUSTY",
@@ -520,17 +752,55 @@
           "DRACO",
           "Project Orion|nuclear pulse propulsion",
           "Project Pluto|Tory|SLAM|nuclear ramjet",
-          "Burevestnik|Skyfall|nuclear cruise missile"
+          "Burevestnik|Skyfall|nuclear cruise missile",
+          "Los Angeles class",
+          "Columbia class",
+          "Astute class|HMS Astute",
+          "Vanguard class|HMS Vanguard",
+          "Trafalgar class",
+          "Akula class|Akula",
+          "Kursk",
+          "CANDU|CANDU reactor",
+          "Breeder reactor|fast breeder reactor",
+          "Molten salt reactor",
+          "Palo Verde",
+          "Vogtle|Plant Vogtle",
+          "Hinkley Point",
+          "Sizewell|Sizewell B",
+          "Diablo Canyon",
+          "Zaporizhzhia",
+          "Radium watch|radium dial",
+          "Tritium gun sights|night sights",
+          "TGV|French trains"
         ],
         "gigawatt": [
           "Poseidon|Status-6|nuclear torpedo",
           "Convair NB-36|NB-36H|nuclear bomber|Aircraft Nuclear Propulsion",
-          "Tu-119|Tu-95LAL"
+          "Tu-119|Tu-95LAL",
+          "Alfa class",
+          "Le Triomphant|Triomphant class",
+          "INS Arihant|Arihant",
+          "HMS Dreadnought",
+          "Calder Hall",
+          "Obninsk",
+          "Shippingport",
+          "Kashiwazaki-Kariwa",
+          "Bruce Power|Bruce nuclear plant",
+          "Transit 4A|Transit satellites",
+          "Nimbus III|Nimbus",
+          "Supernova|nova",
+          "Earth's internal heat|geothermal energy"
         ],
         "krillowatt": [
           "Ford Nucleon|nuclear car",
           "NR-1|NR-1 submarine",
-          "Nautilus|USS Nautilus"
+          "Nautilus|USS Nautilus",
+          "EBR-I|Experimental Breeder Reactor",
+          "Oklo|Oklo natural reactor",
+          "USS Triton|Triton",
+          "Bilibino",
+          "LES-8|LES-9",
+          "K-19"
         ]
       },
       "wrong": {
@@ -554,7 +824,7 @@
           "Vinegar|acetic acid",
           "Ozone",
           "Mercaptan|methanethiol|gas odorant|natural gas smell|thiol",
-          "Formaldehyde",
+          "Formaldehyde|formalin",
           "Sulfur dioxide|burnt matches|SO2",
           "Rubbing alcohol|isopropyl alcohol|IPA",
           "Ethanol|alcohol",
@@ -576,7 +846,12 @@
           "Skatole|feces|poo smell",
           "Indole",
           "Cadaverine|putrescine|dead body smell",
-          "Trimethylamine|fishy smell|fish"
+          "Trimethylamine|fishy smell|fish",
+          "Sulfur|sulphur|brimstone",
+          "Superglue|cyanoacrylate|ethyl cyanoacrylate",
+          "Eucalyptol|eucalyptus|cineole",
+          "Xylene|permanent marker|Sharpie",
+          "Naphtha|lighter fluid"
         ],
         "kilowatt": [
           "Benzaldehyde|almond|marzipan",
@@ -623,7 +898,18 @@
           "Valeric acid|valerian",
           "Hexanoic acid|caproic acid|goat|goats",
           "1-Octen-3-ol|mushroom|mushroom alcohol|blood/metal smell",
-          "Ferrous smell (coins)|metallic smell|coins"
+          "Ferrous smell (coins)|metallic smell|coins",
+          "Benzene",
+          "Hydrochloric acid|hydrogen chloride|muriatic acid",
+          "Methanol",
+          "Mustard gas|sulfur mustard",
+          "Stink bomb|ammonium sulfide",
+          "Smelling salts|ammonium carbonate",
+          "Citronellal|citronella",
+          "Raspberry ketone|raspberry",
+          "Guaiacol|smoke|wood smoke",
+          "Tetrachloroethylene|dry cleaning fluid|perchloroethylene|perc",
+          "Dichlorobenzene|urinal cake|paradichlorobenzene"
         ],
         "megawatt": [
           "Pyridine|fish (pyridine)",
@@ -637,17 +923,62 @@
           "Bromine|bromine smell|swimming pool bromine",
           "Iodine",
           "Hydrogen selenide",
-          "Carbon disulfide|rotten cabbage"
+          "Carbon disulfide|rotten cabbage",
+          "Nitric acid",
+          "Methyl ethyl ketone|MEK",
+          "Dichloromethane|DCM|methylene chloride",
+          "Methyl methacrylate|acrylic nails|nail salon",
+          "Acetaldehyde|green apple",
+          "Propionic acid|Swiss cheese",
+          "Thymol|thyme",
+          "Maltol|caramel",
+          "Butyl acetate",
+          "Aniline",
+          "Cresol",
+          "Chloramine|trichloramine",
+          "Santalol|sandalwood",
+          "Cedrol|cedar|cedarwood"
         ],
         "gigawatt": [
           "Acrolein|burnt fat|burning oil",
           "Mercaptoethanol|beta-mercaptoethanol|BME",
-          "Butanethiol|skunk|skunk spray|3-methyl-1-butanethiol"
+          "Butanethiol|skunk|skunk spray|3-methyl-1-butanethiol",
+          "Tetrahydrofuran|THF",
+          "Carbon tetrachloride",
+          "Carvacrol|oregano",
+          "Safrole|sassafras|root beer",
+          "Estragole|tarragon",
+          "Ionone|violets|beta-ionone",
+          "Ethyl maltol|cotton candy|candyfloss",
+          "Nootkatone|grapefruit",
+          "Jasmone|jasmine",
+          "Thioglycolic acid|hair perm|perm solution",
+          "Trichloroanisole|TCA|cork taint|corked wine",
+          "Lewisite|geraniums",
+          "Hydrazine",
+          "Triethylamine",
+          "Furaneol",
+          "Octanoic acid|caprylic acid",
+          "Acetic anhydride",
+          "Amyl nitrite"
         ],
         "krillowatt": [
           "Thioacetone (Freiburg evacuation)|Freiburg",
           "2-Methylisoborneol|MIB|muddy water taste",
-          "Bathroom Malodor|US Government Standard Bathroom Malodor"
+          "Bathroom Malodor|US Government Standard Bathroom Malodor",
+          "Osmium tetroxide",
+          "Tetrahydrothiophene|THT",
+          "Chloropicrin",
+          "Dicyclopentadiene",
+          "Rose oxide",
+          "Damascenone",
+          "Patchoulol|patchouli",
+          "Phenylacetaldehyde|honey",
+          "Methoxypyrazine|bell pepper|green pepper",
+          "Galaxolide|laundry smell",
+          "Iso E Super",
+          "Rotundone",
+          "Linalyl acetate|bergamot"
         ]
       },
       "wrong": {
@@ -673,8 +1004,8 @@
         "watt": [
           "Helium|He",
           "Acetylene",
-          "Propane|LPG",
-          "Natural gas|methane",
+          "Propane|LPG|autogas",
+          "Natural gas|methane|marsh gas|swamp gas",
           "Chlorine",
           "Ammonia",
           "Neon",
@@ -686,7 +1017,8 @@
           "Ethylene",
           "Propylene",
           "Krypton",
-          "Xenon"
+          "Xenon",
+          "Freon|CFC"
         ],
         "kilowatt": [
           "Sulfur hexafluoride|SF6",
@@ -708,7 +1040,7 @@
           "Syngas|synthesis gas",
           "Town gas|coal gas",
           "Producer gas|wood gas",
-          "Biogas",
+          "Biogas|sewage gas",
           "Landfill gas",
           "Water gas",
           "Forming gas|N2-H2",
@@ -736,7 +1068,9 @@
           "Nitrogen (food packaging)|modified atmosphere packaging|MAP",
           "Dry ice|solid CO2",
           "LNG",
-          "CNG"
+          "CNG",
+          "Ethane",
+          "Nitrogen dioxide|NO2"
         ],
         "megawatt": [
           "Germane|GeH4",
@@ -750,17 +1084,62 @@
           "Hexafluorobutadiene|C4F6",
           "Xenon difluoride|XeF2",
           "Helium-3|He-3",
-          "Hydrogen bromide|HBr"
+          "Hydrogen bromide|HBr",
+          "Uranium hexafluoride|UF6|hex",
+          "Chlorine dioxide|ClO2",
+          "Formaldehyde",
+          "Methyl chloride|chloromethane",
+          "Difluoroethane|R-152a|air duster|canned air",
+          "Difluoromethane|R-32",
+          "R-410A",
+          "Tetrafluoroethylene|TFE",
+          "Isobutylene|isobutene",
+          "Blast furnace gas",
+          "Coke oven gas",
+          "Oxyhydrogen|HHO|Brown's gas",
+          "Sevoflurane",
+          "Flue gas",
+          "Cyclopropane"
         ],
         "gigawatt": [
           "Dinitrogen tetroxide|N2O4|NTO",
           "Carbonyl sulfide|COS",
-          "Dimethyl ether|DME"
+          "Dimethyl ether|DME",
+          "Disilane|Si2H6",
+          "Hydrogen selenide|H2Se",
+          "Hydrogen iodide|HI",
+          "Silicon tetrafluoride|SiF4",
+          "Trifluoromethane|fluoroform|CHF3|R-23",
+          "R-1234yf",
+          "R-12|CFC-12|dichlorodifluoromethane",
+          "Desflurane",
+          "Isoflurane",
+          "Ethyl chloride|chloroethane",
+          "Methylamine",
+          "Trimethylamine",
+          "Butene|1-butene",
+          "Refinery gas|fuel gas",
+          "Carbogen",
+          "Endothermic gas|endogas",
+          "Calibration gas|span gas",
+          "Argox"
         ],
         "krillowatt": [
           "Mapp gas|methylacetylene-propadiene",
           "Xenon-129 (MRI)|hyperpolarized xenon",
-          "Krypton-85"
+          "Krypton-85",
+          "Stibine",
+          "Cyanogen",
+          "Ketene",
+          "Nitrosyl chloride|NOCl",
+          "Vinyl fluoride",
+          "Vinylidene fluoride",
+          "P-10 gas",
+          "Blau gas",
+          "Zero air",
+          "Dimethylamine",
+          "Exothermic gas|exogas",
+          "Pentafluoroethane|HFC-125"
         ]
       },
       "wrong": {
@@ -786,7 +1165,7 @@
         "watt": [
           "Electric arc furnace|EAF|arc furnace",
           "Basic oxygen furnace|BOF|converter|basic oxygen steelmaking|BOS",
-          "Pig iron|hot metal",
+          "Pig iron|hot metal|iron",
           "Slag",
           "Ladle",
           "Molten steel|liquid steel",
@@ -810,7 +1189,16 @@
           "Carbon",
           "Coke oven|coke ovens|coke battery",
           "Sinter plant|sinter",
-          "Pellets|iron ore pellets|pelletizing"
+          "Pellets|iron ore pellets|pelletizing",
+          "Furnace",
+          "Electricity",
+          "Water|cooling water",
+          "Beams|I-beams|girders",
+          "Rails|railway tracks|train tracks",
+          "Car bodies|cars",
+          "Crane|ladle crane",
+          "Heat|fire",
+          "Casting"
         ],
         "kilowatt": [
           "Direct reduced iron|DRI|sponge iron",
@@ -863,10 +1251,27 @@
           "Oxygen plant|air separation",
           "Lime kiln|burnt lime|dolomite|fluxes",
           "Fluorspar|fluorite|flux",
-          "Aluminium (deoxidizer)|aluminium killed|killed steel",
+          "Aluminium (deoxidizer)|aluminium killed|killed steel|aluminium|aluminum",
           "Calcium treatment|calcium wire|CaSi",
           "Thermocouple (dip)|dip thermocouple|Celox|oxygen probe",
-          "Sample probe|lollipop sample"
+          "Sample probe|lollipop sample",
+          "Hematite|haematite",
+          "Magnetite",
+          "Charcoal",
+          "Natural gas",
+          "Hydrogen",
+          "Argon",
+          "Carbon dioxide|CO2",
+          "Vanadium",
+          "Molybdenum",
+          "Tungsten",
+          "Quenching|quench",
+          "Tempering",
+          "Forging|forge",
+          "Electromagnet|magnet|scrap magnet",
+          "Decarburization",
+          "Nails",
+          "Knives"
         ],
         "megawatt": [
           "Bessemer converter|Bessemer process",
@@ -889,17 +1294,64 @@
           "Electrowinning of iron|Siderwin",
           "Thin slab casting|CSP",
           "Strip casting|Castrip",
-          "Endless casting and rolling|ESP|Arvedi"
+          "Endless casting and rolling|ESP|Arvedi",
+          "Taconite",
+          "Anthracite",
+          "Pulverized coal injection|PCI|pulverised coal",
+          "Coal tar",
+          "Cobalt",
+          "Niobium|columbium",
+          "Titanium",
+          "Boron",
+          "Nitrogen",
+          "Ferrochrome|ferrochromium",
+          "Argon stirring|argon bubbling|porous plug",
+          "Slag pot",
+          "Dephosphorization",
+          "Deoxidation",
+          "Scrap bucket|charging bucket",
+          "Shredder|scrap shredder",
+          "Baghouse",
+          "Blowing engine|blower",
+          "Sheet piles|sheet piling",
+          "Armor plate|armour plate",
+          "Aluminized suit|silver suit|heat-resistant suit"
         ],
         "gigawatt": [
           "Electroslag remelting|ESR",
           "Vacuum arc remelting|VAR",
-          "Vacuum induction melting|VIM"
+          "Vacuum induction melting|VIM",
+          "Siderite",
+          "Limonite|goethite",
+          "Bentonite",
+          "Ferrovanadium",
+          "Ferronickel",
+          "Foamy slag|slag foaming",
+          "Submerged entry nozzle|SEN",
+          "Slide gate|sliding gate",
+          "Stopper rod",
+          "Dummy bar",
+          "Electromagnetic stirring|EMS",
+          "Electrostatic precipitator",
+          "Dust catcher",
+          "Gas holder|gasometer",
+          "Bustle pipe",
+          "Hearth",
+          "Skip hoist|skip car",
+          "Continuous annealing line"
         ],
         "krillowatt": [
           "Darby's coke|coke smelting|Abraham Darby",
           "Cort's rolling|grooved rolls|Henry Cort",
-          "Siemens regenerative|regenerative furnace"
+          "Siemens regenerative|regenerative furnace",
+          "Spiegeleisen",
+          "Bosh",
+          "Salamander",
+          "Deadman",
+          "Sublance",
+          "Olivine",
+          "Iron carbide",
+          "Bell-less top"
         ]
       },
       "wrong": {
@@ -922,7 +1374,7 @@
         "watt": [
           "Steam turbine",
           "Steam roller|road roller",
-          "Traction engine",
+          "Traction engine|steam tractor",
           "Steam car|Stanley Steamer",
           "Steam hammer",
           "Steam shovel",
@@ -939,7 +1391,15 @@
           "Steam carriage|steam bus",
           "Titanic|ocean liner",
           "Factory|textile mill|mill",
-          "Mine pump|Newcomen engine"
+          "Mine pump|Newcomen engine",
+          "Thomas the Tank Engine|Thomas",
+          "Nuclear submarine|submarine",
+          "Generator|turbogenerator",
+          "Toy steam engine|model steam engine|Mamod",
+          "Clothes steamer|garment steamer",
+          "Food steamer|vegetable steamer",
+          "Battleship|warship",
+          "Aircraft carrier"
         ],
         "kilowatt": [
           "Watt engine|Boulton and Watt",
@@ -963,7 +1423,7 @@
           "Steam launch",
           "Steam yacht",
           "Fire engine (steam)|steam fire engine",
-          "Steam wagon|Sentinel|Foden steam wagon",
+          "Steam wagon|Sentinel|Foden steam wagon|steam truck|steam lorry",
           "Steam motorcycle|Roper steam velocipede",
           "Steam rocket|steam rocket car",
           "Steam turbine locomotive|turbine locomotive",
@@ -977,7 +1437,19 @@
           "Threshing machine|steam threshing",
           "Hospital autoclave|autoclave",
           "Steam heating|district heating|steam heat|radiators",
-          "Steam cracking|cracker|ethylene cracker"
+          "Steam cracking|cracker|ethylene cracker",
+          "Sauna|steam room",
+          "Pressure cooker",
+          "Wallpaper steamer",
+          "Pop pop boat|putt-putt boat",
+          "Sawmill",
+          "Icebreaker",
+          "Tugboat",
+          "Hogwarts Express",
+          "Orient Express",
+          "Polar Express",
+          "Moka pot",
+          "Laundry press|trouser press"
         ],
         "megawatt": [
           "Aeolipile|Hero's engine",
@@ -995,17 +1467,59 @@
           "Doble steam car|Doble E-20|Doble",
           "White steam car",
           "Locomobile steam car",
-          "Stanley Rocket|Stanley Rocket (1906)"
+          "Stanley Rocket|Stanley Rocket (1906)",
+          "Waste-to-energy plant|incinerator|trash incinerator",
+          "Biomass power plant|biomass plant",
+          "Steam donkey|donkey engine",
+          "Steam winch",
+          "Steam dredger",
+          "Steam pile driver|pile driver",
+          "Printing press",
+          "Geyser|Old Faithful",
+          "Lusitania",
+          "Queen Mary",
+          "Liberty ship",
+          "Tornado|60163 Tornado",
+          "Steam elevator|steam hoist"
         ],
         "gigawatt": [
           "Inspiration|British steam car record",
           "Besler steam airplane|Besler",
-          "Taqi ad-Din's steam jack|steam jack|Taqi al-Din"
+          "Taqi ad-Din's steam jack|steam jack|Taqi al-Din",
+          "Steam lawn mower",
+          "K-class submarine",
+          "Steam injector",
+          "Steam ejector|steam jet ejector",
+          "Blowing engine",
+          "Absorption chiller",
+          "Steam bending box|steam bending|steam box",
+          "Phreatic eruption",
+          "Tire vulcanizing press|tyre press",
+          "Paper machine",
+          "Shay locomotive",
+          "Garratt|Garratt locomotive",
+          "Evening Star",
+          "Union Pacific 844",
+          "City of Truro",
+          "PS Waverley|Waverley",
+          "Delta Queen",
+          "Sultana",
+          "Natchez",
+          "Mauretania",
+          "Torpedo",
+          "Rocket belt|jetpack"
         ],
         "krillowatt": [
           "Branca's turbine|Giovanni Branca",
           "Worcester's water-commanding engine|Marquis of Worcester",
-          "Verbiest's steam cart|Ferdinand Verbiest"
+          "Verbiest's steam cart|Ferdinand Verbiest",
+          "Evel Knievel's Skycycle|Skycycle X-2|Skycycle",
+          "V-2 turbopump",
+          "TSS Earnslaw|Earnslaw",
+          "Belle of Louisville",
+          "Climax locomotive",
+          "Heisler locomotive",
+          "Corrugator"
         ]
       },
       "wrong": {
@@ -1026,8 +1540,8 @@
         "milliwatt": [
           "Storm|thunderstorm",
           "Lightning",
-          "Tree falling on lines|falling trees|trees",
-          "Car crash|car hitting a pole|crash into pole",
+          "Tree falling on lines|falling trees|trees|fallen branch|branches",
+          "Car crash|car hitting a pole|crash into pole|drunk driver",
           "Hurricane|typhoon|cyclone"
         ],
         "watt": [
@@ -1051,7 +1565,14 @@
           "Solar storm|geomagnetic storm|solar flare",
           "Human error|operator error",
           "Not paying the bill|unpaid bill|disconnection",
-          "Kite|balloons|Mylar balloons|helium balloons"
+          "Kite|balloons|Mylar balloons|helium balloons",
+          "Tornado|twister",
+          "Downed power line|broken wire|fallen lines",
+          "Broken pole|downed pole|fallen pole",
+          "Too many appliances|overloaded circuit",
+          "Hail|hailstorm",
+          "Explosion",
+          "Construction work|construction"
         ],
         "kilowatt": [
           "Cascading failure|cascade|grid collapse",
@@ -1086,7 +1607,19 @@
           "Drones|drone strike on lines",
           "Crane strike|crane hitting lines",
           "Tall vehicles|truck hitting lines",
-          "Aircraft|helicopter hitting lines"
+          "Aircraft|helicopter hitting lines",
+          "Landslide|mudslide",
+          "Avalanche",
+          "Volcanic eruption|volcano",
+          "Cold snap|extreme cold|polar vortex",
+          "Aging infrastructure|old equipment|aging grid",
+          "Power surge|voltage spike",
+          "Mice|mouse|rodents",
+          "Water leak|water in the panel",
+          "Too many air conditioners|air conditioning",
+          "Ground fault|earth fault",
+          "Dam failure|dam collapse",
+          "Nuclear reactor trip|reactor scram"
         ],
         "megawatt": [
           "Northeast blackout 2003|2003 blackout|Northeast blackout",
@@ -1097,17 +1630,50 @@
           "Quebec 1989|Hydro-Québec 1989|Quebec blackout",
           "Carrington Event|Carrington",
           "New York 1977|1977 blackout",
-          "Northeast 1965|1965 blackout"
+          "Northeast 1965|1965 blackout",
+          "Rotten pole|termites",
+          "Rust|corrosion",
+          "Loose connection|loose neutral",
+          "Woodpecker",
+          "Bird nest|nest",
+          "Cat",
+          "Data centers|data centres",
+          "Bitcoin mining|crypto mining",
+          "Strike|workers' strike",
+          "Sinkhole",
+          "Train derailment",
+          "Hot air balloon",
+          "Switching error|switching mistake",
+          "Public safety shutoff|PSPS",
+          "Prepaid meter ran out|empty prepaid meter",
+          "Meter fault|smart meter fault"
         ],
         "gigawatt": [
           "South Australia 2016",
           "UK 2019|August 2019 UK",
-          "Brazil 2009|Itaipu"
+          "Brazil 2009|Itaipu",
+          "Derecho",
+          "Bear|bear on a pole",
+          "Elephant",
+          "Marten|weasel",
+          "Fog",
+          "Tree roots",
+          "Paraglider|skydiver|parachutist",
+          "Arc flash|arcing fault",
+          "Breaker failure|circuit breaker failure",
+          "Reactive power shortage",
+          "Overvoltage"
         ],
         "krillowatt": [
           "Puerto Rico Maria|Hurricane Maria",
           "Auckland 1998|Auckland crisis",
-          "Monkey in Kenya|Kenya monkey blackout"
+          "Monkey in Kenya|Kenya monkey blackout",
+          "Graphite bomb",
+          "Ferroresonance",
+          "Harmonics",
+          "Subsynchronous resonance",
+          "Inter-area oscillations|oscillations",
+          "Cockatoos"
         ]
       },
       "wrong": {

@@ -37,7 +37,7 @@
           "Electrical|wiring|electrical system",
           "Generator|backup generator",
           "Lightning rod|lightning protection",
-          "Window cleaning machine|gondola|BMU|building maintenance unit",
+          "Window cleaning machine|gondola|BMU|building maintenance unit|window cleaning cradle",
           "Observation deck|observatory",
           "Escalators",
           "Emergency lighting|exit signs",
@@ -45,7 +45,12 @@
           "Raft foundation|mat foundation|raft",
           "Shear walls|shear wall",
           "Bracing|cross bracing|braced frame",
-          "Mechanical floor|plant room|mechanical room"
+          "Mechanical floor|plant room|mechanical room",
+          "Balcony",
+          "Doors",
+          "Toilets|bathrooms",
+          "Mailroom",
+          "Restaurant"
         ],
         "kilowatt": [
           "Outrigger|outriggers|outrigger truss",
@@ -55,7 +60,7 @@
           "Moment frame",
           "Transfer truss|transfer floor|transfer girder",
           "Tuned mass damper|TMD|damper",
-          "Slosh tank|tuned liquid damper",
+          "Slosh tank|tuned liquid damper|Sloshing damper",
           "Viscous dampers",
           "Base isolation|base isolators",
           "Expansion joint|movement joint",
@@ -99,7 +104,14 @@
           "Pile cap",
           "Caissons|caisson",
           "Barrettes|barrette",
-          "Diaphragm wall|slurry wall"
+          "Diaphragm wall|slurry wall",
+          "Penthouse",
+          "Atrium",
+          "Security desk",
+          "Smoke detector",
+          "Loading dock",
+          "Aircraft warning light",
+          "Service elevator"
         ],
         "megawatt": [
           "Buttressed core|Burj Khalifa core",
@@ -120,17 +132,26 @@
           "Thermal break|thermal breaks",
           "Unitized curtain wall|stick curtain wall",
           "Structural glazing|structural silicone",
-          "Fritted glass|frit"
+          "Fritted glass|frit",
+          "Stairwell pressurization",
+          "Elevator pit",
+          "Trash chute"
         ],
         "gigawatt": [
           "Fins|glass fins",
           "Rainscreen",
-          "Pinnacle"
+          "Pinnacle",
+          "Double-deck elevator"
         ],
         "krillowatt": [
           "Lantern|crown lantern",
           "Dirigible mooring mast|Empire State mast",
-          "Chrysler Building spire|vertex"
+          "Chrysler Building spire|vertex",
+          "Friction pile",
+          "Pressure reducing valve",
+          "Vierendeel frame",
+          "Counterweight buffer",
+          "Fluid viscous damper"
         ]
       },
       "wrong": {
@@ -195,7 +216,12 @@
           "Scissor lift|cherry picker|boom lift",
           "Telehandler",
           "Roller|compactor",
-          "Plate compactor|wacker plate"
+          "Plate compactor|wacker plate",
+          "Mud",
+          "Dirt",
+          "Pipes",
+          "Dust",
+          "Boots"
         ],
         "kilowatt": [
           "Pile driver|piling rig",
@@ -242,7 +268,14 @@
           "Profiles|batter boards",
           "Setting out pegs|stakes|survey stakes",
           "Spray paint|marking paint",
-          "Utility locator|CAT scanner|cable avoidance tool"
+          "Utility locator|CAT scanner|cable avoidance tool",
+          "Plywood",
+          "Extension cord",
+          "Caution tape",
+          "Water truck",
+          "Coffee",
+          "Steel beams",
+          "Lunchbox"
         ],
         "megawatt": [
           "Tremie pipe|tremie",
@@ -259,17 +292,30 @@
           "Muck skip|muck car",
           "Haul road",
           "Laydown area",
-          "Site compound"
+          "Site compound",
+          "Theodolite",
+          "Chalk line",
+          "Tower light",
+          "Toolbox talk"
         ],
         "gigawatt": [
           "Drone survey|drone",
           "Laser scanner|3D scanner|point cloud",
-          "BIM model|BIM"
+          "BIM model|BIM",
+          "Boom pump",
+          "Come-along",
+          "Rebar caps"
         ],
         "krillowatt": [
           "Topping out tree|topping out|tree on top",
           "Time capsule|foundation stone|cornerstone",
-          "Ground breaking shovel|golden shovel"
+          "Ground breaking shovel|golden shovel",
+          "Climbing formwork",
+          "Gin pole",
+          "Tag line",
+          "Luffing jib crane",
+          "Sheepsfoot roller",
+          "Spreader beam"
         ]
       },
       "wrong": {
@@ -319,7 +365,10 @@
           "Underpass",
           "Rumble strips|rumble strip",
           "Parking space|parking bay",
-          "Camera|speed camera"
+          "Camera|speed camera",
+          "Traffic cone",
+          "Bus stop",
+          "Trees"
         ],
         "kilowatt": [
           "Base course|base layer",
@@ -347,7 +396,7 @@
           "Cable barrier|wire rope barrier",
           "Gantry|sign gantry",
           "Variable message sign|VMS",
-          "Loop detector|inductive loop",
+          "Loop detector|inductive loop|Traffic loop",
           "Emergency refuge area|lay-by|pull-off",
           "Rest area|services",
           "Weigh station|weighbridge",
@@ -371,7 +420,9 @@
           "Contraflow",
           "Diverging diamond|DDI",
           "Cloverleaf",
-          "Turbo roundabout"
+          "Turbo roundabout",
+          "Exit ramp",
+          "Turn lane"
         ],
         "megawatt": [
           "Macadam",
@@ -401,19 +452,34 @@
           "Rutting|ruts",
           "Alligator cracking|crocodile cracking|fatigue cracking",
           "Raveling|fretting",
-          "Bleeding (asphalt)|bleeding"
+          "Bleeding (asphalt)|bleeding",
+          "Zipper barrier"
         ],
         "gigawatt": [
           "Roman road layers|statumen|rudus|nucleus|summa crusta",
           "Agger",
           "Milestone|milestones",
           "Mile marker",
-          "Telford road"
+          "Telford road",
+          "Pedestrian refuge",
+          "Curb extension",
+          "Delineator",
+          "Speed cushion"
         ],
         "krillowatt": [
           "Tollhouse",
           "Turnpike",
-          "Via Appia|Appian Way"
+          "Via Appia|Appian Way",
+          "Gore area",
+          "Bioswale",
+          "Contraflow lane",
+          "Tack coat",
+          "Verge",
+          "Sharrow",
+          "Pavement joint",
+          "Snow pole",
+          "Tactile paving",
+          "Bus gate"
         ]
       },
       "wrong": {
@@ -464,7 +530,8 @@
           "Yard|marshalling yard|rail yard",
           "Turntable",
           "Signal box|signal cabin|interlocking",
-          "Level crossing gates|barriers|boom gates"
+          "Level crossing gates|barriers|boom gates",
+          "Gate"
         ],
         "kilowatt": [
           "Check rail|guard rail",
@@ -520,7 +587,11 @@
           "Zigzag|switchback",
           "Wye|triangle|turning wye",
           "Hump yard|hump",
-          "Retarders|car retarders"
+          "Retarders|car retarders",
+          "Crossing gate",
+          "Fence",
+          "Bolts",
+          "Bell"
         ],
         "megawatt": [
           "Gauntlet track|interlaced track",
@@ -542,7 +613,9 @@
           "Sun kink|buckled rail|track buckle",
           "Pumping (track)|mud pumping|wet beds",
           "Leaf fall|leaves on the line|low adhesion",
-          "Sandite|railhead treatment"
+          "Sandite|railhead treatment",
+          "Culvert",
+          "Points motor"
         ],
         "gigawatt": [
           "Brunel's baulk road|baulk road",
@@ -553,12 +626,19 @@
           "Wagonway",
           "Strap rail|strap iron",
           "T-rail|Stevens rail|flat-bottom rail|Vignoles rail",
-          "Bullhead rail|bull head"
+          "Bullhead rail|bull head",
+          "Insulated joint",
+          "Signal gantry"
         ],
         "krillowatt": [
           "Double-headed rail",
           "Chairs|rail chairs",
-          "Keys|wooden keys|rail keys"
+          "Keys|wooden keys|rail keys",
+          "Tongue rail",
+          "Rail bond|bond wire",
+          "Points heater",
+          "Closure rail",
+          "Sprag"
         ]
       },
       "wrong": {
@@ -606,7 +686,11 @@
           "Moving walkway|travelator",
           "Arrivals hall",
           "Departures board|FIDS|information screens",
-          "Helipad"
+          "Helipad",
+          "Shops",
+          "Restaurants",
+          "Bathrooms",
+          "Seats"
         ],
         "kilowatt": [
           "Threshold|runway threshold",
@@ -615,7 +699,7 @@
           "Runway end safety area|RESA",
           "Stopway",
           "Blast pad",
-          "Engineered materials arresting system|EMAS|arrestor bed",
+          "Engineered materials arresting system|EMAS|arrestor bed|engineered arrestor bed",
           "Holding point|hold short line",
           "Runway designator|runway numbers",
           "Centerline lights",
@@ -647,14 +731,19 @@
           "Fuel hydrant|hydrant system",
           "Refueller|bowser",
           "Aircraft stand|stand|parking stand",
-          "Visual docking guidance|VDGS|marshaller|wingwalker",
+          "Visual docking guidance|VDGS|marshaller|wingwalker|Stand guidance system",
           "Remote stand|bus gate",
           "Airside|landside",
           "Concourse|pier|satellite terminal",
           "Control centre (apron)|apron control",
           "Bird scaring|bird control",
           "Perimeter fence|perimeter road",
-          "Engine run-up area|ground run-up enclosure|GRE"
+          "Engine run-up area|ground run-up enclosure|GRE",
+          "Escalator",
+          "Departure board",
+          "Taxi stand",
+          "Metal detector",
+          "Luggage cart"
         ],
         "megawatt": [
           "A-SMGCS",
@@ -669,19 +758,31 @@
           "FBO|fixed-base operator|general aviation terminal",
           "Snow removal|snow plough|snow blower|runway sweeper",
           "Friction tester|Mu-meter",
-          "Rubber removal|runway rubber removal"
+          "Rubber removal|runway rubber removal",
+          "Baggage tug",
+          "Observation deck"
         ],
         "gigawatt": [
           "Grooved runway|runway grooving",
           "Arresting gear (military)|arrestor cable",
           "Barrier net|aircraft barrier|safety barrier net",
           "Jet blast deflector|blast fence|blast deflector",
-          "Instrument landing system category III|CAT III"
+          "Instrument landing system category III|CAT III",
+          "PAPI lights",
+          "Hydrant fuel system",
+          "Baggage sorter",
+          "Body scanner",
+          "Bird control unit",
+          "Air start unit"
         ],
         "krillowatt": [
           "Gibraltar runway road crossing|Winston Churchill Avenue",
           "Courchevel sloped runway|sloped runway",
-          "Barra beach runway|beach runway"
+          "Barra beach runway|beach runway",
+          "Aircraft tug",
+          "Runway visual range sensor",
+          "Wind shear detector",
+          "Compass rose"
         ]
       },
       "wrong": {
@@ -722,14 +823,23 @@
           "Generator|gas turbine|power generation",
           "Christmas tree|xmas tree|production tree",
           "Control room",
-          "Galley|canteen",
+          "Galley|canteen|Kitchen",
           "Deluge system|fire water|firewater pumps",
           "Muster station|muster point",
           "Emergency shutdown|ESD",
           "Survival suits|immersion suits",
           "Mooring lines|anchors|moorings",
           "Ballast tanks",
-          "Pontoons|columns"
+          "Pontoons|columns",
+          "Workers",
+          "Ladder",
+          "Computers",
+          "Pipes",
+          "Boats",
+          "Helicopter",
+          "Oil",
+          "Beds",
+          "Water"
         ],
         "kilowatt": [
           "Top drive",
@@ -777,7 +887,11 @@
           "Supply boat|platform supply vessel|PSV",
           "Anchor handler|AHTS",
           "Splash zone",
-          "Cathodic protection|sacrificial anodes|anodes"
+          "Cathodic protection|sacrificial anodes|anodes",
+          "Safety signs",
+          "Fire extinguisher",
+          "Radio",
+          "Pump"
         ],
         "megawatt": [
           "Spar",
@@ -808,19 +922,31 @@
           "Packer",
           "Gas lift|gas lift valves",
           "ESP|electric submersible pump",
-          "SSSV|subsurface safety valve|downhole safety valve"
+          "SSSV|subsurface safety valve|downhole safety valve",
+          "Gas detector",
+          "Rig medic"
         ],
         "gigawatt": [
           "Perdido",
           "Hebron",
           "Johan Sverdrup",
           "Statfjord",
-          "Ekofisk"
+          "Ekofisk",
+          "Roughneck",
+          "Conductor pipe"
         ],
         "krillowatt": [
           "Ekofisk tank",
           "Mars TLP|Mars",
-          "Bullwinkle"
+          "Bullwinkle",
+          "Diverter",
+          "Derrickman",
+          "Mouse hole",
+          "Rat hole",
+          "Slickline",
+          "Spool piece",
+          "Trip tank",
+          "J-tube"
         ]
       },
       "wrong": {
@@ -864,7 +990,11 @@
           "Valves",
           "Pipes|feed lines|plumbing",
           "Antenna|radio",
-          "Umbilical|umbilicals"
+          "Umbilical|umbilicals",
+          "Fuel",
+          "Astronauts",
+          "Computer",
+          "Window"
         ],
         "kilowatt": [
           "Injector|injector plate",
@@ -897,7 +1027,12 @@
           "Vernier engines|verniers",
           "Retro rockets",
           "Aerospike|aerospike engine",
-          "Hot staging ring|hot-stage ring"
+          "Hot staging ring|hot-stage ring",
+          "Oxidizer",
+          "Hatch",
+          "Battery",
+          "Camera",
+          "Seats"
         ],
         "megawatt": [
           "Pintle injector|pintle",
@@ -911,17 +1046,31 @@
           "Turbine exhaust|exhaust duct",
           "Heat exchanger (autogenous pressurization)|autogenous pressurization",
           "Main fuel valve|main oxidizer valve",
-          "Chilldown|engine chill"
+          "Chilldown|engine chill",
+          "Guidance computer",
+          "Service module"
         ],
         "gigawatt": [
           "POGO suppressor|pogo accumulator",
           "Isogrid|orthogrid|waffle pattern",
-          "Mechazilla chopsticks|chopsticks|catch arms"
+          "Mechazilla chopsticks|chopsticks|catch arms",
+          "Regenerative cooling channel",
+          "Explosive bolt"
         ],
         "krillowatt": [
           "Pusher abort|SuperDraco",
           "Apollo boost protective cover|BPC",
-          "Saturn V instrument unit|instrument unit|IU"
+          "Saturn V instrument unit|instrument unit|IU",
+          "Aft skirt",
+          "Thrust vector actuator",
+          "Downcomer|transfer tube",
+          "Stage separation pusher",
+          "Acoustic blanket",
+          "Anti-vortex baffle",
+          "Intertank",
+          "Marman clamp",
+          "Splitter plate",
+          "Turbine exhaust duct"
         ]
       },
       "wrong": {
@@ -953,7 +1102,7 @@
           "Reactor|nuclear reactor",
           "Engine room",
           "Control room|command center",
-          "Galley",
+          "Galley|Kitchen",
           "Bunks|berths|hot bunking",
           "Snorkel|snort mast",
           "Batteries|battery",
@@ -963,10 +1112,17 @@
           "Antennas|radio mast|communication mast",
           "Air system|oxygen generator|scrubbers|CO2 scrubbers",
           "Escape trunk|escape suits|escape pod",
-          "Airlock|lockout chamber"
+          "Airlock|lockout chamber",
+          "Engine",
+          "Crew",
+          "Door",
+          "Toilet",
+          "Radio",
+          "Bridge",
+          "Steering wheel"
         ],
         "kilowatt": [
-          "Outer hull|light hull",
+          "Outer hull|light hull|casing",
           "Bow dome|sonar dome",
           "Towed array|towed sonar array",
           "Flank array",
@@ -975,7 +1131,7 @@
           "Search periscope",
           "ESM mast|electronic warfare mast",
           "Radar mast",
-          "Pump-jet|shrouded propulsor",
+          "Pump-jet|shrouded propulsor|pumpjet propulsor",
           "Shaft|propeller shaft|shaft seal",
           "Main turbine|steam turbine",
           "Steam generator",
@@ -1014,7 +1170,11 @@
           "X-plane stern|X-form rudder|X-stern",
           "Cruciform stern|cruciform",
           "Pressure hull frames|ring frames",
-          "Bulkheads|watertight bulkheads"
+          "Bulkheads|watertight bulkheads",
+          "Torpedo",
+          "Air tanks",
+          "Generator",
+          "Pump"
         ],
         "megawatt": [
           "Air-independent propulsion|AIP|Stirling AIP|fuel cell AIP",
@@ -1035,17 +1195,36 @@
           "Under-ice sonar|ice sonar",
           "Buoyant cable antenna|BCA|floating wire antenna",
           "Very low frequency antenna|VLF",
-          "ELF receiver|ELF"
+          "ELF receiver|ELF",
+          "Mast",
+          "Electrolysis oxygen generator",
+          "Hydrophone",
+          "Gyrocompass"
         ],
         "gigawatt": [
           "Communication buoy|towed buoy",
           "Titanium hull|titanium",
-          "HY-80|HY-100|HY-80 steel"
+          "HY-80|HY-100|HY-80 steel",
+          "Main ballast vent",
+          "High pressure air flask",
+          "Planesman station",
+          "Reduction gear",
+          "Wardroom",
+          "Hovering system"
         ],
         "krillowatt": [
           "Typhoon twin pressure hulls|twin hulls",
           "Alfa liquid metal reactor|lead-bismuth reactor",
-          "Hunley spar torpedo|spar torpedo"
+          "Hunley spar torpedo|spar torpedo",
+          "Stirling engine",
+          "Teardrop hull",
+          "Burnable oxygen candle",
+          "Limber hole",
+          "Hydraulic accumulator",
+          "Emergency blow valve",
+          "Thrust block",
+          "Trim pump",
+          "Decoy launcher"
         ]
       },
       "wrong": {
@@ -1077,7 +1256,7 @@
           "Cyclic|cyclic stick",
           "Anti-torque pedals|pedals|tail rotor pedals",
           "Mast|rotor mast",
-          "Rotor hub|hub",
+          "Rotor hub|hub|rotor head",
           "Landing gear|wheels",
           "Fuselage",
           "Windshield|canopy",
@@ -1090,7 +1269,11 @@
           "Instruments|instrument panel",
           "Radio|radios",
           "Seats",
-          "Cargo hook|sling hook"
+          "Cargo hook|sling hook",
+          "Window",
+          "Headset",
+          "Lights",
+          "Pilot"
         ],
         "kilowatt": [
           "Fenestron|ducted tail rotor",
@@ -1112,7 +1295,7 @@
           "Blade weights|tip weights",
           "Trim tab|trim tabs",
           "Rotor brake",
-          "Freewheel unit|sprag clutch|overrunning clutch",
+          "Freewheel unit|sprag clutch|overrunning clutch|Freewheeling unit",
           "Tail rotor driveshaft|driveshaft|tail drive shaft",
           "Intermediate gearbox|IGB",
           "Tail rotor gearbox|TGB|90-degree gearbox",
@@ -1136,7 +1319,9 @@
           "Chin bubble|chin window",
           "Pitot tube",
           "FLIR|FLIR turret|camera turret",
-          "Stub wings|weapons pylons|pylons"
+          "Stub wings|weapons pylons|pylons",
+          "Battery",
+          "Floats"
         ],
         "megawatt": [
           "Coaxial rotors|coaxial|Kamov",
@@ -1147,17 +1332,33 @@
           "Rotor tip jets|tip jets",
           "Blade folding|folding blades",
           "Tail fold|folding tail",
-          "Bambi bucket|water bucket|fire bucket"
+          "Bambi bucket|water bucket|fire bucket",
+          "Throttle",
+          "Clutch"
         ],
         "gigawatt": [
           "Snorkel tank|belly tank",
           "Long line",
-          "Mast bumping|mast bumping stop"
+          "Mast bumping|mast bumping stop",
+          "Lead-lag damper",
+          "Oil cooler"
         ],
         "krillowatt": [
           "Jesus nut|main rotor retaining nut",
           "Stabilizer bar|flybar|Bell bar|Hiller paddles",
-          "Delta-3 hinge|delta-three"
+          "Delta-3 hinge|delta-three",
+          "Scissor link",
+          "Cowling",
+          "Coning hinge",
+          "Strongback",
+          "Blade tip cap",
+          "Bifilar absorber",
+          "Teetering hinge",
+          "Tail skid|stinger",
+          "Cross tube",
+          "Epicyclic gearbox",
+          "Tie bar|tension-torsion strap",
+          "Yaw string"
         ]
       },
       "wrong": {
@@ -1204,11 +1405,11 @@
           "Glow plug|glow plugs|diesel preheat",
           "Coolant level",
           "Brake pad wear|brake pads",
-          "Key not detected|key fob battery|immobiliser|immobilizer"
+          "Key not detected|key fob battery|immobiliser|immobilizer|security light"
         ],
         "kilowatt": [
           "DPF|diesel particulate filter",
-          "AdBlue|DEF|diesel exhaust fluid",
+          "AdBlue|DEF|diesel exhaust fluid|DEF low",
           "Water in fuel",
           "Transmission temperature|gearbox|transmission fault",
           "Lane departure|lane assist",
@@ -1223,17 +1424,19 @@
           "Ice warning|frost|snowflake",
           "Steering lock",
           "Clutch|press clutch",
-          "Press brake|foot on brake|brake to start",
+          "Press brake|foot on brake|brake to start|Press brake pedal",
           "Catalytic converter|cat overheating",
           "EV ready|ready light",
           "Charging cable|plug connected|charge port",
-          "Battery temperature|high voltage battery|EV battery warning|turtle|limp mode",
+          "Battery temperature|high voltage battery|EV battery warning",
           "Suspension|air suspension|ride height",
           "Convertible roof|top open",
           "Driver attention|coffee cup|drowsiness",
           "Parking sensors|park assist",
           "Rear demister|heated rear window|rear defrost",
-          "Front demister|defrost"
+          "Front demister|defrost",
+          "Brake fluid",
+          "Bulb out"
         ],
         "megawatt": [
           "Brake fluid level",
@@ -1242,17 +1445,37 @@
           "Turbo|turbocharger warning|boost",
           "Cylinder deactivation|ECO cylinder",
           "Fuel cap|gas cap|loose fuel cap",
-          "Spoiler|rear spoiler"
+          "Spoiler|rear spoiler",
+          "Hybrid system",
+          "Reduced power|turtle|limp mode"
         ],
         "gigawatt": [
           "Brake hold|auto hold",
           "Electronic parking brake|EPB",
-          "Passenger airbag off|passenger airbag disabled"
+          "Passenger airbag off|passenger airbag disabled",
+          "Adaptive suspension",
+          "Charging system",
+          "Sport mode",
+          "Child lock",
+          "Trailer tow"
         ],
         "krillowatt": [
           "Overdrive off|O/D OFF",
           "Hill start assist|HSA",
-          "Shift light|shift up indicator|gear shift indicator"
+          "Shift light|shift up indicator|gear shift indicator",
+          "Fuel cap loose|check gas cap",
+          "Spoiler fault",
+          "Glow coil",
+          "Ready to drive",
+          "Air filter",
+          "Rear fog",
+          "Headlight leveling",
+          "Pedestrian alert",
+          "Exhaust fluid",
+          "Electronic throttle",
+          "Low gear range",
+          "Night vision",
+          "Rain sensor"
         ]
       },
       "wrong": {
@@ -1280,7 +1503,7 @@
         "watt": [
           "Bead",
           "Belt|steel belts|belts",
-          "Ply|plies|body ply|carcass",
+          "Ply|plies|body ply|carcass|casing",
           "Inner tube|tube",
           "Inner liner|liner",
           "Shoulder",
@@ -1299,7 +1522,9 @@
           "Run-flat",
           "Snowflake symbol|3PMSF|mountain snowflake",
           "M+S|mud and snow",
-          "Max pressure|maximum pressure|PSI"
+          "Max pressure|maximum pressure|PSI",
+          "Air",
+          "Brand|brand name|manufacturer"
         ],
         "kilowatt": [
           "Bead wire|bead bundle",
@@ -1337,7 +1562,13 @@
           "Run-flat insert|support ring",
           "Contact patch|footprint",
           "Slip angle",
-          "Hydroplaning|aquaplaning"
+          "Hydroplaning|aquaplaning",
+          "Studs",
+          "Whitewall",
+          "Country of origin|made in",
+          "Model name",
+          "Tread pattern",
+          "Warning"
         ],
         "megawatt": [
           "Under-tread|base tread",
@@ -1347,17 +1578,41 @@
           "Uniformity|radial force variation|runout",
           "Tire code (DOT plant)|plant code",
           "Ozone cracking|sidewall cracking|weather checking",
-          "Belt separation"
+          "Belt separation",
+          "Snowflake|three peak mountain snowflake",
+          "Rotation arrow",
+          "Outside",
+          "Rib"
         ],
         "gigawatt": [
           "Tread chunking|chunking",
           "Bulge|sidewall bulge",
-          "Cupping|scalloping"
+          "Cupping|scalloping",
+          "Cords",
+          "Sealant layer",
+          "Load range",
+          "Puncture guard",
+          "Noise foam"
         ],
         "krillowatt": [
           "Airless tire|Tweel|Uptis|non-pneumatic tire",
           "Thomson aerial wheel|aerial wheel",
-          "Solid tyre|cushion tyre"
+          "Solid tyre|cushion tyre",
+          "Void ratio",
+          "Vent spews|vent hairs",
+          "Yellow dot",
+          "Red dot",
+          "Belt edge wedge",
+          "Lug",
+          "Tie bar",
+          "LT|light truck",
+          "Crown",
+          "Chamfer",
+          "Retreadable",
+          "Buffing ribs",
+          "OE marking",
+          "Molding line",
+          "Nylon overlay"
         ]
       },
       "wrong": {
@@ -1385,19 +1640,25 @@
           "Current transformer|CT",
           "Voltage transformer|potential transformer|VT|PT",
           "Relay|protection relay|protective relay",
-          "Control building|control room|relay room",
+          "Control building|control room|relay room|control house",
           "Capacitor bank|capacitors",
           "Reactor|shunt reactor",
           "Switchgear",
           "Gantry|gantries|steel structure",
           "Lightning mast|shield wire|earth wire",
-          "Earthing|grounding|ground grid|earth grid",
+          "Earthing|grounding|ground grid|earth grid|earthing grid",
           "Cables|power cables",
           "Bushings|bushing",
           "Batteries|battery bank|DC system",
           "SCADA|RTU",
           "Meters|metering",
-          "Gravel|crushed stone"
+          "Gravel|crushed stone",
+          "Wires",
+          "Warning sign",
+          "Lights",
+          "Poles",
+          "Building",
+          "Switch"
         ],
         "kilowatt": [
           "Gas-insulated switchgear|GIS|SF6 switchgear",
@@ -1432,7 +1693,11 @@
           "Bird guards|wildlife guards|animal guards",
           "Cable trench|cable trenches",
           "Busbar support|post insulators|station post",
-          "Corona rings|grading rings"
+          "Corona rings|grading rings",
+          "Security camera",
+          "Pylon",
+          "Generator",
+          "Gate"
         ],
         "megawatt": [
           "HVDC converter|converter transformer|valve hall|thyristor valves",
@@ -1448,17 +1713,34 @@
           "Partial discharge monitor|PD monitor",
           "Synchrophasor|PMU|phasor measurement unit",
           "Teleprotection",
-          "Distance relay|distance protection"
+          "Distance relay|distance protection",
+          "Voltage regulator"
         ],
         "gigawatt": [
           "Lockout relay|86 relay",
           "Arc horns|arcing horns|spark gaps",
-          "Rod gap"
+          "Rod gap",
+          "Autotransformer",
+          "Neutral grounding resistor",
+          "Dead-end structure",
+          "Oil pump"
         ],
         "krillowatt": [
           "Grading capacitor",
           "Pre-insertion resistor|closing resistor",
-          "Point-on-wave controller|controlled switching"
+          "Point-on-wave controller|controlled switching",
+          "Capacitive voltage transformer|CVT",
+          "Zigzag transformer|grounding transformer",
+          "SF6 breaker",
+          "Trip coil",
+          "Strain bus",
+          "Marshalling kiosk",
+          "Differential relay",
+          "Ring bus",
+          "Pressure relief device",
+          "Transfer bus",
+          "Damping resistor",
+          "Dissolved gas analyzer"
         ]
       },
       "wrong": {
@@ -1505,16 +1787,22 @@
           "Outfall|effluent|discharge",
           "Trickling filter|biofilter",
           "Septic tank",
-          "Lagoon|stabilization pond|oxidation pond"
+          "Lagoon|stabilization pond|oxidation pond",
+          "Tank",
+          "Pipes",
+          "Valves",
+          "Testing",
+          "Sewer",
+          "Toilet"
         ],
         "kilowatt": [
           "Rapid sand filter|rapid gravity filter",
-          "Slow sand filter",
+          "Slow sand filter|Schmutzdecke",
           "Multimedia filter|dual media|anthracite",
           "Granular activated carbon|GAC|activated carbon",
           "Powdered activated carbon|PAC",
           "Dissolved air flotation|DAF",
-          "Lamella clarifier|lamella settler|tube settlers|inclined plates",
+          "Lamella clarifier|lamella settler|tube settlers|inclined plates|inclined plate settler",
           "Backwash|filter backwash",
           "Air scour",
           "Chloramine|chloramination",
@@ -1546,7 +1834,7 @@
           "Biosolids|sludge cake",
           "Odour control|scrubber",
           "Inlet works|headworks",
-          "Comminutor|macerator",
+          "Comminutor|macerator|grinder",
           "Equalization tank|balancing tank",
           "Storm tanks|stormwater overflow|CSO",
           "Ultrafiltration|UF",
@@ -1554,7 +1842,13 @@
           "Ion exchange|softener|water softening",
           "Desalination|desalination plant",
           "Remineralisation|post-treatment",
-          "Iron and manganese removal|greensand"
+          "Iron and manganese removal|greensand",
+          "Skimming",
+          "Carbon filter",
+          "Lab testing",
+          "Odor control",
+          "Bacteria",
+          "Lift station"
         ],
         "megawatt": [
           "Advanced oxidation|AOP|UV/peroxide",
@@ -1572,17 +1866,33 @@
           "Imhoff tank|Imhoff",
           "Upflow anaerobic sludge blanket|UASB",
           "Granular sludge|Nereda|aerobic granular sludge",
-          "Ballasted flocculation|Actiflo"
+          "Ballasted flocculation|Actiflo",
+          "Sludge dewatering"
         ],
         "gigawatt": [
           "Pellet softening",
           "Chlorination at Jersey City|first chlorination",
-          "Chelsea Waterworks|James Simpson"
+          "Chelsea Waterworks|James Simpson",
+          "Parshall flume",
+          "Weir",
+          "Flash mixer",
+          "Microstrainer",
+          "Equalization basin"
         ],
         "krillowatt": [
           "Broad Street pump|John Snow",
           "Bazalgette's sewers|Bazalgette",
-          "Abbey Mills pumping station|Crossness|Crossness pumping station"
+          "Abbey Mills pumping station|Crossness|Crossness pumping station",
+          "Air stripping",
+          "Vortex grit separator",
+          "Phosphorus removal",
+          "Detention time",
+          "Archimedes screw",
+          "Scum baffle",
+          "Orthophosphate",
+          "Electrodialysis",
+          "Greensand filter",
+          "Food to microorganism ratio"
         ]
       },
       "wrong": {

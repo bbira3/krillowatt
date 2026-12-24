@@ -32,8 +32,8 @@
           "Microswitch|micro switch|snap action",
           "Circuit breaker|breaker",
           "Two-way|3-way|three-way",
-          "Kill switch|emergency stop|e-stop",
-          "Foot switch|foot pedal",
+          "Kill switch|emergency stop|e-stop|cutoff|Mushroom",
+          "Foot switch|foot pedal|Pedal",
           "Proximity|proximity sensor",
           "Tilt|mercury switch",
           "Touch|capacitive",
@@ -144,7 +144,9 @@
           "IGCT",
           "Bistable",
           "Flip-flop",
-          "Schmitt trigger"
+          "Schmitt trigger",
+          "Fan",
+          "Clap|sound activated"
         ],
         "gigawatt": [
           "Panel switch",
@@ -163,12 +165,29 @@
           "Memristor",
           "Josephson junction",
           "Rapid single flux quantum|RSFQ",
-          "Cryotron"
+          "Cryotron",
+          "Ball",
+          "Vibration",
+          "Banana|coax",
+          "Battle|guarded|missile cover",
+          "Pressure mat"
         ],
         "krillowatt": [
           "Mercury arc valve|mercury arc rectifier",
           "Tesla's rotary spark gap|rotary spark gap",
-          "Coherer"
+          "Coherer",
+          "Q-switch",
+          "Topre|electrocapacitive",
+          "Buckling spring",
+          "Rotary cam",
+          "Inertia|fuel cutoff",
+          "Knock",
+          "Triggered spark gap",
+          "Hand-off-auto|HOA",
+          "Coaxial relay",
+          "Stomp",
+          "Pogo",
+          "Neutral safety"
         ]
       },
       "wrong": {
@@ -210,7 +229,7 @@
           "Chicken wire",
           "Stranded",
           "Solid|solid core",
-          "Magnet wire|enamelled wire|winding wire",
+          "Magnet wire|enamelled wire|winding wire|enameled",
           "Ground wire|earth",
           "Live|hot",
           "Neutral",
@@ -243,7 +262,7 @@
           "RG-58",
           "Single-mode",
           "Multimode",
-          "Multicore",
+          "Multicore|Snake",
           "Twin and earth|T&E",
           "Flat cable|FFC|flexible flat cable",
           "FPC|flex circuit",
@@ -258,7 +277,7 @@
           "Fence wire|electric fence wire|high tensile",
           "Razor wire|concertina wire",
           "Guy wire",
-          "Catenary|overhead line|contact wire",
+          "Catenary|overhead line|contact wire|Trolley",
           "Overhead conductor|ACSR",
           "AAC|all-aluminium conductor",
           "AAAC",
@@ -334,7 +353,16 @@
           "Fuse wire",
           "Shape memory wire|Nitinol wire|muscle wire",
           "Gold wire",
-          "Platinum wire"
+          "Platinum wire",
+          "Guitar string",
+          "Tripwire",
+          "Thermostat",
+          "Bungee",
+          "Brake",
+          "Ski lift",
+          "Charging",
+          "Bridge",
+          "Tow"
         ],
         "gigawatt": [
           "Loading coil|loaded line",
@@ -346,11 +374,34 @@
           "Rubber-insulated|VIR|vulcanised rubber",
           "Asbestos-insulated",
           "Varnished cambric",
-          "Triple-insulated|TIW"
+          "Triple-insulated|TIW",
+          "Plenum",
+          "Festoon",
+          "Bowden|throttle"
         ],
         "krillowatt": [
           "Telegraph wire|iron telegraph wire",
-          "Galvanized iron wire|GI wire"
+          "Galvanized iron wire|GI wire",
+          "Service drop",
+          "Triplex",
+          "Tefzel",
+          "PV",
+          "Gore",
+          "Loose tube",
+          "Spoke",
+          "Kynar",
+          "Detonator|shot",
+          "Composite core|ACCC",
+          "Breakout",
+          "Slickline",
+          "Tracer",
+          "Trailing",
+          "Submersible pump",
+          "Drain",
+          "Milliken conductor",
+          "Wiegand",
+          "Drop",
+          "Umbilical"
         ]
       },
       "wrong": {
@@ -447,7 +498,7 @@
           "EMI filter|line filter|RFI filter",
           "Ferrite bead|ferrite",
           "Choke|common mode choke",
-          "Pi filter",
+          "Pi filter|pi-section",
           "T filter",
           "Decoupling capacitor|bypass capacitor",
           "Bag filter|baghouse",
@@ -475,13 +526,13 @@
           "Surface filter",
           "Ceramic membrane",
           "Biofilter|biological filter|trickling filter",
-          "Slow sand filter",
+          "Slow sand filter|Schmutzdecke",
           "Rapid sand filter",
           "Multimedia filter",
           "Greensand|manganese greensand",
           "Ion exchange",
           "Bloom filter",
-          "Content filter|parental controls|web filter",
+          "Content filter|parental controls|web filter|website",
           "Firewall|packet filter",
           "Collaborative filtering|recommendation",
           "Optical filter",
@@ -551,7 +602,15 @@
           "Syringe filter",
           "Vacuum filtration|Buchner|Büchner funnel",
           "Gooch crucible|Gooch",
-          "Sintered glass|fritted glass|frit"
+          "Sintered glass|fritted glass|frit",
+          "Dryer lint",
+          "Tea",
+          "Vacuum cleaner",
+          "Gas mask",
+          "Kidney",
+          "Blue light",
+          "Search",
+          "Brita"
         ],
         "gigawatt": [
           "m-derived filter",
@@ -568,13 +627,33 @@
           "Wavelet filter",
           "Kolmogorov-Zurbenko|KZ filter",
           "Lanczos",
-          "Mitchell-Netravali|Mitchell"
+          "Mitchell-Netravali|Mitchell",
+          "Sintered",
+          "Diatomaceous earth",
+          "Decoupling"
         ],
         "krillowatt": [
           "Campbell's wave filter|Campbell",
           "Rauch filter",
           "Inverse Chebyshev|Chebyshev type II",
-          "Gammatone"
+          "Gammatone",
+          "Moog|ladder",
+          "Sinc",
+          "Chamberland",
+          "Wratten",
+          "Hydrogen-alpha",
+          "Wah",
+          "Madgwick",
+          "Exponential|EMA",
+          "Formant",
+          "Cuckoo",
+          "Electrostatic|electret",
+          "Lifesaver|LifeStraw",
+          "N-path",
+          "Roughing",
+          "High-gradient magnetic",
+          "Bag-in-bag-out",
+          "Luenberger"
         ]
       },
       "wrong": {
@@ -617,7 +696,7 @@
         ],
         "kilowatt": [
           "Chipset|northbridge|southbridge|PCH",
-          "Cache|L1 cache|L2 cache|L3 cache",
+          "Cache|L1 cache|L2 cache|L3 cache|Level 1 cache",
           "Registers|register",
           "ALU|arithmetic logic unit",
           "Control unit",
@@ -661,7 +740,7 @@
           "Tensor cores|NPU",
           "Transistors|transistor",
           "Die|silicon die",
-          "Integrated heat spreader|IHS",
+          "Integrated heat spreader|IHS|Heat spreader",
           "Substrate",
           "Pins|LGA|PGA"
         ],
@@ -712,7 +791,16 @@
           "Read/write head|head",
           "Actuator arm|actuator",
           "Spindle motor",
-          "Voice coil"
+          "Voice coil",
+          "Screws",
+          "Dust",
+          "RGB lights",
+          "Webcam",
+          "Standoffs",
+          "Water cooler",
+          "Cable ties",
+          "Touchpad",
+          "Microphone"
         ],
         "gigawatt": [
           "Scoreboard",
@@ -734,7 +822,12 @@
           "SMBus|I2C",
           "Option ROM",
           "Boot ROM",
-          "Management Engine|Intel ME|PSP"
+          "Management Engine|Intel ME|PSP",
+          "Quartz crystal",
+          "Riser cable",
+          "MOSFET",
+          "Molex connector",
+          "Fuse"
         ],
         "krillowatt": [
           "Core memory|magnetic core memory",
@@ -742,7 +835,23 @@
           "Vacuum tubes|valves",
           "Delay line memory|mercury delay line",
           "Williams tube",
-          "Punched card reader|card reader"
+          "Punched card reader|card reader",
+          "Voice coil motor",
+          "Vapor chamber",
+          "Piezo speaker|piezo buzzer",
+          "Choke|inductor",
+          "ZIF socket",
+          "Northbridge heatsink",
+          "Floppy drive",
+          "Bridge rectifier",
+          "Solder",
+          "Transformer",
+          "Sleep button",
+          "Liquid metal",
+          "Parallel port",
+          "Anti-static bag",
+          "Retention bracket",
+          "Chassis intrusion switch"
         ]
       },
       "wrong": {
@@ -970,7 +1079,10 @@
           "Modelica|.mo",
           "SysML|XMI",
           "ReqIF",
-          "ODX|PDX"
+          "ODX|PDX",
+          "C",
+          "JAVA",
+          "RAR"
         ],
         "gigawatt": [
           "STEP-NC|ISO 14649",
@@ -1014,7 +1126,16 @@
           "NWD|NWC|Navisworks",
           "SmartPlant|SPPID|.pid",
           "CAESAR II|.c2",
-          "PCF|piping component file"
+          "PCF|piping component file",
+          "ONNX",
+          "ISO",
+          "SO",
+          "DLL",
+          "TAR",
+          "SRT",
+          "FCStd",
+          "BAT",
+          "PROTO"
         ],
         "krillowatt": [
           "Gerber 274D|RS-274-D",
@@ -1023,7 +1144,29 @@
           "Calcomp",
           "NAPLPS",
           "CATIA V4|.model|.exp",
-          "ANSYS DB|.db ANSYS"
+          "ANSYS DB|.db ANSYS",
+          "BREP",
+          "UF2",
+          "SREC|S19",
+          "EDF",
+          "URDF",
+          "EDRW",
+          "RTE",
+          "EDIF",
+          "PCAP",
+          "DWT",
+          "SEG-Y",
+          "FCS",
+          "BCF",
+          "GRIB",
+          "NC1|DSTV",
+          "CATDRAWING",
+          "NGC",
+          "CSH",
+          "LDF",
+          "TCL",
+          "PDB",
+          "MOL"
         ]
       },
       "wrong": {
@@ -1265,7 +1408,19 @@
           "Clock gating",
           "Clock tree",
           "Scan chain",
-          "LFSR|linear feedback shift register"
+          "LFSR|linear feedback shift register",
+          "Doorbell",
+          "Alarm",
+          "Light switch|two-way switch",
+          "Traffic light",
+          "Radio",
+          "Lighting",
+          "Dimmer",
+          "Breadboard",
+          "Calculator",
+          "Clock",
+          "Battery charger",
+          "Household|household ring"
         ],
         "gigawatt": [
           "Lambda diode",
@@ -1287,7 +1442,8 @@
           "Correlated double sampling|CDS",
           "Switched-capacitor integrator",
           "Bucket brigade|bucket-brigade device|BBD",
-          "Charge-coupled device|CCD"
+          "Charge-coupled device|CCD",
+          "Class D amplifier"
         ],
         "krillowatt": [
           "Eccles-Jordan trigger|Eccles-Jordan",
@@ -1295,7 +1451,28 @@
           "Franklin oscillator",
           "Kipp relay|Kipp",
           "Phantastron",
-          "Sanatron"
+          "Sanatron",
+          "Chua's",
+          "Howland current source",
+          "Dickson",
+          "Baxandall",
+          "Foster-Seeley",
+          "Doherty",
+          "LLC resonant",
+          "Armstrong",
+          "Kelvin",
+          "Diplexer",
+          "Squelch",
+          "Delon",
+          "Autodyne",
+          "Sigma-delta modulator",
+          "Zero-crossing detector",
+          "Watchdog",
+          "Ring modulator",
+          "Butler",
+          "Williamson",
+          "Franklin",
+          "Sense amplifier"
         ]
       },
       "wrong": {
@@ -1410,7 +1587,7 @@
           "Reference tracking|tracking",
           "Regulator",
           "Servo problem",
-          "SCADA",
+          "SCADA|Supervisory control",
           "DCS|distributed control system",
           "HMI",
           "Fieldbus",
@@ -1434,7 +1611,7 @@
           "Proportional band"
         ],
         "megawatt": [
-          "Bode integral|waterbed effect",
+          "Bode integral|waterbed effect|Bode sensitivity integral",
           "Small gain theorem",
           "Circle criterion",
           "Popov criterion",
@@ -1477,7 +1654,7 @@
           "Dahlin's controller",
           "Deadbeat",
           "Jury test|Jury stability",
-          "Tustin|bilinear transform",
+          "Tustin|bilinear transform|Tustin transform",
           "Impulse invariance",
           "Aliasing",
           "Hybrid systems|switched systems",
@@ -1497,7 +1674,14 @@
           "Receding horizon",
           "Explicit MPC",
           "Economic MPC",
-          "Tube MPC"
+          "Tube MPC",
+          "Delay",
+          "Manual",
+          "Automatic",
+          "Steady state",
+          "Noise",
+          "Timer",
+          "Robot"
         ],
         "gigawatt": [
           "Kharitonov's theorem|Kharitonov",
@@ -1520,7 +1704,12 @@
           "Linear matrix inequality|LMI",
           "Sum of squares|SOS",
           "Koopman operator|Koopman",
-          "Reachability analysis"
+          "Reachability analysis",
+          "Pole",
+          "Zero",
+          "Slew rate",
+          "Tuning",
+          "Block diagram"
         ],
         "krillowatt": [
           "Centrifugal governor|flyball governor|Watt governor",
@@ -1528,7 +1717,20 @@
           "Minorsky",
           "Black's negative feedback amplifier|Harold Black",
           "Ktesibios water clock|float regulator",
-          "Drebbel's thermostat|Drebbel"
+          "Drebbel's thermostat|Drebbel",
+          "Youla parameterization",
+          "Setpoint weighting",
+          "Chattering",
+          "Non-minimum phase",
+          "Dither",
+          "Minimum variance",
+          "Algebraic loop",
+          "Relay autotuning",
+          "Reset windup",
+          "Active disturbance rejection",
+          "Padé approximation",
+          "Sampling rate",
+          "Barrier function"
         ]
       },
       "wrong": {
@@ -1571,7 +1773,7 @@
         "kilowatt": [
           "Linear motor",
           "Shape memory alloy|SMA|Nitinol|muscle wire",
-          "Thermal actuator|wax motor|bimetal",
+          "Thermal actuator|wax motor|bimetal|Wax",
           "Electroactive polymer|EAP|artificial muscle",
           "Dielectric elastomer",
           "Pneumatic artificial muscle|McKibben muscle|McKibben",
@@ -1582,14 +1784,14 @@
           "Diaphragm actuator",
           "Bellows actuator",
           "Rodless cylinder",
-          "Double-acting cylinder|double acting",
+          "Double-acting cylinder|double acting|Cylinder",
           "Single-acting cylinder|single acting",
           "Telescopic cylinder|telescoping",
           "Scotch yoke actuator",
           "Electrohydraulic|EHA",
           "Belt drive|belt actuator",
           "Cam",
-          "Ultrasonic motor|piezo motor",
+          "Ultrasonic motor|piezo motor|Squiggle",
           "Inchworm motor|inchworm",
           "Stick-slip|stick-slip piezo",
           "Magnetostrictive|Terfenol-D",
@@ -1633,7 +1835,7 @@
           "Ferrofluid actuator",
           "Hydrogel actuator",
           "Liquid crystal elastomer|LCE",
-          "Twisted and coiled polymer|TCP|twisted fishing line",
+          "Twisted and coiled polymer|TCP|twisted fishing line|Twisted string",
           "Carbon nanotube actuator|CNT",
           "Ionic polymer-metal composite|IPMC",
           "Conducting polymer|polypyrrole",
@@ -1650,7 +1852,17 @@
           "Stack actuator|piezo stack",
           "Flextensional|amplified piezo",
           "Electrothermal|chevron actuator",
-          "Scratch drive"
+          "Scratch drive",
+          "Speaker",
+          "Car window",
+          "Doorbell",
+          "Piston",
+          "Spring",
+          "Door lock",
+          "Balloon|inflatable",
+          "Printer",
+          "Human hand|manual",
+          "Brake caliper"
         ],
         "gigawatt": [
           "Hydraulic muscle",
@@ -1662,11 +1874,38 @@
           "Light-driven actuator|photoactuator",
           "Chemical actuator",
           "Biohybrid actuator",
-          "Muscle cell actuator|biobot"
+          "Muscle cell actuator|biobot",
+          "Bimetallic",
+          "Spring return",
+          "Rodless",
+          "Haptic|vibration motor",
+          "Fuel injector",
+          "Chain"
         ],
         "krillowatt": [
           "Kinesin|molecular motor|ATP synthase",
-          "Flagellar motor"
+          "Flagellar motor",
+          "Electrohydrostatic",
+          "Moving iron|variable reluctance",
+          "Control moment gyro",
+          "Multi-turn",
+          "Tensioner",
+          "Electroadhesive",
+          "Synthetic jet",
+          "Rack",
+          "Plasma",
+          "Quarter-turn",
+          "Explosive bolt",
+          "Thrust vector",
+          "Swash plate",
+          "Lorentz force",
+          "Roller screw",
+          "Capstan",
+          "Micromirror|DMD",
+          "Digital hydraulic",
+          "Photostrictive",
+          "Rigid chain|zip chain",
+          "Power-by-wire"
         ]
       },
       "wrong": {

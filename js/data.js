@@ -1,4 +1,4 @@
-// Loads prompt packs listed in data/packs.json and builds a matcher per prompt.
+// Loads prompt packs listed in data/packs.json and builds each prompt's matcher when it's first needed.
 import { buildMatcher } from './matcher.js';
 
 const DATA_ROOT = new URL('../data/', import.meta.url);
@@ -50,14 +50,11 @@ export async function loadPrompts() {
         warnings.push(`${file}: duplicate prompt id "${p.id}" (skipped)`);
         continue;
       }
-      const matcher = buildMatcher(p);
-      if (matcher.problems.length) {
-        console.warn(`[krillowatt] ${file} / ${p.id}:\n  ${matcher.problems.join('\n  ')}`);
-      }
-      if (!matcher.entries.length) {
+      if (!Object.values(p.answers || {}).some((list) => Array.isArray(list) && list.length)) {
         warnings.push(`${file}: prompt "${p.id}" has no answers (skipped)`);
         continue;
       }
+      let matcher = null;
       const prompt = {
         id: p.id,
         text: p.prompt,
@@ -67,7 +64,15 @@ export async function loadPrompts() {
         added: typeof p.added === 'string' ? p.added : '',
         category,
         icon,
-        matcher,
+        // Built the first time the prompt is played: indexing every answer up
+        // front would slow the page load. tools/validate.mjs reports problems.
+        get matcher() {
+          if (!matcher) {
+            matcher = buildMatcher(p);
+            if (matcher.problems.length) console.warn(`[krillowatt] ${file} / ${p.id}:\n  ${matcher.problems.join('\n  ')}`);
+          }
+          return matcher;
+        },
       };
       prompts.push(prompt);
       byId.set(p.id, prompt);

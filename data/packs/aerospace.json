@@ -40,7 +40,8 @@
           "New Shepard",
           "Antares",
           "Vega",
-          "Sputnik rocket|R-7|semyorka"
+          "Sputnik rocket|R-7|semyorka",
+          "Titan IIIE"
         ],
         "megawatt": [
           "H-IIA|H2A",
@@ -78,7 +79,7 @@
           "Nuri|KSLV-II",
           "Naro-1|KSLV-I",
           "Firefly Alpha|alpha",
-          "Terran 1",
+          "Terran 1|Relativity Terran 1",
           "LauncherOne",
           "Neutron",
           "Delta II",
@@ -94,7 +95,8 @@
           "Zhuque-2",
           "Ceres-1",
           "Spectrum",
-          "Eris"
+          "Eris",
+          "Minotaur I"
         ],
         "gigawatt": [
           "Nova",
@@ -116,7 +118,7 @@
           "Long March 9",
           "Long March 11",
           "Long March 6",
-          "Jielong-3|smart dragon",
+          "Jielong-3|smart dragon|Smart Dragon 3",
           "Hyperbola-1",
           "Tianlong-2",
           "Zhuque-3",
@@ -166,7 +168,10 @@
           "Skylark",
           "Super Loki",
           "Shuttle-Derived Heavy Lift|ares v",
-          "Ares I"
+          "Ares I",
+          "Astra Rocket 3",
+          "Miura 1",
+          "Prime"
         ],
         "krillowatt": [
           "Juno V",
@@ -205,7 +210,7 @@
           "Kaituozhe-2",
           "OS-M1",
           "Pallas-1",
-          "Gravity-1",
+          "Gravity-1|Yinli-1",
           "Lijian-1",
           "Jielong-1",
           "Tianlong-3",
@@ -246,7 +251,11 @@
           "Jaguar",
           "Waxwing",
           "Sea Slug",
-          "Fairey Stooge"
+          "Fairey Stooge",
+          "Vector-R",
+          "Pilot|NOTS-EV-1",
+          "OTRAG",
+          "Super Strypi|SPARK"
         ]
       }
     },
@@ -306,7 +315,9 @@
           "Mars Pathfinder|pathfinder",
           "Huygens",
           "Explorer 1",
-          "Laika|sputnik 2"
+          "Laika|sputnik 2",
+          "Hera",
+          "Peregrine lander"
         ],
         "megawatt": [
           "Mariner|mariner 4|mariner 9|mariner 10",
@@ -339,7 +350,13 @@
           "Mars Express",
           "MAVEN",
           "Mars Reconnaissance Orbiter|MRO",
-          "Phoenix"
+          "Phoenix",
+          "Einstein Probe",
+          "SPHEREx",
+          "PACE",
+          "LICIACube",
+          "CAPSTONE",
+          "Lunar Trailblazer"
         ],
         "gigawatt": [
           "InSight",
@@ -372,7 +389,13 @@
           "SLIM",
           "Odysseus|IM-1",
           "Blue Ghost",
-          "Peregrine"
+          "Peregrine",
+          "XRISM",
+          "PROBA-3",
+          "LightSail 2",
+          "Chang'e 6",
+          "Tianwen-2",
+          "EscaPADE"
         ],
         "krillowatt": [
           "Surveyor",
@@ -482,7 +505,15 @@
           "ATV|automated transfer vehicle",
           "Jules Verne",
           "Mengzhou",
-          "Gaganyaan"
+          "Gaganyaan",
+          "Hakuto-R",
+          "MASCOT",
+          "Queqiao",
+          "OMOTENASHI",
+          "EQUULEUS",
+          "Yutu-2",
+          "NEA Scout",
+          "Procyon"
         ]
       }
     },
@@ -577,7 +608,8 @@
           "Hydraulic pump",
           "Fuel pump",
           "Bleed valve",
-          "Oxygen tank|oxygen bottle"
+          "Oxygen tank|oxygen bottle",
+          "Jet bridge door|Boarding door"
         ],
         "megawatt": [
           "Static port|static ports",
@@ -615,7 +647,10 @@
           "Wing root",
           "Wing box|wingbox",
           "Center wing box",
-          "Bogie|landing gear bogie"
+          "Bogie|landing gear bogie",
+          "Service door",
+          "Reading light",
+          "Air vent|gasper"
         ],
         "gigawatt": [
           "Oleo strut|oleo",
@@ -653,7 +688,11 @@
           "Cabin",
           "Aisle",
           "Tray table",
-          "Armrest"
+          "Armrest",
+          "Bleed air valve",
+          "Fuel dump nozzle",
+          "Drain mast",
+          "Anti-collision beacon"
         ],
         "krillowatt": [
           "Fowler flap|fowler",
@@ -746,7 +785,12 @@
           "Bypass duct",
           "Core",
           "Shaft",
-          "Bearing sump"
+          "Bearing sump",
+          "Aileron tab",
+          "Crew rest",
+          "Fuel jettison nozzle",
+          "Kick panel",
+          "Scupper"
         ]
       }
     }

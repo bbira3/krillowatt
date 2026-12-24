@@ -229,7 +229,11 @@
           "Polarion",
           "DOORS|IBM DOORS",
           "Cameo|magicdraw",
-          "Enterprise Architect"
+          "Enterprise Architect",
+          "Google Sheets",
+          "Calculator",
+          "ChatGPT",
+          "Claude"
         ],
         "gigawatt": [
           "Femap",
@@ -311,7 +315,9 @@
           "Webots",
           "CoppeliaSim|v-rep",
           "MuJoCo",
-          "Isaac Sim"
+          "Isaac Sim",
+          "Desmos",
+          "GeoGebra"
         ],
         "krillowatt": [
           "SPICE2",
@@ -350,7 +356,20 @@
           "Agilent VEE|keysight VEE",
           "HP BASIC|rocky mountain basic",
           "TestStand",
-          "DIAdem"
+          "DIAdem",
+          "OpenMC",
+          "FEMM",
+          "Grasshopper",
+          "CarSim",
+          "DIgSILENT PowerFactory",
+          "OpenDSS",
+          "CoolProp",
+          "OpenRocket",
+          "RocketPy",
+          "HSMWorks",
+          "Materialise Magics",
+          "nTop",
+          "SIMetrix"
         ]
       }
     },
@@ -388,7 +407,7 @@
           "Standard deviation",
           "Percentage|percent",
           "Ratio|ratios",
-          "Unit conversion|dimensional analysis",
+          "Unit conversion|dimensional analysis|Units",
           "Significant figures|sig figs"
         ],
         "kilowatt": [
@@ -497,7 +516,17 @@
           "Neural network|machine learning",
           "Dimensionless numbers|buckingham pi",
           "Phasors|phasor",
-          "Complex impedance"
+          "Complex impedance",
+          "Fractions",
+          "Area",
+          "Volume",
+          "Multiplication",
+          "Slope",
+          "Triangle",
+          "Square root",
+          "Rounding",
+          "Interest",
+          "Exponents"
         ],
         "gigawatt": [
           "Cauchy–Riemann equations",
@@ -543,7 +572,9 @@
           "Information theory",
           "Queueing theory|little's law",
           "Game theory",
-          "Control theory"
+          "Control theory",
+          "Numerical integration",
+          "L'Hôpital's rule"
         ],
         "krillowatt": [
           "Grassmann algebra|exterior algebra",
@@ -572,7 +603,22 @@
           "Airy function",
           "Mathieu function",
           "Lambert W function",
-          "Riemann zeta|zeta function"
+          "Riemann zeta|zeta function",
+          "Sobol sequence",
+          "Buckingham pi theorem",
+          "Heaviside step function",
+          "Kronecker product",
+          "Cramer's rule",
+          "Convex hull",
+          "Voronoi diagram",
+          "Hyperbolic functions",
+          "Romberg integration",
+          "Nelder-Mead",
+          "Simulated annealing",
+          "Bootstrapping",
+          "Gram-Schmidt",
+          "Frobenius method",
+          "Wronskian"
         ]
       }
     },
@@ -753,12 +799,20 @@
           "Sunscreen",
           "Cut-resistant gloves",
           "Chemical suit|hazmat suit",
-          "SCBA|breathing apparatus",
+          "SCBA|breathing apparatus|Self-contained breathing apparatus",
           "Spill kit",
           "Secondary containment|bund",
           "Flame arrestor",
           "Explosion-proof|ATEX|intrinsically safe",
-          "Defibrillator|AED"
+          "Defibrillator|AED",
+          "Hairnet",
+          "Boots",
+          "Seat belt",
+          "Smoke alarm",
+          "Life jacket",
+          "Flashlight",
+          "Ladder safety",
+          "Long sleeves"
         ],
         "megawatt": [
           "HAZOP",
@@ -787,7 +841,10 @@
           "Stop work authority",
           "Buddy system",
           "Spotter",
-          "Tag line"
+          "Tag line",
+          "Carbon monoxide detector",
+          "Evacuation plan",
+          "Barricade tape"
         ],
         "gigawatt": [
           "Outrigger pads",
@@ -816,7 +873,18 @@
           "Radiation shielding",
           "ALARA",
           "Time distance shielding",
-          "Contamination monitor|frisker"
+          "Contamination monitor|frisker",
+          "Fall arrester",
+          "Anti-static wrist strap",
+          "Wheel chocks",
+          "Leather gauntlets",
+          "Reverse alarm",
+          "Chainsaw chaps",
+          "Laser goggles",
+          "Ground fault protection",
+          "Push stick",
+          "Riving knife",
+          "Non-slip mat"
         ],
         "krillowatt": [
           "Bhopal",
@@ -843,7 +911,33 @@
           "Line of fire",
           "Dropped objects",
           "Tool tether",
-          "Stop-and-think|take 5|take five"
+          "Stop-and-think|take 5|take five",
+          "Metatarsal guards",
+          "Intrinsically safe radio",
+          "Trauma strap|suspension trauma strap",
+          "Grounding stick|hot stick",
+          "Tuff block",
+          "Air-purifying respirator",
+          "Flash hood",
+          "Chainmail glove",
+          "Rope grab",
+          "Voltage detector",
+          "Emergency escape breathing device",
+          "Machine interlock",
+          "Rescue tripod",
+          "Lone worker alarm",
+          "Spats|gaiters",
+          "Saw blade guard",
+          "Safety can",
+          "Potassium iodide",
+          "Snake gaiters",
+          "Jackline",
+          "Flashback arrestor",
+          "Safe distance|minimum approach distance",
+          "Hold point",
+          "Proximity suit",
+          "Bollard",
+          "Swing radius barrier"
         ]
       }
     }

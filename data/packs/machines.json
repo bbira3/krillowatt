@@ -65,11 +65,12 @@
           "Marine engine|ship engine|boat engine",
           "Locomotive engine|train engine",
           "Afterburning turbojet|afterburner",
-          "Flex-fuel engine|flex fuel|biofuel engine",
+          "Flex-fuel engine|flex fuel|biofuel engine|Ethanol",
           "LPG engine|propane engine",
           "Truck engine|lorry engine",
           "Tractor engine",
-          "Racing engine|F1 engine|formula 1 engine"
+          "Racing engine|F1 engine|formula 1 engine",
+          "Fire"
         ],
         "megawatt": [
           "Inline-three|three-cylinder|I3",
@@ -97,7 +98,12 @@
           "Two-stroke diesel",
           "Crude oil engine",
           "Model engine|glow engine|nitro engine",
-          "Rotary aircraft engine"
+          "Rotary aircraft engine",
+          "Crate",
+          "Air-cooled",
+          "Small block",
+          "Search",
+          "Game"
         ],
         "gigawatt": [
           "H engine|H-block|H16",
@@ -115,11 +121,11 @@
           "Motorjet",
           "Propfan|unducted fan|open rotor",
           "Turboramjet",
-          "Precooled|SABRE",
+          "Precooled|SABRE|Air-breathing rocket",
           "Liquid-fuel rocket|liquid rocket",
           "Solid rocket|solid rocket motor|SRB",
           "Hybrid rocket",
-          "Monopropellant",
+          "Monopropellant|Hydrazine",
           "Cold gas thruster",
           "VASIMR",
           "Hot air engine",
@@ -129,7 +135,16 @@
           "Steam turbine",
           "Fuel cell",
           "Bourke engine|bourke",
-          "Sleeve valve"
+          "Sleeve valve",
+          "Expander cycle",
+          "Staged combustion",
+          "Desmodromic",
+          "Camless",
+          "Lean burn",
+          "Dual fuel",
+          "VR6",
+          "Slant-six",
+          "Five-stroke"
         ],
         "krillowatt": [
           "Scuderi",
@@ -177,7 +192,27 @@
           "Electrospray",
           "Resistojet",
           "Arcjet",
-          "Gridded ion"
+          "Gridded ion",
+          "Liquid piston",
+          "Crower six-stroke|six-stroke",
+          "Valveless pulsejet",
+          "Stelzer",
+          "Hall-effect",
+          "Tip jet",
+          "Doble",
+          "Trunk",
+          "Oscillating",
+          "Walking beam",
+          "Grasshopper",
+          "Pulsed plasma",
+          "Skyactiv-X|spark-controlled compression ignition",
+          "Variable compression",
+          "Coates",
+          "Gasoline direct injection",
+          "Naphtha",
+          "Gas generator cycle",
+          "Electric pump-fed",
+          "Rubber band"
         ]
       }
     },
@@ -241,7 +276,11 @@
           "Engine valve",
           "Mixing tap",
           "Quarter-turn valve",
-          "Overflow valve"
+          "Overflow valve",
+          "Tire",
+          "Toilet",
+          "Hose",
+          "Garden"
         ],
         "megawatt": [
           "Duckbill",
@@ -251,7 +290,7 @@
           "Lift check",
           "Wafer check|dual plate check",
           "Piston",
-          "Vacuum tube|thermionic valve|tube",
+          "Vacuum tube|thermionic valve|tube|triode",
           "Dunlop|Woods|english valve",
           "Bleed|bleeder",
           "Mixing|thermostatic mixing",
@@ -270,7 +309,12 @@
           "Bypass",
           "Blowoff|blow-off|blow off",
           "Wastegate",
-          "Heart valve|mitral|aortic|tricuspid|pulmonary"
+          "Heart valve|mitral|aortic|tricuspid|pulmonary",
+          "EGR",
+          "Zone",
+          "Vacuum",
+          "Fire hydrant",
+          "Sprinkler"
         ],
         "gigawatt": [
           "Diverter",
@@ -289,7 +333,7 @@
           "Non-rising stem",
           "Bellows seal",
           "Cryogenic",
-          "Breather|vent",
+          "Breather|vent|Pressure vacuum",
           "Purge",
           "Drain",
           "Blowdown",
@@ -305,7 +349,16 @@
           "Hydrant",
           "Pressure vacuum breaker|PVB|vacuum breaker",
           "Anti-siphon",
-          "Fire damper|damper"
+          "Fire damper|damper",
+          "Cartridge",
+          "Bellows sealed",
+          "PCV",
+          "Double block and bleed",
+          "Trunnion ball",
+          "Y-pattern",
+          "Reversing",
+          "Four-way",
+          "Demand"
         ],
         "krillowatt": [
           "Corliss",
@@ -335,7 +388,35 @@
           "Flap gate",
           "Rupture disc|burst disc",
           "Mushroom",
-          "Fusible link"
+          "Fusible link",
+          "Heimlich",
+          "Fixed cone|Howell-Bunger",
+          "Hollow jet",
+          "Squib|pyrotechnic",
+          "Cross-slit",
+          "Dole",
+          "Explosive",
+          "Annular",
+          "Iris|diaphragm iris",
+          "Coaxial",
+          "Main steam isolation|MSIV",
+          "Surge relief",
+          "Automatic recirculation",
+          "Dry pipe",
+          "Fusible",
+          "Steam trap",
+          "Bicuspid",
+          "Ileocecal",
+          "Eustachian",
+          "Venous",
+          "Pyloric",
+          "Axial",
+          "Segmented ball|V-notch",
+          "Rotolock",
+          "Tank bottom",
+          "Double-seated",
+          "Emergency shutdown|ESD",
+          "Thermal shut-off"
         ]
       }
     },
@@ -397,7 +478,9 @@
           "Siphon pump|siphon",
           "Garden pump|fountain pump",
           "Solar water pump",
-          "Wind pump|windpump|windmill pump"
+          "Wind pump|windpump|windmill pump",
+          "Shoe",
+          "Stomach"
         ],
         "megawatt": [
           "Mixed-flow|mixed flow",
@@ -428,7 +511,15 @@
           "Trash",
           "Magnetic drive|mag drive|sealless",
           "Canned motor",
-          "Concrete"
+          "Concrete",
+          "Beer",
+          "Soap",
+          "Transfer",
+          "Power steering",
+          "Grease",
+          "Balloon",
+          "Afridev",
+          "Windshield washer"
         ],
         "gigawatt": [
           "Magnetohydrodynamic|MHD",
@@ -443,7 +534,7 @@
           "Multistage",
           "Self-priming",
           "Boiler feed|feed pump",
-          "Circulator|circulating",
+          "Circulator|circulating|circulation",
           "Condensate",
           "Pitcher|pitcher pump",
           "Shadoof|shaduf",
@@ -462,7 +553,10 @@
           "Hook and claw",
           "Wobble|wobble pump",
           "Lift|lift pump",
-          "Force|force pump"
+          "Force|force pump",
+          "Regenerative turbine",
+          "End suction",
+          "Archimedes"
         ],
         "krillowatt": [
           "Sprengel|sprengel pump",
@@ -492,7 +586,26 @@
           "Ventricular assist device|VAD|LVAD",
           "Cardiopulmonary bypass|heart-lung machine",
           "Infusion",
-          "Gas-lift|gas lift"
+          "Gas-lift|gas lift",
+          "Bent axis",
+          "Sodium",
+          "Proton",
+          "Moyno",
+          "Bush",
+          "Rag and chain",
+          "Sundyne",
+          "Vertical inline",
+          "Eccentric disc",
+          "Molecular drag",
+          "Reactor coolant",
+          "Heart-lung",
+          "Triplex|quintuplex",
+          "Bubble",
+          "Vortex",
+          "Savery",
+          "Dry prime",
+          "Impella",
+          "Air-operated double diaphragm|AODD"
         ]
       }
     },
@@ -527,7 +640,12 @@
           "Absorption|absorption refrigeration",
           "Reverse Carnot|reversed carnot",
           "Regenerative",
-          "Reheat"
+          "Reheat",
+          "Steam",
+          "Two-stroke",
+          "Four-stroke",
+          "Jet engine",
+          "Gas turbine"
         ],
         "gigawatt": [
           "Kalina",
@@ -536,14 +654,26 @@
           "Humphrey",
           "Hirn",
           "Lorenz",
-          "Linde–Hampson|linde|hampson",
+          "Linde–Hampson|linde|hampson|Hampson-Linde",
           "Claude",
           "Allam|Allam-Fetvedt|allam fetvedt",
           "Bell Coleman|reverse brayton|reversed brayton|gas refrigeration",
           "Stoddard",
           "Gifford–McMahon|gifford mcmahon",
           "Pulse tube",
-          "Heat pump"
+          "Heat pump",
+          "Transcritical",
+          "Cascade",
+          "Intercooled",
+          "Expander",
+          "Staged combustion",
+          "Gas generator",
+          "Desiccant|adsorption",
+          "Open",
+          "Closed",
+          "Air standard",
+          "Cogeneration|bottoming",
+          "Humid air turbine"
         ],
         "krillowatt": [
           "Vuilleumier",
@@ -558,14 +688,31 @@
           "Feher|supercritical CO2|sCO2",
           "Graz",
           "Matiant",
-          "Cheng",
+          "Cheng|Steam-injected",
           "Maisotsenko",
           "Kapitza",
           "Ackeret–Keller|ackeret keller",
           "Trilateral flash|trilateral",
           "Supercritical Rankine",
           "Ultra-supercritical",
-          "Closed Brayton"
+          "Closed Brayton",
+          "Fickett-Jacobs",
+          "Barton",
+          "Magnetic refrigeration",
+          "Einstein",
+          "Curzon-Ahlborn|endoreversible",
+          "Quantum Otto",
+          "Crower|six-stroke",
+          "Tap-off",
+          "Heylandt",
+          "Solvay",
+          "Kleemenko",
+          "Mixed refrigerant|C3MR",
+          "Thermoacoustic",
+          "Isothermal compressed air",
+          "Wave rotor",
+          "Stirling-cycle cooler|reverse Stirling",
+          "Szilard|Szilard engine"
         ]
       }
     },
@@ -601,9 +748,11 @@
           "Resistance",
           "Seam|resistance seam",
           "Forge|forge welding|blacksmith",
-          "Thermite|exothermic",
+          "Thermite|exothermic|Cadweld",
           "Brazing",
-          "Soldering"
+          "Soldering",
+          "Robotic|robot",
+          "Underwater"
         ],
         "megawatt": [
           "Electroslag|ESW",
@@ -616,7 +765,7 @@
           "Cold|cold welding|contact welding",
           "Hot plate|plastic|heated tool",
           "Butt fusion|socket fusion|electrofusion",
-          "Orbital",
+          "Orbital|Pipe",
           "MAG|metal active gas",
           "Atomic hydrogen",
           "Carbon arc",
@@ -624,7 +773,10 @@
           "Solvent|solvent welding",
           "Laser hybrid|hybrid laser arc",
           "Electrogas|EGW",
-          "Linear friction|LFW"
+          "Linear friction|LFW",
+          "Butt",
+          "Tack",
+          "Hand-held laser"
         ],
         "gigawatt": [
           "Magnetic pulse|MPW|electromagnetic pulse",
@@ -640,9 +792,9 @@
           "Pulsed MIG|pulsed spray",
           "Tandem",
           "Narrow gap",
-          "Hardfacing|cladding",
+          "Hardfacing|cladding|Overlay",
           "Infrared",
-          "Radio frequency|RF|high frequency|dielectric",
+          "Radio frequency|RF|high frequency|dielectric|HF",
           "Vibration|linear vibration",
           "Spin|spin welding",
           "Laser transmission|through-transmission",
@@ -652,7 +804,9 @@
           "Air acetylene",
           "Oxyhydrogen|oxy-hydrogen",
           "Friction stir spot|FSSW",
-          "Inertia friction"
+          "Inertia friction",
+          "Hyperbaric",
+          "Dry"
         ],
         "krillowatt": [
           "Bare metal arc",
@@ -676,10 +830,29 @@
           "Metal-cored arc|metal cored|MCAW",
           "Twin-wire",
           "Hot-wire TIG|hot wire",
-          "A-TIG|activated TIG",
+          "A-TIG|activated TIG|Activated flux TIG",
           "K-TIG|keyhole TIG",
           "Plasma keyhole",
-          "Variable polarity plasma|VPPA"
+          "Variable polarity plasma|VPPA",
+          "Inertia",
+          "Hammer",
+          "Micro|micro TIG",
+          "Friction taper stud",
+          "Self-shielded",
+          "Impact",
+          "Transient liquid phase",
+          "Globular",
+          "Heat fusion",
+          "Foil butt-seam",
+          "Wire arc additive",
+          "Resistance element",
+          "Vapor foil actuator",
+          "Arc spot|plug",
+          "Weld bonding",
+          "Gravity",
+          "Firecracker",
+          "Refill friction",
+          "Automatic"
         ]
       }
     },
@@ -827,7 +1000,7 @@
           "Gear hobbing|hobbing",
           "Thread rolling",
           "Roll forming",
-          "Press brake|press braking",
+          "Press brake|press braking|Press brake bending",
           "Progressive die",
           "Fineblanking|fine blanking",
           "Blanking",
@@ -848,7 +1021,8 @@
           "Vacuum infusion|VARTM",
           "Die cutting",
           "Glassblowing|glass blowing",
-          "Float glass|float process"
+          "Float glass|float process",
+          "Baking"
         ],
         "gigawatt": [
           "Material jetting|polyjet",
@@ -901,7 +1075,12 @@
           "Wafer dicing|dicing",
           "Chemical mechanical polishing|CMP",
           "Electron beam lithography",
-          "Nanoimprint lithography"
+          "Nanoimprint lithography",
+          "Deburring",
+          "Photochemical etching",
+          "Hemming",
+          "Nesting",
+          "Dip coating"
         ],
         "krillowatt": [
           "Electrospinning",
@@ -961,7 +1140,33 @@
           "Gas-assisted injection molding",
           "Microcellular foaming|MuCell",
           "Co-injection",
-          "Two-shot molding|2K molding|multi-shot"
+          "Two-shot molding|2K molding|multi-shot",
+          "Rheocasting",
+          "Rubber pad forming|Guerin process",
+          "Hot stamping|press hardening",
+          "Cryogenic machining",
+          "Diamond turning",
+          "Creep feed grinding",
+          "Slush casting",
+          "Orbital forging",
+          "Mannesmann process",
+          "Chemical milling",
+          "Isostatic pressing",
+          "Hydroentangling",
+          "Tufting",
+          "Felting",
+          "Autofrettage",
+          "Czochralski growth",
+          "Upset forging",
+          "Radial forging",
+          "Pilgering",
+          "Perforating",
+          "Slitting",
+          "Seaming",
+          "Louvering",
+          "Plasma spraying",
+          "Shot blasting",
+          "Extrusion blow molding"
         ]
       }
     },
@@ -1141,7 +1346,7 @@
           "Subframe",
           "Crumple zone",
           "Firewall|bulkhead",
-          "Mudflap|mud flap|mudguard",
+          "Mudflap|mud flap|mudguard|Splash guard",
           "Running board",
           "Tow hitch|towbar|trailer hitch",
           "Bumper beam|reinforcement bar",
@@ -1173,7 +1378,8 @@
           "Tachometer|rev counter",
           "Fuel gauge",
           "Infotainment|head unit|radio|stereo",
-          "Antenna|aerial"
+          "Antenna|aerial",
+          "Air freshener"
         ],
         "gigawatt": [
           "Wrist pin|gudgeon pin|piston pin",
@@ -1225,7 +1431,7 @@
           "Splash shield|undertray",
           "Cowl",
           "Plenum",
-          "Scuttle",
+          "Scuttle|cowl panel",
           "Door seal|weatherstrip",
           "Window regulator",
           "Door actuator|door lock actuator",
@@ -1241,7 +1447,9 @@
           "Oil cooler",
           "Fuel pressure regulator",
           "Air intake|cold air intake|snorkel",
-          "Airbox"
+          "Airbox",
+          "Wiper motor",
+          "Dome light"
         ],
         "krillowatt": [
           "Oil squirter|piston cooling jet",
@@ -1307,7 +1515,27 @@
           "Parcel shelf",
           "Sill plate",
           "Bonnet latch|hood latch",
-          "Hood prop|hood strut"
+          "Hood prop|hood strut",
+          "Valve stem seal",
+          "Camshaft phaser",
+          "Woodruff key",
+          "Pilot bearing",
+          "Watts linkage",
+          "Leaf spring shackle",
+          "Backing plate",
+          "Bleeder screw",
+          "Caliper bracket",
+          "Fender liner",
+          "Distributor cap",
+          "Accumulator",
+          "Pinion bearing",
+          "Rag joint",
+          "Door striker",
+          "Body control module",
+          "Inertia switch",
+          "Ambient light sensor",
+          "Wheel speed sensor",
+          "Roll bar"
         ]
       }
     }

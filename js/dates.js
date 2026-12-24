@@ -83,16 +83,18 @@ export function dailyMixIds(broadIds, specialistIds, dateKey, size = ROUND_SIZE)
 export const SPACED_FROM = '2026-12-18';
 // Each day picks at random from this share of each pool: the prompts that have
 // gone longest without being played. Nothing repeats until most of the pool has.
-const LEAST_RECENT_SHARE = 0.35;
+// Tightened once the pools grew, to stretch the gap between repeats; days already
+// dealt keep the share they were dealt with.
+const leastRecentShare = (key) => (key < '2026-12-26' ? 0.35 : 0.12);
 
 // A prompt with an "added" date only joins the Daily from that date, so adding
 // prompts never reshuffles shifts that have already been dealt.
 const liveOn = (pool, key) => pool.filter((p) => !p.added || p.added <= key).map((p) => p.id);
 
-function pickSpaced(ids, lastPlayed, count, seed) {
+function pickSpaced(ids, lastPlayed, count, share, seed) {
   const order = [...new Set(ids)].sort();
   order.sort((a, b) => (lastPlayed.get(a) ?? -1) - (lastPlayed.get(b) ?? -1));
-  const window = Math.max(count, Math.ceil(order.length * LEAST_RECENT_SHARE));
+  const window = Math.max(count, Math.ceil(order.length * share));
   return shuffle(order.slice(0, window), seededRandom(seed)).slice(0, count);
 }
 
@@ -101,7 +103,7 @@ function pickSpaced(ids, lastPlayed, count, seed) {
  *
  * Plays every day forward from EPOCH, remembering when each prompt was last
  * dealt, and each day deals from the least recently played prompts. So a
- * prompt can't come back until roughly two thirds of its pool has been played,
+ * prompt can't come back until most of its pool has been played,
  * with no repeats at cycle boundaries. Days before SPACED_FROM use the original
  * deck deal (over the prompts that existed then).
  */
@@ -118,7 +120,7 @@ export function dailyShiftIds(broadPool, specialistPool, dateKey, size = ROUND_S
     } else {
       const nb = spec.length ? Math.min(BROAD_PER_SHIFT, size, broad.length) : size;
       ids = shuffle(
-        [...pickSpaced(broad, last, nb, `krillowatt:spaced:broad:${key}`), ...pickSpaced(spec, last, size - nb, `krillowatt:spaced:specialist:${key}`)],
+        [...pickSpaced(broad, last, nb, leastRecentShare(key), `krillowatt:spaced:broad:${key}`), ...pickSpaced(spec, last, size - nb, leastRecentShare(key), `krillowatt:spaced:specialist:${key}`)],
         seededRandom(`krillowatt:order:${key}`)
       );
     }

@@ -161,7 +161,7 @@
           "Nitrile",
           "EPDM",
           "Viton",
-          "Bakelite",
+          "Bakelite|Phenolic",
           "Melamine",
           "Formica",
           "Glulam|glued laminated timber",
@@ -276,7 +276,11 @@
           "Chert",
           "Pumice",
           "Tuff",
-          "Laterite"
+          "Laterite",
+          "Babbitt",
+          "G-10|Garolite",
+          "Polyurethane",
+          "Bitumen"
         ],
         "krillowatt": [
           "Starlite",
@@ -312,7 +316,26 @@
           "Mokume-gane|mokume gane",
           "Nanocrystalline metal",
           "Bulk metallic glass",
-          "Quasicrystal"
+          "Quasicrystal",
+          "Zerodur",
+          "Vantablack",
+          "Vespel",
+          "Torlon",
+          "Ultem",
+          "Macor",
+          "Syntactic foam",
+          "Auxetic foam",
+          "Vitrimer",
+          "MXene",
+          "Rohacell",
+          "Pyrolytic graphite",
+          "Hafnium carbide",
+          "Elgiloy",
+          "Hydrogel",
+          "Ferrofluid",
+          "Ekki",
+          "Coade stone",
+          "Aluminum foam"
         ]
       },
       "wrong": {
@@ -455,7 +478,8 @@
           "Pig iron",
           "Ductile iron",
           "Mild steel",
-          "Galvanized steel"
+          "Galvanized steel",
+          "Aluminum foil"
         ],
         "gigawatt": [
           "Praseodymium",
@@ -543,7 +567,11 @@
           "Ferrovanadium",
           "Ferromolybdenum",
           "Ferroboron",
-          "Mischmetal"
+          "Mischmetal",
+          "Meteoric iron",
+          "Hadfield steel|mangalloy",
+          "Ferrocerium",
+          "Crown gold"
         ]
       },
       "wrong": {
@@ -617,7 +645,13 @@
           "Smart glass",
           "Sea glass",
           "Murano glass",
-          "Ceramic capacitor"
+          "Ceramic capacitor",
+          "Mug",
+          "Tempered",
+          "Stained",
+          "Beer bottle",
+          "Plate",
+          "Toilet"
         ],
         "megawatt": [
           "Beryllia|beryllium oxide",
@@ -645,7 +679,7 @@
           "YAG|yttrium aluminium garnet",
           "Perovskite",
           "Barium titanate",
-          "PZT|lead zirconate titanate",
+          "PZT|lead zirconate titanate|Piezoelectric",
           "Ferrite",
           "Hydroxyapatite",
           "Bioglass|bioactive glass",
@@ -679,7 +713,17 @@
           "Cloisonné|cloisonne",
           "Mosaic",
           "Adobe",
-          "Cob"
+          "Cob",
+          "Laminated",
+          "Quartz glass",
+          "Frosted",
+          "Bulletproof",
+          "Safety",
+          "One-way",
+          "Spark plug",
+          "Plate glass",
+          "Optical",
+          "Smart"
         ],
         "gigawatt": [
           "Transparent aluminium|ALON|aluminium oxynitride",
@@ -691,7 +735,7 @@
           "Cerium hexaboride",
           "Strontium titanate",
           "Lithium niobate",
-          "Lithium tantalate",
+          "Lithium tantalate|LiTaO3",
           "Bismuth ferrite",
           "YBCO|yttrium barium copper oxide",
           "BSCCO",
@@ -717,7 +761,16 @@
           "Bentonite",
           "Feldspar",
           "Grog",
-          "Saggar"
+          "Saggar",
+          "Aluminosilicate",
+          "Uranium",
+          "Crown",
+          "Flint",
+          "Chalcogenide",
+          "Float",
+          "Wired",
+          "Cobalt",
+          "Foam"
         ],
         "krillowatt": [
           "Prince Rupert's drop|prince ruperts drop",
@@ -742,9 +795,46 @@
           "Ru ware",
           "Ding ware",
           "Imari",
-          "Satsuma ware",
+          "Satsuma ware|Satsuma",
           "Bizen ware",
-          "Shino ware"
+          "Shino ware",
+          "Macor",
+          "Zellige",
+          "Libyan desert",
+          "Opaline",
+          "Carnival",
+          "Murano",
+          "Cranberry",
+          "Depression",
+          "Dichroic",
+          "Hafnium diboride",
+          "Uranium dioxide",
+          "MAX phase",
+          "Sitall",
+          "Goldstone|aventurine",
+          "Ultra-low expansion|ULE",
+          "Black basalt",
+          "Lusterware",
+          "Parian",
+          "Sanitaryware",
+          "Tin-glazed",
+          "Salt-glazed",
+          "Favrile",
+          "Cameo",
+          "Roman",
+          "Phosphate",
+          "Willow Glass",
+          "Dragontrail",
+          "Ceramic Shield",
+          "Halide",
+          "Tellurite",
+          "Photochromic",
+          "Terra sigillata|Samian",
+          "Bucchero",
+          "Nextel",
+          "Calcium phosphate",
+          "Lanthanum chromite",
+          "Coade stone"
         ]
       }
     }

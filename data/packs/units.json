@@ -9,31 +9,40 @@
       "hint": "Spell it out: \"newton\", not \"N\". No prefixes.",
       "answers": {
         "milliwatt": [
-          "Meter|metre|meters|metres",
-          "Kilogram|kilo|kilogramme",
-          "Second",
-          "Watt",
-          "Volt"
+          "Meter|metre|meters|metres|m",
+          "Kilogram|kilo|kilogramme|kg",
+          "Second|sec",
+          "Watt|W",
+          "Volt|V"
         ],
         "watt": [
-          "Newton",
-          "Joule",
-          "Ampere|amp|amps|ampère",
-          "Kelvin",
-          "Ohm"
+          "Newton|N",
+          "Joule|J",
+          "Ampere|amp|amps|ampère|A",
+          "Kelvin|K",
+          "Ohm|ohms"
         ],
         "kilowatt": [
-          "Hertz",
-          "Pascal",
+          "Hertz|Hz",
+          "Pascal|Pa",
           "Coulomb",
-          "Mole|mol"
+          "Mole|mol",
+          "Square meter|square metre|m2",
+          "Cubic meter|cubic metre|m3",
+          "Meter per second|metre per second|m/s|meters per second"
         ],
         "megawatt": [
-          "Candela",
+          "Candela|cd",
           "Farad",
           "Tesla",
           "Degree Celsius|celsius|degrees celsius|centigrade",
-          "Henry|henries"
+          "Henry|henries",
+          "Newton meter|newton metre",
+          "Meter per second squared|metre per second squared|m/s2|meters per second squared",
+          "Kilogram per cubic meter|kilogram per cubic metre|kg/m3",
+          "Radian per second|radians per second|rad/s",
+          "Volt per meter|volt per metre|V/m",
+          "Watt per square meter|watt per square metre|W/m2"
         ],
         "gigawatt": [
           "Weber",
@@ -41,13 +50,36 @@
           "Lumen",
           "Lux",
           "Radian",
-          "Becquerel"
+          "Becquerel",
+          "Pascal second|Pa s",
+          "Joule per kelvin|J/K",
+          "Joule per kilogram kelvin|J/kgK",
+          "Watt per meter kelvin|watt per metre kelvin|W/mK",
+          "Newton per meter|newton per metre",
+          "Ohm meter|ohm metre",
+          "Siemens per meter|siemens per metre|S/m",
+          "Ampere per meter|ampere per metre|A/m",
+          "Candela per square meter|candela per square metre|nit",
+          "Kilogram meter per second|kilogram metre per second|kg m/s",
+          "Joule per kilogram|J/kg",
+          "Mole per cubic meter|mole per cubic metre",
+          "Newton second|N s"
         ],
         "krillowatt": [
           "Gray|grey",
           "Sievert",
           "Steradian",
-          "Katal"
+          "Katal",
+          "Farad per meter|farad per metre|F/m",
+          "Henry per meter|henry per metre|H/m",
+          "Joule second|J s",
+          "Coulomb per kilogram|C/kg",
+          "Lumen second|talbot",
+          "Reciprocal meter|reciprocal metre|per meter",
+          "Joule per mole|J/mol",
+          "Kilogram square meter|kilogram square metre",
+          "Lumen per watt|lm/W",
+          "Coulomb meter|coulomb metre"
         ]
       },
       "wrong": {
@@ -69,8 +101,8 @@
       "answers": {
         "milliwatt": [
           "Pascal|Pa",
-          "PSI|pounds per square inch|pound per square inch",
-          "Bar"
+          "PSI|pounds per square inch|pound per square inch|pound-force per square inch|lbf/in2",
+          "Bar|bars"
         ],
         "watt": [
           "Atmosphere|atm",
@@ -82,14 +114,24 @@
           "Millimeter of mercury|mmHg|millimetres of mercury|mm of mercury",
           "Megapascal|MPa",
           "Inch of mercury|inHg|inches of mercury",
-          "Hectopascal|hPa"
+          "Hectopascal|hPa",
+          "Kilonewton per square meter|kN/m2|kilonewton per square metre",
+          "Newton per square millimeter|N/mm2|newton per square millimetre"
         ],
         "megawatt": [
           "Inch of water|inches of water|inH2O|inches of water column",
           "Gigapascal|GPa",
           "ksi|kip per square inch|kips per square inch",
           "Kilogram-force per square centimeter|kgf/cm2|kg/cm2",
-          "Pounds per square foot|psf|pound per square foot"
+          "Pounds per square foot|psf|pound per square foot",
+          "Kilobar|kbar",
+          "Micropascal",
+          "Decibar|dbar",
+          "Millipascal",
+          "Bar gauge|barg",
+          "Bar absolute|bara",
+          "Ounce per square inch|osi",
+          "Centimeter of mercury|cmHg|centimetre of mercury"
         ],
         "gigawatt": [
           "Technical atmosphere|at",
@@ -99,7 +141,16 @@
           "Centimeter of water|cmH2O|centimetres of water",
           "Psia",
           "Psig",
-          "Millitorr|mTorr"
+          "Millitorr|mTorr",
+          "Megabar",
+          "Terapascal|TPa",
+          "Mpsi|megapsi|Msi",
+          "Ton per square inch|tsi|tons per square inch",
+          "Kilogram-force per square meter|kgf/m2|kilogram per square metre",
+          "Foot of seawater|fsw|feet of seawater",
+          "Meter of seawater|msw|metre of seawater",
+          "Atmosphere absolute|ata",
+          "Centibar"
         ],
         "krillowatt": [
           "Pieze",
@@ -109,7 +160,16 @@
           "Micron of mercury|micron",
           "Poundal per square foot",
           "Short ton per square foot|tsf",
-          "Standard atmosphere"
+          "Standard atmosphere",
+          "Gigabar",
+          "Nanobar",
+          "Microtorr",
+          "Joule per cubic meter|J/m3|joule per cubic metre",
+          "Tonne per square meter|tonne per square metre|t/m2",
+          "Planck pressure",
+          "Long ton per square foot",
+          "Decapascal|daPa",
+          "Atomic unit of pressure"
         ]
       }
     },
@@ -121,10 +181,10 @@
         "milliwatt": [
           "Joule",
           "Calorie",
-          "Kilowatt-hour|kWh|kilowatt hour"
+          "Kilowatt-hour|kWh|kilowatt hour|unit of electricity"
         ],
         "watt": [
-          "BTU|British thermal unit",
+          "BTU|British thermal unit|BTUs",
           "Electronvolt|eV|electron volt",
           "Kilocalorie|kcal",
           "Kilojoule|kJ"
@@ -138,16 +198,25 @@
           "Megajoule|MJ",
           "Newton-metre|newton meter|N·m|Nm",
           "Gram of TNT",
-          "Food calorie|large calorie"
+          "Food calorie|large calorie|dietary calorie",
+          "Millijoule"
         ],
         "megawatt": [
           "Ton of TNT|tons of TNT|tonne of TNT",
           "Megaton|megatonne",
           "Kiloton|kilotonne",
-          "Watt-second|watt second",
+          "Watt-second|watt second|W s",
           "Gigawatt-hour|GWh",
           "Terawatt-hour|TWh",
-          "Horsepower-hour|hp·h|horsepower hour"
+          "Horsepower-hour|hp·h|horsepower hour",
+          "Terajoule|TJ",
+          "Petajoule|PJ",
+          "Microjoule",
+          "Kilogram of TNT|kg of TNT",
+          "Million BTU|MMBTU",
+          "Stick of dynamite",
+          "Milliwatt-hour",
+          "Kiloelectronvolt|keV"
         ],
         "gigawatt": [
           "Quad",
@@ -159,7 +228,20 @@
           "Gigaelectronvolt|GeV",
           "Teraelectronvolt|TeV",
           "Gigajoule|GJ",
-          "Hiroshima bomb|hiroshima"
+          "Hiroshima bomb|hiroshima",
+          "Decatherm|dekatherm",
+          "Gasoline gallon equivalent|GGE",
+          "Petawatt-hour|PWh",
+          "Nanojoule",
+          "Kilowatt-year",
+          "Gigawatt-day",
+          "Megawatt-day",
+          "Megatonne of oil equivalent|Mtoe",
+          "Gigacalorie|Gcal",
+          "Megacalorie|Mcal",
+          "Board of Trade unit|BOTU",
+          "Zettajoule|ZJ",
+          "Cubic metre of natural gas|cubic meter of natural gas"
         ],
         "krillowatt": [
           "Foe|bethe",
@@ -173,7 +255,15 @@
           "Planck energy",
           "Kilogram-meter|kilogram-force meter|kgf·m",
           "Cubic foot of natural gas",
-          "Exajoule|EJ"
+          "Exajoule|EJ",
+          "Terawatt-year|TWy",
+          "Ton-hour|ton-hour of refrigeration",
+          "Cubic mile of oil|CMO",
+          "Femtojoule",
+          "Attojoule",
+          "Picojoule",
+          "Yottajoule",
+          "Petaelectronvolt|PeV"
         ]
       }
     },
@@ -198,7 +288,13 @@
           "Pace",
           "Stride",
           "Finger",
-          "Football field|football pitch"
+          "Football field|football pitch",
+          "Step|footstep",
+          "Arm's length",
+          "Thumb",
+          "Car length",
+          "City block|block",
+          "Klick"
         ],
         "kilowatt": [
           "Nanometer|nm|nanometre",
@@ -221,7 +317,16 @@
           "Terametre",
           "Attometre|attometer",
           "Zeptometre",
-          "Yoctometre"
+          "Yoctometre",
+          "Pixel|px",
+          "Bus length|double-decker bus|London bus",
+          "Marathon",
+          "Lap",
+          "Hair's breadth|hair width",
+          "Horse length|length",
+          "Boat length",
+          "Statute mile|land mile",
+          "Wavelength"
         ],
         "megawatt": [
           "Fathom",
@@ -232,7 +337,17 @@
           "Cubit",
           "Mil|thou",
           "Picometer|picometre",
-          "Femtometer|fermi|femtometre"
+          "Femtometer|fermi|femtometre",
+          "Light-day",
+          "Light-week",
+          "Light-month",
+          "Solar radius",
+          "Roman mile",
+          "Em",
+          "Microinch",
+          "Survey foot|US survey foot",
+          "Geographical mile",
+          "Metric mile"
         ],
         "gigawatt": [
           "Planck length",
@@ -244,7 +359,25 @@
           "Ell",
           "Megaparsec",
           "Light-second|light second",
-          "Rack unit|U"
+          "Rack unit|U",
+          "En",
+          "Royal cubit",
+          "Roman foot|pes",
+          "Rem",
+          "Didot point",
+          "Cicero",
+          "Line",
+          "Pied du roi|French foot|king's foot",
+          "Parasang",
+          "Arshin",
+          "Sazhen",
+          "Cun|Chinese inch",
+          "Chi|Chinese foot",
+          "Sun (Japanese inch)|sun",
+          "Jupiter radius",
+          "Exametre|exameter",
+          "Petametre|petameter",
+          "Caliber|calibre"
         ],
         "krillowatt": [
           "Smoot",
@@ -269,7 +402,29 @@
           "Beard-second|beard second",
           "Mickey",
           "Hubble length",
-          "Sheppey"
+          "Sheppey",
+          "Ligne",
+          "Agate",
+          "Gry",
+          "Fistmele",
+          "Shaftment",
+          "Nail",
+          "Shackle|shot of chain",
+          "Hank",
+          "Vershok",
+          "Plethron",
+          "Zhang",
+          "Yojana",
+          "Jō",
+          "Braccio",
+          "Pouce",
+          "X unit|xu|siegbahn",
+          "Ramsden's chain|engineer's chain",
+          "Data mile",
+          "Zettametre|zettameter",
+          "Ronnametre|ronnameter",
+          "Quectometre|quectometer",
+          "Kos"
         ]
       }
     },
@@ -280,13 +435,13 @@
       "answers": {
         "milliwatt": [
           "Byte",
-          "Bit",
-          "Megabyte|MB",
-          "Gigabyte|GB"
+          "Bit|bits|binary digit",
+          "Megabyte|MB|meg|megs",
+          "Gigabyte|GB|gig|gigs"
         ],
         "watt": [
-          "Kilobyte|KB",
-          "Terabyte|TB",
+          "Kilobyte|KB|kbyte",
+          "Terabyte|TB|tera",
           "Petabyte|PB"
         ],
         "kilowatt": [
@@ -294,19 +449,36 @@
           "Zettabyte|ZB",
           "Yottabyte|YB",
           "Nibble|nybble",
-          "Kilobit",
-          "Megabit",
-          "Gigabit"
+          "Kilobit|kbit",
+          "Megabit|Mbit",
+          "Gigabit|Gbit",
+          "Petabit",
+          "Exabit",
+          "Character|char",
+          "Block|disk block",
+          "Sector|disk sector",
+          "Page|memory page"
         ],
         "megawatt": [
-          "Word",
+          "Word|machine word",
           "Kibibyte|KiB",
           "Mebibyte|MiB",
           "Gibibyte|GiB",
           "Octet",
           "Qubit",
           "Tebibyte|TiB",
-          "Terabit"
+          "Terabit",
+          "Zettabit",
+          "Yottabit",
+          "Kibibit|Kibit",
+          "Mebibit|Mibit",
+          "Gibibit|Gibit",
+          "Tebibit|Tibit",
+          "Half word",
+          "Packet",
+          "Frame",
+          "Library of Congress|Libraries of Congress",
+          "Floppy disk"
         ],
         "gigawatt": [
           "Pebibyte|PiB",
@@ -316,7 +488,17 @@
           "Quadword|qword",
           "Shannon",
           "Ronnabyte",
-          "Quettabyte"
+          "Quettabyte",
+          "Tryte",
+          "Pebibit",
+          "Exbibit",
+          "Paragraph",
+          "Cache line",
+          "Octoword|oword|octaword|double quadword",
+          "Cluster|disk cluster",
+          "Syllable",
+          "Symbol",
+          "Datagram"
         ],
         "krillowatt": [
           "Nat|nit|nepit",
@@ -328,7 +510,16 @@
           "Decit",
           "Brontobyte",
           "Hextet",
-          "Tribble"
+          "Tribble",
+          "Zebibit",
+          "Yobibit",
+          "Qudit",
+          "Ebit",
+          "Deciban",
+          "Ronnabit",
+          "Quettabit",
+          "Geopbyte",
+          "Long word"
         ]
       }
     },
@@ -345,15 +536,17 @@
         "watt": [
           "Avogadro constant|Avogadro's number|avogadro",
           "Boltzmann constant|boltzmann",
-          "Elementary charge|charge of an electron|electron charge",
+          "Elementary charge|charge of an electron|electron charge|fundamental charge",
           "Gas constant|ideal gas constant|universal gas constant|R"
         ],
         "kilowatt": [
-          "Electron mass|mass of an electron",
+          "Electron mass|mass of an electron|electron rest mass",
           "Proton mass|mass of a proton",
           "Fine-structure constant|fine structure constant|alpha",
           "Vacuum permittivity|permittivity of free space|epsilon zero|electric constant",
-          "Standard gravity|acceleration due to gravity|little g"
+          "Standard gravity|acceleration due to gravity|little g",
+          "Absolute zero",
+          "Atmospheric pressure|standard atmosphere"
         ],
         "megawatt": [
           "Vacuum permeability|permeability of free space|mu zero|magnetic constant",
@@ -363,7 +556,14 @@
           "Reduced Planck constant|h-bar|hbar|dirac constant",
           "Coulomb constant|coulomb's constant",
           "Neutron mass",
-          "Atomic mass unit|dalton|unified atomic mass unit"
+          "Atomic mass unit|dalton|unified atomic mass unit",
+          "Solar constant",
+          "Electron charge-to-mass ratio|charge-to-mass ratio|specific charge of the electron",
+          "Higgs boson mass|Higgs mass",
+          "Muon mass",
+          "Molar mass constant",
+          "Alpha particle mass",
+          "Triple point of water"
         ],
         "gigawatt": [
           "Bohr radius",
@@ -371,13 +571,29 @@
           "Wien's displacement constant|wien constant|wien's constant",
           "Magnetic flux quantum|flux quantum",
           "Josephson constant",
-          "Von Klitzing constant|klitzing constant",
+          "Von Klitzing constant|klitzing constant|quantum Hall resistance",
           "Planck length",
           "Planck mass",
           "Planck time",
           "Hubble constant",
           "Compton wavelength",
-          "Impedance of free space|characteristic impedance of vacuum"
+          "Impedance of free space|characteristic impedance of vacuum",
+          "Planck energy",
+          "Planck charge",
+          "Chandrasekhar limit",
+          "W boson mass",
+          "Z boson mass",
+          "Tau mass",
+          "Deuteron mass",
+          "Proton magnetic moment",
+          "Electron magnetic moment",
+          "Neutron magnetic moment",
+          "Proton gyromagnetic ratio|gyromagnetic ratio",
+          "Thomson cross section",
+          "Proton radius|proton charge radius",
+          "Caesium hyperfine frequency|cesium frequency|caesium frequency|hyperfine transition frequency of caesium",
+          "Luminous efficacy|Kcd",
+          "Richardson constant"
         ],
         "krillowatt": [
           "Hartree energy",
@@ -395,7 +611,27 @@
           "Cosmological constant",
           "Electron g-factor|g-factor",
           "Molar volume of an ideal gas|molar volume",
-          "Proton-to-electron mass ratio|proton electron mass ratio"
+          "Proton-to-electron mass ratio|proton electron mass ratio",
+          "Rydberg energy",
+          "Hydrogen line frequency|21 cm line|hydrogen line",
+          "Higgs vacuum expectation value|Higgs VEV",
+          "Cabibbo angle",
+          "Top quark mass",
+          "Quantum of circulation",
+          "Molar Planck constant",
+          "Critical density of the universe|critical density",
+          "CMB temperature|cosmic microwave background temperature",
+          "QCD scale|lambda QCD",
+          "Gaussian gravitational constant",
+          "Einstein gravitational constant",
+          "Neutron lifetime",
+          "Schwinger limit",
+          "Muon g-factor|muon g-2",
+          "Lattice parameter of silicon|silicon lattice constant",
+          "Helion mass",
+          "Triton mass",
+          "Rydberg frequency",
+          "Planck force"
         ]
       }
     },
@@ -418,7 +654,8 @@
           "Prandtl number",
           "Nusselt number",
           "Froude number",
-          "Pi"
+          "Pi",
+          "Efficiency|energy efficiency"
         ],
         "kilowatt": [
           "Weber number",
@@ -428,7 +665,19 @@
           "Biot number",
           "Péclet number|peclet",
           "Euler number",
-          "Knudsen number"
+          "Knudsen number",
+          "Refractive index|index of refraction",
+          "Strain",
+          "Gear ratio",
+          "Aspect ratio",
+          "Compression ratio",
+          "Q factor|quality factor",
+          "Damping ratio",
+          "Power factor",
+          "Relative humidity",
+          "Duty cycle",
+          "Signal-to-noise ratio|SNR",
+          "Lift-to-drag ratio|glide ratio"
         ],
         "megawatt": [
           "Schmidt number",
@@ -443,7 +692,29 @@
           "Poisson's ratio|poisson ratio",
           "Coefficient of friction|friction coefficient",
           "Drag coefficient",
-          "Lift coefficient"
+          "Lift coefficient",
+          "Dielectric constant|relative permittivity",
+          "Relative permeability",
+          "Emissivity",
+          "Albedo",
+          "Darcy friction factor|Moody friction factor|friction factor",
+          "Courant number|CFL number",
+          "Cavitation number",
+          "Coefficient of performance|COP",
+          "F-number|f-stop",
+          "Numerical aperture",
+          "Coefficient of restitution",
+          "Equivalence ratio",
+          "Tip speed ratio",
+          "Slenderness ratio",
+          "Stress concentration factor",
+          "Relative roughness",
+          "Pressure coefficient",
+          "Porosity|void fraction",
+          "Thrust-to-weight ratio",
+          "Power coefficient",
+          "Turns ratio",
+          "Abbe number"
         ],
         "gigawatt": [
           "Womersley number",
@@ -466,7 +737,29 @@
           "Bingham number",
           "Brinkman number",
           "Specific gravity|relative density",
-          "Safety factor|factor of safety"
+          "Safety factor|factor of safety",
+          "Alfvén number",
+          "Atwood number",
+          "Magnetic Reynolds number",
+          "Darcy number",
+          "Fanning friction factor",
+          "Sommerfeld number",
+          "Power number|Newton number",
+          "Thrust coefficient",
+          "Specific speed",
+          "Number of transfer units|NTU",
+          "Void ratio",
+          "Reduced frequency",
+          "Advance ratio",
+          "Thiele modulus",
+          "Loss tangent|dissipation factor",
+          "Standing wave ratio|VSWR|SWR",
+          "Reflection coefficient",
+          "Fresnel number",
+          "Skin friction coefficient",
+          "Discharge coefficient",
+          "Vapor quality|steam quality|dryness fraction",
+          "Magnetic susceptibility"
         ],
         "krillowatt": [
           "Lundquist number",
@@ -489,7 +782,25 @@
           "Hagen number",
           "Bodenstein number",
           "Lockhart–Martinelli parameter|martinelli",
-          "Strehl ratio"
+          "Strehl ratio",
+          "Magnetic Prandtl number",
+          "Hatta number",
+          "Hersey number",
+          "Karlovitz number",
+          "Colburn J factor|j-factor",
+          "Stuart number|magnetic interaction parameter",
+          "Ursell number",
+          "Rouse number",
+          "Zeldovich number",
+          "Roshko number",
+          "Markstein number",
+          "Prater number",
+          "Burger number",
+          "Blake number",
+          "Plasma beta",
+          "Solidity",
+          "Head coefficient",
+          "Kutateladze number"
         ]
       }
     },
@@ -524,7 +835,17 @@
           "Galvanometer",
           "Wattmeter",
           "Hydrometer",
-          "Magnetometer"
+          "Magnetometer",
+          "Chronometer",
+          "Mass spectrometer",
+          "Parking meter",
+          "Light meter|lux meter",
+          "pH meter",
+          "Water meter",
+          "Gas meter",
+          "Electricity meter|electric meter|energy meter",
+          "Smart meter",
+          "Decibel meter|sound level meter"
         ],
         "megawatt": [
           "Pyrometer",
@@ -542,7 +863,21 @@
           "Dosimeter",
           "Refractometer",
           "Spirometer",
-          "Audiometer"
+          "Audiometer",
+          "Spectrophotometer",
+          "Tiltmeter",
+          "Tonometer",
+          "Penetrometer",
+          "Velocimeter",
+          "Vibrometer",
+          "Osmometer",
+          "Cytometer|flow cytometer",
+          "Glossmeter",
+          "Clapometer",
+          "Moisture meter",
+          "Capacitance meter",
+          "LCR meter",
+          "Clamp meter"
         ],
         "gigawatt": [
           "Tensiometer",
@@ -570,7 +905,39 @@
           "Glucometer|glucose meter",
           "Varmeter|var meter",
           "Frequency meter",
-          "Hodometer"
+          "Hodometer",
+          "Fathometer",
+          "Spherometer",
+          "Voltameter|coulometer",
+          "Fluxmeter",
+          "Lensmeter|lensometer|focimeter",
+          "Keratometer|ophthalmometer",
+          "Pachymeter",
+          "Gradiometer",
+          "Strainmeter",
+          "Disdrometer",
+          "Transmissometer",
+          "Permeameter",
+          "Porosimeter",
+          "Luminometer",
+          "Potometer",
+          "Respirometer",
+          "Urinometer",
+          "Olfactometer",
+          "Algometer|dolorimeter",
+          "Spectroradiometer",
+          "Scatterometer",
+          "Dendrometer",
+          "Craniometer",
+          "Sensitometer",
+          "Tintometer",
+          "Butyrometer",
+          "Vinometer",
+          "Telemeter",
+          "Haemoglobinometer|hemoglobinometer",
+          "Opacimeter",
+          "Cryometer",
+          "Tacheometer"
         ],
         "krillowatt": [
           "Sclerometer",
@@ -616,7 +983,25 @@
           "Reflectometer",
           "Scintillometer",
           "Torquemeter|torque meter",
-          "Visometer"
+          "Visometer",
+          "Cathetometer",
+          "Heliometer",
+          "Pyrgeometer",
+          "Albedometer",
+          "Ebulliometer",
+          "Consistometer",
+          "Plastometer",
+          "Auxanometer",
+          "Pelvimeter",
+          "Drosometer",
+          "Creepmeter",
+          "Nivometer",
+          "Bathometer",
+          "Esthesiometer|aesthesiometer",
+          "Acidimeter",
+          "Alkalimeter",
+          "Velometer",
+          "Pneumotachometer"
         ]
       }
     }

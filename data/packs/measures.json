@@ -140,7 +140,16 @@
           "Kor|cor",
           "Seah",
           "Omer",
-          "Cab|kab"
+          "Cab|kab",
+          "Can",
+          "Bottle",
+          "Spoonful",
+          "Mug",
+          "Truckload",
+          "Gulp",
+          "Keg",
+          "Glass",
+          "Jug"
         ],
         "gigawatt": [
           "Vedro",
@@ -163,12 +172,25 @@
           "Stübchen",
           "Oxhoft",
           "Fuder",
-          "Stückfass"
+          "Stückfass",
+          "Growler",
+          "Demijohn",
+          "Fifth"
         ],
         "krillowatt": [
           "Barn-megaparsec",
           "Football stadium|stadium volume",
-          "Bathtub|bathtubs"
+          "Bathtub|bathtubs",
+          "Faggot",
+          "Standard cubic foot",
+          "Artaba",
+          "Shkalik",
+          "Drachm",
+          "Saltspoon",
+          "Tumblerful",
+          "Cubic parsec",
+          "Metretes",
+          "Petrograd standard"
         ]
       },
       "wrong": {
@@ -312,7 +334,9 @@
           "London pound",
           "Apothecaries' pound|apothecary",
           "Mite",
-          "Doit"
+          "Doit",
+          "Pinch",
+          "Pound-mass"
         ],
         "gigawatt": [
           "Grave",
@@ -324,11 +348,40 @@
           "Chalkous",
           "Deben",
           "Kite (Egyptian)|qedet",
-          "Shat|shaty"
+          "Shat|shaty",
+          "Electronvolt",
+          "Lunar mass",
+          "Apothecary ounce",
+          "Firkin",
+          "Point",
+          "Gigaton"
         ],
         "krillowatt": [
           "Chandrasekhar limit|Chandrasekhar mass",
-          "Tolman-Oppenheimer-Volkoff limit|TOV limit"
+          "Tolman-Oppenheimer-Volkoff limit|TOV limit",
+          "Liang",
+          "Baht",
+          "Tical",
+          "Tahil",
+          "Pikul",
+          "Candareen",
+          "Mace",
+          "Kikkar",
+          "Beqa",
+          "Lispund",
+          "Keel",
+          "Truss",
+          "Gamma",
+          "Proton mass",
+          "Crith",
+          "Dinar",
+          "Quarter",
+          "Viss",
+          "Rattel",
+          "Lod",
+          "Marc",
+          "Yottagram",
+          "Attogram"
         ]
       },
       "wrong": {
@@ -470,7 +523,7 @@
           "Tick|ticks",
           "Clock cycle|cycle",
           "Frame|frame (video)",
-          "Beat (Swatch)|.beat|Swatch Internet Time",
+          "Beat (Swatch)|.beat|Swatch Internet Time|Swatch beat",
           "Decimal hour|decimal time",
           "French Republican décade",
           "Sol|sol (Mars day)",
@@ -502,7 +555,11 @@
           "Eclipse year",
           "Draconic year",
           "Gaussian year",
-          "Besselian year"
+          "Besselian year",
+          "Weekend",
+          "Score",
+          "Shift",
+          "Lunch break"
         ],
         "gigawatt": [
           "Moment (medieval)|momentum",
@@ -516,7 +573,11 @@
           "Mahakalpa",
           "Sidereal hour",
           "Hour angle",
-          "Hora"
+          "Hora",
+          "Decasecond",
+          "Trimester",
+          "Ghurry",
+          "Nundine"
         ],
         "krillowatt": [
           "Dog year|dog years",
@@ -527,7 +588,26 @@
           "New York minute",
           "Coon's age",
           "Donkey's years",
-          "Yonks"
+          "Yonks",
+          "Rontosecond",
+          "Quectosecond",
+          "Chelek",
+          "Tun",
+          "Kin",
+          "Atomus",
+          "Ostent",
+          "Minutum",
+          "Annum",
+          "Pahar",
+          "Sexagenary cycle",
+          "Hipparchic cycle",
+          "Warhol",
+          "Flick",
+          "Decimal minute",
+          "Terasecond",
+          "Petasecond",
+          "Stage",
+          "Chron"
         ]
       },
       "wrong": {
@@ -589,7 +669,12 @@
           "Meters per day",
           "Angular velocity|rad/s|radians per second",
           "Degrees per second|deg/s",
-          "Revolutions per second|rps|Hz"
+          "Revolutions per second|rps|Hz",
+          "Snail's pace",
+          "Walking pace",
+          "Miles per minute",
+          "Bullet speed",
+          "Sound"
         ],
         "megawatt": [
           "Natural units|c=1",
@@ -624,16 +709,52 @@
           "Ground speed",
           "Vref|V-speeds|V1|Vr|V2",
           "Vne|never exceed",
-          "Stall speed|Vs"
+          "Stall speed|Vs",
+          "Miles per day",
+          "Light-years per year",
+          "Millimeters per year",
+          "Yards per second",
+          "Minutes per kilometer",
+          "Inches per hour",
+          "Plaid|ludicrous speed",
+          "Inches per year",
+          "Kilometers per minute"
         ],
         "gigawatt": [
           "Smoot per second|smoots",
           "Mile per minute",
-          "Verst per hour|versts per hour"
+          "Verst per hour|versts per hour",
+          "Speed of light fraction|beta",
+          "Parsecs per million years",
+          "Astronomical units per year",
+          "Statute miles per hour",
+          "Bubnoff",
+          "Benz",
+          "Planck speed",
+          "Links per second",
+          "Yards per minute",
+          "Centimeters per year",
+          "Decimeters per second",
+          "Chains per hour",
+          "Smoots per second",
+          "Marathon pace"
         ],
         "krillowatt": [
           "Glacial|glacial pace",
-          "Speed of gravity"
+          "Speed of gravity",
+          "Attoparsec per microfortnight",
+          "Fathoms per second",
+          "Rods per hour",
+          "Cubits per second",
+          "Li per hour",
+          "Leagues per day",
+          "Microinches per second",
+          "Earth radii per hour",
+          "Picometers per second",
+          "Furlongs per hour",
+          "Micrometers per minute",
+          "Football fields per second",
+          "Ell per second"
         ]
       },
       "wrong": {
@@ -723,18 +844,27 @@
           "Sun (irradiance)|1 sun",
           "Langley per minute|Langley",
           "Electron volt per second|eV/s",
-          "Dyne-centimetre per second"
+          "Dyne-centimetre per second",
+          "Calories per hour",
+          "Joule per second",
+          "Foot-pounds per second"
         ],
         "gigawatt": [
           "Donkeypower",
           "Manpower",
           "Clusec",
-          "Steam horsepower|indicated steam hp"
+          "Steam horsepower|indicated steam hp",
+          "Hectowatt"
         ],
         "krillowatt": [
           "Kardashev Type II|Type II civilization",
           "Kardashev Type III|Type III civilization",
-          "Jigawatt|1.21 gigawatts"
+          "Jigawatt|1.21 gigawatts",
+          "Zeptowatt",
+          "Attowatt",
+          "Tax horsepower",
+          "Newton meter per second",
+          "Oxpower"
         ]
       },
       "wrong": {
@@ -837,7 +967,7 @@
           "Arbelos",
           "Salinon",
           "Reuleaux triangle",
-          "Lens|vesica piscis",
+          "Lens|vesica piscis|Mandorla",
           "Deltoid",
           "Astroid",
           "Cardioid",
@@ -945,7 +1075,9 @@
           "Apollonian gasket",
           "Penrose triangle|impossible triangle|tribar",
           "Penrose tiling",
-          "Einstein tile|hat tile|the hat"
+          "Einstein tile|hat tile|the hat",
+          "Pretzel",
+          "Football"
         ],
         "gigawatt": [
           "Hexaflexagon|flexagon",
@@ -966,11 +1098,27 @@
           "Rhombic enneacontahedron",
           "Medial rhombic triacontahedron",
           "Ditrigonal dodecadodecahedron",
-          "Great dirhombicosidodecahedron|Miller's monster"
+          "Great dirhombicosidodecahedron|Miller's monster",
+          "Quatrefoil"
         ],
         "krillowatt": [
           "Grand antiprism",
-          "Ten-of-diamonds decahedron"
+          "Ten-of-diamonds decahedron",
+          "Gabriel's horn",
+          "Nephroid",
+          "Limaçon",
+          "Scutoid",
+          "Triskaidecagon",
+          "Balbis",
+          "Enneagram",
+          "Triquetra",
+          "Ungula",
+          "Hexacontagon",
+          "Folium",
+          "Epicycloid",
+          "Tricylinder",
+          "Superegg",
+          "Lituus"
         ]
       },
       "wrong": {
@@ -1067,7 +1215,7 @@
           "Blue noise",
           "Sinc",
           "Gaussian pulse",
-          "Wavelet",
+          "Wavelet|Mexican hat",
           "Bow wave",
           "Kelvin wake|wake",
           "Mach wave",
@@ -1105,14 +1253,19 @@
           "Beta wave",
           "Theta wave",
           "Delta wave",
-          "ECG|heartbeat|QRS"
+          "ECG|heartbeat|QRS|PQRST",
+          "Hair",
+          "Hand",
+          "Micro",
+          "Surf",
+          "Crime"
         ],
         "megawatt": [
           "Mach stem",
           "Oblique shock",
           "Normal shock",
           "Prandtl-Meyer expansion fan|expansion fan",
-          "N-wave|sonic boom",
+          "N-wave|sonic boom|sonic",
           "Head wave",
           "Creeping wave",
           "Leaky wave",
@@ -1169,7 +1322,12 @@
           "Morlet wavelet",
           "Mexican hat wavelet|Ricker wavelet",
           "Daubechies wavelet",
-          "Shepard tone"
+          "Shepard tone",
+          "Spring|slinky",
+          "New",
+          "Cold",
+          "Short",
+          "Long"
         ],
         "gigawatt": [
           "Faraday wave",
@@ -1192,13 +1350,44 @@
           "Microseism",
           "Infragravity wave",
           "Meteotsunami",
-          "Megatsunami"
+          "Megatsunami",
+          "Pilot",
+          "Partial",
+          "Ground",
+          "Sky",
+          "Peregrine",
+          "Circular"
         ],
         "krillowatt": [
           "Breather|Kuznetsov-Ma breather|Akhmediev breather",
           "Rogue wave (optical)|optical rogue wave",
           "Fermi-Pasta-Ulam recurrence|FPU recurrence",
-          "Draupner wave|New Year's wave"
+          "Draupner wave|New Year's wave",
+          "Spiral density|density",
+          "Moreton",
+          "Kink",
+          "Sausage",
+          "Water hammer",
+          "Mu",
+          "K-complex",
+          "Sleep spindle",
+          "Helicon",
+          "Zenneck",
+          "Clapotis",
+          "Madden-Julian",
+          "T",
+          "Electron cyclotron",
+          "Spin density",
+          "Charge density",
+          "Elliott",
+          "Kondratiev",
+          "Backward",
+          "Extremely low frequency",
+          "Sommerfeld",
+          "Ekman",
+          "Barotropic",
+          "Baroclinic",
+          "Tertiary"
         ]
       },
       "wrong": {
@@ -1449,17 +1638,27 @@
           "Design structure matrix|DSM",
           "House of quality|QFD",
           "Morphological chart|morph chart",
-          "Pugh matrix|Pugh chart|decision matrix"
+          "Pugh matrix|Pugh chart|decision matrix",
+          "Map",
+          "Weather map",
+          "Stock",
+          "Periodic table",
+          "Calendar"
         ],
         "gigawatt": [
           "Minard's map|Minard",
           "Nightingale rose|coxcomb|polar area diagram",
           "Carter chart",
           "Rouse diagram",
-          "Cremona diagram|Maxwell-Cremona|force polygon",
+          "Cremona diagram|Maxwell-Cremona|force polygon|Maxwell",
           "Funicular polygon|link polygon",
           "Williot diagram|Williot-Mohr",
-          "Culmann diagram"
+          "Culmann diagram",
+          "S-N",
+          "Schlieren",
+          "Kanban",
+          "Dendrogram",
+          "Cooling curve"
         ],
         "krillowatt": [
           "Hasse diagram",
@@ -1470,7 +1669,47 @@
           "Argand diagram",
           "Schlegel diagram",
           "Voronoi diagram",
-          "Delaunay triangulation"
+          "Delaunay triangulation",
+          "Marey",
+          "Chernoff faces",
+          "Tanabe-Sugano",
+          "Latimer",
+          "Frost",
+          "Skew-T",
+          "Hammett",
+          "Kaplan-Meier",
+          "Ramachandran",
+          "Bland-Altman",
+          "Cleveland dot",
+          "Chord",
+          "Marimekko|mosaic",
+          "Cobweb",
+          "Kiviat",
+          "Forest",
+          "V-n|flight envelope",
+          "Drag polar",
+          "Bump",
+          "Shmoo",
+          "Allan deviation",
+          "Cartogram",
+          "Choropleth",
+          "Swarm",
+          "Horizon",
+          "Hill",
+          "Nassi-Shneiderman",
+          "Warnier-Orr",
+          "Seismogram",
+          "Ridgeline",
+          "Tephigram",
+          "Hysteresis loop",
+          "Bar bending",
+          "Causal loop",
+          "Van Krevelen",
+          "Dalitz",
+          "Fermi surface",
+          "Grotrian",
+          "Bjerrum",
+          "Janecke"
         ]
       },
       "wrong": {
@@ -1811,7 +2050,9 @@
           "Elon Lindenstrauss|Lindenstrauss",
           "Artur Avila|Avila",
           "Alessio Figalli|Figalli",
-          "Caucher Birkar|Birkar"
+          "Caucher Birkar|Birkar",
+          "Niels Abel",
+          "Timothy Gowers"
         ],
         "krillowatt": [
           "Wang Zhenyi",
@@ -1822,7 +2063,29 @@
           "Ahmad ibn Munim",
           "Ibn al-Banna",
           "Abu Kamil",
-          "Al-Uqlidisi"
+          "Al-Uqlidisi",
+          "Yitang Zhang",
+          "Kiyosi Itô",
+          "Goro Shimura",
+          "Yutaka Taniyama",
+          "Maria Agnesi",
+          "Alicia Boole Stott",
+          "Evelyn Boyd Granville",
+          "David Blackwell",
+          "Benjamin Banneker",
+          "Euphemia Haynes",
+          "Martin Gardner",
+          "Hannah Fry",
+          "Matt Parker",
+          "Ron Graham",
+          "Donald Coxeter",
+          "Persi Diaconis",
+          "Per Enflo",
+          "Simon Donaldson",
+          "Eugenia Cheng",
+          "Moon Duchin",
+          "Raoul Bott",
+          "Aristarchus"
         ]
       },
       "wrong": {
